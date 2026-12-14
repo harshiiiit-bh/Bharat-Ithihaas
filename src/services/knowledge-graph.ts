@@ -319,11 +319,15 @@ export function getNeighbors(id: string): Neighbor[] {
   const idxs = adj.get(id);
   if (!idxs) return [];
   const out: Neighbor[] = [];
+  const seen = new Set<string>();
   for (const i of idxs) {
     const e = edges[i];
     const otherId = e.from === id ? e.to : e.from;
     const other = nodes.get(otherId);
     if (!other) continue;
+    const key = `${otherId}|${e.type}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
     out.push({ node: other, type: e.type, direction: e.from === id ? 'out' : 'in' });
   }
   return out;

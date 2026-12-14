@@ -294,6 +294,7 @@ export function answerQuestion(question: string): AssistantAnswer {
         lede: `A chronological view of records linked to ${topic.name} in the knowledge graph.`,
         blocks: [
           { label: 'Chronological sequence', items: sorted.map((r) => `${yearLabel(r.startYear)} — ${r.name} (${r._ds})`).slice(0, 14) },
+          { label: 'What each record says (selected)', items: sorted.slice(0, 8).filter((r) => r.context).map((r) => `${r.name}: ${String(r.context).slice(0, 220)}`) },
           { label: 'What the record says', items: [String(topic.context || '')] },
         ].filter((b) => b.items.length),
         records: includeRecords(sorted),

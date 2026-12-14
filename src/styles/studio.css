@@ -543,3 +543,7 @@ details.interp ul{padding-left:1.1rem;margin-top:.35rem;display:flex;flex-direct
 .ie-path-result { margin-top: .5rem; }
 .ie-path-ends { font-size: .78rem; color: #C9C0B0; margin-bottom: .4rem; display: flex; gap: .6rem; align-items: center; }
 .ie-arrow { color: var(--bi-gold); font-size: .85rem; font-weight: 700; }
+
+/* ── personality-outward hub ── */
+.ie-hub { border: 1px solid var(--bi-line); border-radius: 12px; padding: .8rem .9rem; margin-bottom: 1rem; background: rgba(223,168,64,0.03); }
+.ie-hub .ie-chips { margin-top: .5rem; }

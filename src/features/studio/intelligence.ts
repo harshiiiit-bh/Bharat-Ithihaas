@@ -5,7 +5,7 @@ import {
   getGraph, getEntity, getNeighborsByType, expandGraph, searchEntities, graphStats,
   findPath, relationLabel, type EntityNode,
 } from '../../services/knowledge-graph';
-import { resolveSources } from '../../services/registry';
+import { resolveSources, peopleNetwork } from '../../services/registry';
 import { esc, yearLabel, statusBadge, sourceList } from './shared';
 
 const KIND_LABEL: Record<string, string> = {
@@ -36,6 +36,11 @@ export function renderIntelligence(container: HTMLElement) {
       <input class="studio-search" id="ieSearch" type="search" placeholder="Search any entity: Akbar, Chola, Taj Mahal, Kargil…" aria-label="Search knowledge graph" autocomplete="off" />
       <button class="mini-btn" id="ieRandom">Open a random entity</button>
     </div>
+    <div class="ie-hub">
+      <h4 class="learn-sub">Explore the ecosystem from a single personality outward</h4>
+      <p class="studio-note small">Pick a historical figure. The engine traces every curated connection — dynasty, family, battles, monuments, documents, diplomacy, regions and operations — across the whole archive.</p>
+      <div class="ie-chips" id="iePeople"></div>
+    </div>
     <div class="ie-path">
       <h4 class="learn-sub">Find a connection between two entities</h4>
       <div class="studio-toolbar">
@@ -62,14 +67,15 @@ export function renderIntelligence(container: HTMLElement) {
     results.querySelectorAll('.ie-hit').forEach((b) => b.addEventListener('click', () => openEntity(String((b as HTMLElement).dataset.id))));
   }
 
-  function openEntity(id: string) {
+  function openEntity(id: string, pre?: any) {
     const node = getEntity(id);
     if (!node) return;
     results.innerHTML = '';
     const rec = node.record;
     const groups = getNeighborsByType(id);
     const srcs = sourceList(resolveSources(rec.sources));
-    const expanded = expandGraph(id, 1, 36);
+    const expanded = pre || expandGraph(id, 1, 36);
+    const eco = expanded && expanded.nodes.length > 20;
 
     detail.innerHTML = `
       <article class="dossier ie-detail">
@@ -97,7 +103,7 @@ export function renderIntelligence(container: HTMLElement) {
           </div>`).join('')}
         </div>
         <div class="ie-graph-wrap">
-          <div class="ie-graph-head"><h5>Interactive graph — 1-hop expansion</h5><span class="studio-note small">${expanded.nodes.length} nodes · ${expanded.edges.length} edges</span></div>
+          <div class="ie-graph-head"><h5>Interactive graph — ${eco ? '2-hop ecosystem' : '1-hop expansion'}</h5><span class="studio-note small">${expanded.nodes.length} nodes · ${expanded.edges.length} edges</span></div>
           <svg id="ieSvg" class="ie-svg" viewBox="0 0 880 420" role="img" aria-label="Entity relationship graph"></svg>
         </div>
         <button class="studio-back" id="ieBack">← Search again</button>
@@ -181,6 +187,25 @@ export function renderIntelligence(container: HTMLElement) {
     out.innerHTML = `<div class="ie-path-result"><div class="ie-path-ends">${esc(ha.name)} → ${esc(hb.name)} <span class="studio-count">${path.length - 1} step${path.length === 2 ? '' : 's'}</span></div><div class="ie-chips">${path.map((n) => `<button class="ie-chip" data-id="${esc(n.id)}" style="border-color:${KIND_COLOR[n.kind] || '#555'}55"><span class="ie-chip-kind">${esc(KIND_LABEL[n.kind] || n.kind)}</span>${esc(n.name)}</button>`).join('<span class="ie-arrow">→</span>')}</div></div>`;
     out.querySelectorAll('.ie-chip').forEach((c) => c.addEventListener('click', () => openEntity(String((c as HTMLElement).dataset.id))));
   });
+
+  // Personality-outward hub: every person/ruler in the archive
+  const peopleEl = container.querySelector('#iePeople') as HTMLElement;
+  const ppl = [
+    ...((peopleNetwork as any).records || []).map((p: any) => ({ id: p.id, name: p.name })),
+    ...((getGraph().nodes ? [...getGraph().nodes.values()].filter((n) => n.kind === 'ruler').map((n) => ({ id: n.id, name: n.name })) : [])),
+  ];
+  const seenP = new Set<string>();
+  const uniqPpl: Array<{ id: string; name: string }> = [];
+  for (const p of ppl) { if (!seenP.has(p.id) && getEntity(p.id)) { seenP.add(p.id); uniqPpl.push(p); } }
+  peopleEl.innerHTML = uniqPpl.slice(0, 25).map((p) => `<button class="ie-chip" data-person="${esc(p.id)}">${esc(p.name)}</button>`).join('');
+  peopleEl.querySelectorAll('.ie-chip').forEach((c) => c.addEventListener('click', () => {
+    const id = String((c as HTMLElement).dataset.person);
+    const node = getEntity(id);
+    if (!node) return;
+    // Expand 2 hops to surface the full ecosystem around the personality.
+    const eco = expandGraph(id, 2, 80);
+    openEntity(id, eco);
+  }));
 
   // Quick-launch chips for popular entities
   results.innerHTML = `<div class="uni-quick">${['ruler-akbar', 'dyn-maurya', 'dyn-chola', 'battle-panipat-3', 'mon-taj-mahal', 'war-kargil-1999', 'dyn-mughal', 'ruler-shivaji']
