@@ -60,7 +60,7 @@ function renderResult(r){
         <div class="facts-box"><div class="facts-box-head">At a Glance</div>${fH}</div>
         ${relH}
         <button class="graph-view-btn" onclick="openRelationGraph(window._lastResult)">🕸 View Connections Graph</button>
-        <a class="source-link" href="${r.url}" target="_blank" rel="noopener">📖 Read full article on Wikipedia ↗</a>
+        <a class="source-link" href="${r.url}" target="_blank" rel="noopener noreferrer">📖 Read full article on Wikipedia ↗</a>
       </div>
     </div>
   </div>`;
@@ -99,7 +99,7 @@ function renderShortNotes(r){
       ${notes.map(n=>`<div class="note-row"><span class="note-label">${escH(n.label)}</span><span class="note-text">${escH(n.text)}</span></div>`).join('')}
     </div>
     ${relH}
-    <a class="source-link" href="${r.url}" target="_blank" rel="noopener" style="margin-top:1.2rem;">📖 Read full article on Wikipedia ↗</a>
+    <a class="source-link" href="${r.url}" target="_blank" rel="noopener noreferrer" style="margin-top:1.2rem;">📖 Read full article on Wikipedia ↗</a>
   </div>`;
 }
 

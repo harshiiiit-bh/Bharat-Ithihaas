@@ -628,7 +628,7 @@ import { runQuery } from '../search/run-query.mjs';
 
         <!-- ACTIONS -->
         <div class="yt-snap-actions">
-          <a class="yt-snap-readmore" href="${escH(snap.url)}" target="_blank" rel="noopener">📖 Read more on Wikipedia ↗</a>
+          <a class="yt-snap-readmore" href="${escH(snap.url)}" target="_blank" rel="noopener noreferrer">📖 Read more on Wikipedia ↗</a>
           <button class="yt-explore-btn" id="ytExploreBtn">Explore ${escH(snap.title)} in depth →</button>
         </div>
       </div>`;

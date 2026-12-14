@@ -215,7 +215,7 @@ function openTopicHub(r){
       <div class="hub-related-grid">${related.map(t=>`<div class="hub-related-item" data-topic="${escH(t).replace(/"/g,'&quot;')}">${escH(t)}</div>`).join('')}</div>
     </div>`:''}
 
-    <a class="hub-source-link" href="${r.url}" target="_blank" rel="noopener">📖 Read full article on Wikipedia ↗</a>
+    <a class="hub-source-link" href="${r.url}" target="_blank" rel="noopener noreferrer">📖 Read full article on Wikipedia ↗</a>
   `;
   // wire detail tabs
   document.querySelectorAll('.hub-detail-tab').forEach(btn=>{
