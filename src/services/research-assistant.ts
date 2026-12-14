@@ -140,6 +140,9 @@ function findEntityInQuery(q: string): any | null {
     const variants = [n];
     if (n.endsWith('s')) variants.push(n.slice(0, -1));
     else variants.push(n + 's');
+    for (const suf of ['n', 'an', 's', 'ns', 'as', 'i']) variants.push(n + suf);
+    if (n.endsWith('a')) variants.push(n.slice(0, -1));
+    if (n.endsWith('n') && n.length > 5) variants.push(n.slice(0, -1));
     // also consider dropping trailing descriptors ("empire", "dynasty", "war", "kingdom")
     const stripped = n.replace(/\b(empire|dynasty|kingdom|kingdoms|war|wars|battle|rebellion|of|the)\b/g, ' ').replace(/\s+/g, ' ').trim();
     if (stripped && stripped !== n && stripped.length >= 4) {
@@ -281,23 +284,81 @@ export function answerQuestion(question: string): AssistantAnswer {
   }
 
   // ── Intent 5: "how did <thing> evolve / change over time?" ────────────
-  if (/\b(evolv|change|develop|history of|over time|progression|how did)\b/.test(nq)) {
+  const THEMES: Array<{ qre: RegExp; recRe: RegExp; label: string }> = [
+    { qre: /maritime|naval|sea|ocean|navy|sail/, recRe: /maritime|naval|navy|sea|ocean|port|trade|srivijaya|sail|ship/i, label: 'maritime and naval' },
+    { qre: /trade|commerce|merchant|market/, recRe: /trade|commerce|merchant|guild|port|market|export|import/i, label: 'trade and commerce' },
+    { qre: /administrat|governance|revenue|taxation|bureaucra/, recRe: /administrat|governance|revenue|tax|mansab|bureau|diwani|farman|land settlement/i, label: 'administration and governance' },
+    { qre: /educat|learning|university|literature|literacy/, recRe: /educat|learn|universit|literat|text|school|monastic|manuscript/i, label: 'education and learning' },
+    { qre: /agri|farm|crop|irrigat/, recRe: /agri|farm|crop|irrigat|land|harvest|canal|well/i, label: 'agriculture and irrigation' },
+    { qre: /relig|temple|philosoph|buddh|jain/, recRe: /relig|temple|philosoph|buddh|jain|ritual|monast/i, label: 'religion and philosophy' },
+    { qre: /art|architect|sculpture|painting|monument/, recRe: /art|architect|sculpture|painting|stupa|temple|monument/i, label: 'art and architecture' },
+    { qre: /science|math|astronom|medicine|technolog/, recRe: /science|math|astronom|medicine|technolog|metallurg|iron|steel/i, label: 'science and technology' },
+  ];
+  const theme = THEMES.find((t) => t.qre.test(nq));
+
+  if (/\b(evolv\w*|change\w*|develop\w*|history of|over time|progression|how did)\b/.test(nq)) {
     const topic = findEntityInQuery(q) || findEntity(nq);
     if (topic) {
-      const related = recordsForEntity(topic);
-      const topicRecords = [topic, ...related].filter((r) => r && r._ds);
-      const sorted = [...topicRecords].sort((a, b) => a.startYear - b.startYear);
+      const connected = recordsForEntity(topic);
+      const connectedIds = new Set(connected.map((r: any) => r.id));
+      const t0 = topic.startYear, t1 = typeof topic.endYear === 'number' ? topic.endYear : t0 + 100;
+      const topicKey = norm(String(topic.name).split('(')[0]).split(' ')[0];
+      const inScope = (r: any) => typeof r.startYear === 'number' && r.startYear <= t1 + 120 && (r.endYear ?? r.startYear) >= t0 - 120;
+      let pool = connected.filter(inScope);
+      if (theme) {
+        const themedSameScope = allRecords().filter((r) => {
+          if (connectedIds.has(r.id) || r.id === topic.id) return false;
+          if (!theme.recRe.test(String(r.name || '') + ' ' + String(r.context || ''))) return false;
+          return inScope(r) && (r.region === topic.region || topic.region === 'north' || r.region === 'north');
+        });
+        pool = [...pool, ...themedSameScope.slice(0, 6)];
+      }
+      // records that name the topic directly
+      const named = allRecords().filter((r) => r.id !== topic.id && norm(String(r.name) + ' ' + String(r.context)).includes(topicKey) && !pool.some((x) => x.id === r.id));
+      pool = [topic, ...pool, ...named.slice(0, 5)].filter((v, i, a) => a.findIndex((x) => x.id === v.id) === i);
+      if (theme) {
+        const topicWords = new Set(norm(String(topic.name) + ' ' + String(topic.altNames || '')).split(' ').filter((w) => w.length > 3));
+        const score = (r: any) => {
+          let sc = 0;
+          if (r.id === topic.id) sc += 4;
+          if (connectedIds.has(r.id)) sc += 2;
+          if (theme.recRe.test(String(r.name || '') + ' ' + String(r.context || ''))) sc += 2;
+          const hay = norm(String(r.name || '') + ' ' + String(r.context || ''));
+          for (const w of topicWords) if (hay.includes(w)) sc += 3;
+          if (r.region === topic.region) sc += 1;
+          return sc;
+        };
+        pool = [...pool].sort((a, b) => score(b) - score(a) || a.startYear - b.startYear).slice(0, 10);
+      }
+      const sorted = [...pool].sort((a, b) => a.startYear - b.startYear);
       return {
         question: q,
         matchedIntent: 'development-over-time',
         certainty: (topic as any).status === 'scholarly-debate' || (topic as any).status === 'disputed' ? 'interpretation' : 'established',
-        lede: `A chronological view of records linked to ${topic.name} in the knowledge graph.`,
+        lede: `A chronological view of records linked to ${topic.name} in the knowledge graph${theme ? `, with ${theme.label} records from the same broad scope` : ''}.`,
         blocks: [
-          { label: 'Chronological sequence', items: sorted.map((r) => `${yearLabel(r.startYear)} — ${r.name} (${r._ds})`).slice(0, 14) },
-          { label: 'What each record says (selected)', items: sorted.slice(0, 8).filter((r) => r.context).map((r) => `${r.name}: ${String(r.context).slice(0, 220)}`) },
+          { label: 'Chronological sequence', items: sorted.map((r) => `${yearLabel(r.startYear)} — ${r.name} (${r._ds})`).slice(0, 16) },
+          { label: 'What each record says', items: pool.filter((r) => r.id === topic.id || connectedIds.has(r.id) || named.some((n) => n.id === r.id)).slice(0, 10).filter((r) => r.context).map((r) => `${r.name}: ${String(r.context).slice(0, 220)}`) },
           { label: 'What the record says', items: [String(topic.context || '')] },
         ].filter((b) => b.items.length),
-        records: includeRecords(sorted),
+        records: includeRecords(sorted.slice(0, 16)),
+        note: 'Records are ordered by their conventional dates; links indicate curated association, not proven causation.',
+      };
+    }
+    // No entity: answer only if a recognised theme is present
+    if (theme) {
+      const themed = allRecords().filter((r) => theme.recRe.test(String(r.name || '') + ' ' + String(r.context || '')))
+        .sort((a, b) => a.startYear - b.startYear);
+      return {
+        question: q,
+        matchedIntent: 'theme-overview',
+        certainty: 'interpretation',
+        lede: `Curated records on ${theme.label}, ordered chronologically. This is a thematic retrieval, not a complete history of the subject.`,
+        blocks: [
+          { label: 'Theme records (chronological)', items: themed.slice(0, 16).map((r) => `${yearLabel(r.startYear)} — ${r.name} (${r._ds}): ${String(r.context || '').slice(0, 130)}`) },
+        ],
+        records: includeRecords(themed.slice(0, 16)),
+        note: 'Thematic matching is based on record text; records carry their own dates and debates.',
       };
     }
   }

@@ -6,6 +6,7 @@ import {
   economicHistory, socialHistory, operations, resolveSources,
 } from '../../services/registry';
 import { esc, yearLabel, rangeLabel, statusBadge, sourceList, listOf } from './shared';
+import { getEntity, getNeighborsByType, relationLabel } from '../../services/knowledge-graph';
 
 const bullets = (items: string[] | string) => `<ul>${(Array.isArray(items) ? items : [items]).map((i) => `<li>${esc(String(i))}</li>`).join('')}</ul>`;
 
@@ -75,9 +76,26 @@ export function renderRegions(container: HTMLElement) {
         ${r.periods?.length ? `<div class="dossier-block"><h5>Periods</h5><div class="region-periods">${r.periods.map((p: any) => `<div class="region-period"><div class="rp-head"><strong>${esc(p.name)}</strong><span class="rp-range">${esc(p.range)}</span></div><p>${esc(p.summary)}</p></div>`).join('')}</div></div>` : ''}
         ${r.keyPolities?.length ? `<div class="dossier-block"><h5>Key polities</h5>${bullets(r.keyPolities)}</div>` : ''}
         ${r.landmarks?.length ? `<div class="dossier-block"><h5>Landmarks</h5><p>${esc(r.landmarks.join(' · '))}</p></div>` : ''}
+        ${(r.keyEvents || []).length ? `<div class="dossier-block"><h5>Key linked events</h5><div class="region-events">${(r.keyEvents as string[]).map((ev) => {
+          const n = getEntity(ev);
+          return n ? `<a class="region-event" href="#regEvt-${esc(ev)}" data-ev="${esc(ev)}"><span class="re-name">${esc(n.name)}</span><span class="re-meta">${esc(yearLabel(n.startYear))} · ${esc(n.kind)}</span></a>` : '';
+        }).join('')}</div></div>` : ''}
+        <div class="region-graph">${(() => {
+          const node = getEntity(r.id);
+          if (!node) return '';
+          const groups = getNeighborsByType(r.id);
+          if (!groups.length) return '';
+          return `<h5 class="learn-sub">Connections in the knowledge graph</h5><div class="ie-groups">${groups.map((g) => `<div class="ie-group"><div class="ie-group-head"><span class="ie-rel">${esc(relationLabel(g.type))}</span><span class="ie-count">${g.items.length}</span></div><div class="ie-chips">${g.items.slice(0, 10).map((x) => `<span class="ie-chip">${esc(x.node.name)}</span>`).join('')}</div></div>`).join('')}</div>`;
+        })()}</div>
         ${r.notes ? `<div class="uncertainty-note">${esc(r.notes)}</div>` : ''}
         ${sourceList(resolveSources(r.sources))}
       </article>`;
+    detail.querySelectorAll('.region-event').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = String((a as HTMLElement).dataset.ev);
+      const btn = document.querySelector('.studio-tab[data-tab="intelligence"]') as HTMLElement | null;
+      if (btn) { btn.click(); setTimeout(() => { const input = document.querySelector('#ieSearch') as HTMLInputElement | null; if (input) { input.value = getEntity(id)?.name || ''; input.dispatchEvent(new Event('input')); } }, 60); }
+    }));
   }
   drawTabs();
   drawDetail();
