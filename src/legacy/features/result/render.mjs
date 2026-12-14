@@ -25,7 +25,7 @@ function buildMainHtmlForDepth(r,depth){
   return r.mh||'<p>No content available.</p>';
 }
 
-export function renderResult(r){
+function renderResult(r){
   const depth=getReadingDepth();
   const fH=(r.facts||[]).map(f=>`<div class="fact-row"><span class="fl">${escH(f.l)}</span><span class="fv">${escH(f.v)}</span></div>`).join('');
   const iH=r.thumb?`<div class="sidebar-img"><img src="${r.thumb}" alt="${escH(r.title)} — historical image" loading="lazy"></div><div class="img-cap">${escH(r.title)}</div>`:'';
@@ -66,7 +66,7 @@ export function renderResult(r){
   </div>`;
 }
 
-export function shareResult(title){
+function shareResult(title){
   setLocationHash(title);
   const url=location.href;
   if(navigator.share){

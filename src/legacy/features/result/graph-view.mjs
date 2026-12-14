@@ -51,7 +51,7 @@ function renderRelationGraphSvg(rootTitle,spokes,expandedTitle,expandedSpokes){
   });
 }
 
-export function openRelationGraph(r){
+function openRelationGraph(r){
   if(!r)return;
   _graphRootTitle=r.title;
   const box=document.getElementById('graphContent');
@@ -67,7 +67,7 @@ export function openRelationGraph(r){
   document.getElementById('graphClose').focus();
 }
 
-export function closeGraphView(){
+function closeGraphView(){
   deactivateOverlay('graphView');
 }
 

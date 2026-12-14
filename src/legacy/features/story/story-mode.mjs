@@ -56,7 +56,7 @@ let _storyData=null,_storyIdx=0,_storyTimer=null,_storyPlaying=true;
 
 const STORY_SCENE_MS=7000;
 
-export async function openStoryMode(){
+async function openStoryMode(){
   const r=window._lastResult;
   if(!r) return;
   openStoryModeWith((await findHandStory(r.title))||buildGenericStory(r));

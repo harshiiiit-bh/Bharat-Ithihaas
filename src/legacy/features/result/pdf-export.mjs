@@ -5,7 +5,7 @@
 import { escH } from '../gate/gate-shell.mjs';
 import { toast } from './render.mjs';
 
-export function exportResultAsPdf(){
+function exportResultAsPdf(){
   const r=window._lastResult;
   if(!r){toast('Nothing to export yet');return;}
   const w=window.open('','_blank');

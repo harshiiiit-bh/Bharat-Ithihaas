@@ -60,6 +60,6 @@ async function runQuery(rawQ,preset){
   }
 }
 
-export function relClick(t){queryInput.value=t;runQuery(t,t);document.getElementById('searchPanel').scrollIntoView({behavior:'smooth',block:'nearest'});}
+function relClick(t){queryInput.value=t;runQuery(t,t);document.getElementById('searchPanel').scrollIntoView({behavior:'smooth',block:'nearest'});}
 
 export { _activeAbort, _queryToken, relClick, runQuery };

@@ -8,6 +8,6 @@ document.body.style.overflow='hidden';
 
 document.documentElement.style.overflow='hidden';
 
-export function escH(s){const d=document.createElement('div');d.innerText=s==null?'':String(s);return d.innerHTML;}
+function escH(s){const d=document.createElement('div');d.innerText=s==null?'':String(s);return d.innerHTML;}
 
 export { escH, gate, site };

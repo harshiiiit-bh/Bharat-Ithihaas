@@ -165,7 +165,7 @@ async function buildHubStory(r){
 
 let _hubCurrentR=null,_hubActiveTab='background';
 
-export function openTopicHub(r){
+function openTopicHub(r){
   _hubCurrentR=r;
   window._lastResult=r;
   const overview=buildOverviewText(r);

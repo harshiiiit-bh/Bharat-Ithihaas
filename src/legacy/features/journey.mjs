@@ -90,7 +90,7 @@ function getFavorites(){ return safeStore.get(FAVORITES_KEY,[]); }
 
 function isFavorite(title){ return getFavorites().some(f=>f.toLowerCase()===title.toLowerCase()); }
 
-export function toggleFavorite(title){
+function toggleFavorite(title){
   let favs=getFavorites();
   if(isFavorite(title)) favs=favs.filter(f=>f.toLowerCase()!==title.toLowerCase());
   else favs.push(title);
@@ -127,7 +127,7 @@ function renderContinueBanner(){
   box.innerHTML=`<span>Continue where you left off:</span><button onclick="document.getElementById('continueBanner').style.display='none';switchToTopicAndSearch('${escH(last).replace(/'/g,"\\'")}')">${escH(last)} →</button>`;
 }
 
-export function switchToTopicAndSearch(title){
+function switchToTopicAndSearch(title){
   selectMode('topic');
   queryInput.value=title;
   runQuery(title);

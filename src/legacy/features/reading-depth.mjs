@@ -8,7 +8,7 @@ const READING_DEPTH_KEY='bharatReadingDepth';
 
 function getReadingDepth(){ return safeStore.get(READING_DEPTH_KEY,'standard'); }
 
-export function setReadingDepth(d){ safeStore.set(READING_DEPTH_KEY,d); renderReadingDepthControls(); }
+function setReadingDepth(d){ safeStore.set(READING_DEPTH_KEY,d); renderReadingDepthControls(); }
 
 function renderReadingDepthControls(){
   const wrap=document.getElementById('depthControls');
