@@ -1,25 +1,36 @@
 // Bharat Systems boot: mounts the new layer after the legacy runtime is ready.
-import { initAtlas } from '../atlas/index';
-import { initStudio } from '../studio/index';
-
+// Feature code is loaded via dynamic import so the initial bundle stays lean
+// (Leaflet and the studio only download when their sections mount).
 export function initHistorian(): void {
-  // The legacy runtime builds its sections synchronously on load, so anchors
-  // exist by the time this runs. Still guard with a small retry for safety.
   let tries = 0;
   const mount = () => {
-    // Each layer is isolated so one failure cannot prevent the other mounting.
-    try {
-      initAtlas();
-    } catch (err) {
-      console.error('[historian] atlas init failed', err);
+    if (document.getElementById('atlas-sec')) return;
+    // Defer Leaflet + the atlas until its section is near the viewport; the
+    // studio loads immediately since it is lightweight and text-first.
+    const loadAtlas = () => {
+      import('../atlas/index').then((m) => m.initAtlas()).catch((err) => console.error('[historian] atlas init failed', err));
+    };
+    const anchor = document.getElementById('empire-chart-sec') || document.getElementById('timeline-sec');
+    if (anchor && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries, obs) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            obs.disconnect();
+            loadAtlas();
+          }
+        },
+        { rootMargin: '400px' }
+      );
+      io.observe(anchor);
+    } else {
+      loadAtlas();
     }
-    try {
-      initStudio();
-    } catch (err) {
-      console.error('[historian] studio init failed', err);
-    }
-    tries++;
-    if (!document.getElementById('studio-sec') && tries < 10) setTimeout(mount, 150);
+    Promise.all([
+      import('../studio/index').then((m) => m.initStudio()).catch((err) => console.error('[historian] studio init failed', err)),
+    ]).then(() => {
+      tries++;
+      if (!document.getElementById('studio-sec') && tries < 10) setTimeout(mount, 150);
+    });
   };
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', mount, { once: true });

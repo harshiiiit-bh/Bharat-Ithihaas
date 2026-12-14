@@ -16,7 +16,10 @@ beforeAll(async () => {
   }
   if (!(globalThis as any).IntersectionObserver) {
     (globalThis as any).IntersectionObserver = class {
-      observe() {} unobserve() {} disconnect() {} takeRecords() { return []; }
+      private cb: any;
+      constructor(cb: any) { this.cb = cb; }
+      observe(el: any) { try { this.cb([{ isIntersecting: true, target: el }], this); } catch {} }
+      unobserve() {} disconnect() {} takeRecords() { return []; }
     };
   }
   if (!(globalThis as any).ResizeObserver) {
@@ -45,7 +48,7 @@ beforeAll(async () => {
   await import('../src/legacy/index.mjs');
   const { initHistorian } = await import('../src/features/historian/index');
   initHistorian();
-  await new Promise((r) => setTimeout(r, 400));
+  await new Promise((r) => setTimeout(r, 900));
 }, 20000);
 
 describe('application boot', () => {
@@ -57,7 +60,10 @@ describe('application boot', () => {
     expect(document.getElementById('timeline-sec')!.children.length).toBeGreaterThan(0);
   });
 
-  it('mounts the Historical Atlas section with a Leaflet map', () => {
+  it('mounts the Historical Atlas section with a Leaflet map', async () => {
+    for (let i = 0; i < 20 && !document.querySelector('#atlasMap.leaflet-container'); i++) {
+      await new Promise((r) => setTimeout(r, 100));
+    }
     expect(document.getElementById('atlas-sec')).toBeTruthy();
     expect(document.querySelector('#atlasMap.leaflet-container')).toBeTruthy();
     expect(document.getElementById('atlasPeriodSel')).toBeTruthy();

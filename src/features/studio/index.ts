@@ -65,6 +65,7 @@ export function initStudio(): void {
       const on = (b as HTMLElement).dataset.tab === id;
       (b as HTMLElement).classList.toggle('is-active', on);
       b.setAttribute('aria-selected', String(on));
+      (b as HTMLElement).setAttribute('tabindex', on ? '0' : '-1');
     });
     body.innerHTML = '<div class="studio-loading">Loading…</div>';
     // render in next microtask so the loading state is visible on slow devices
@@ -84,9 +85,26 @@ export function initStudio(): void {
     });
   }
 
-  tabBtns.forEach((b) =>
-    b.addEventListener('click', () => activate(String((b as HTMLElement).dataset.tab)))
-  );
+  // Roving tabindex: one tab is in the tab order; arrow keys move between tabs.
+  tabBtns.forEach((b, idx) => {
+    (b as HTMLElement).setAttribute('tabindex', idx === 0 ? '0' : '-1');
+    b.addEventListener('click', () => activate(String((b as HTMLElement).dataset.tab)));
+    b.addEventListener('keydown', (e) => {
+      const key = (e as KeyboardEvent).key;
+      if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(key)) return;
+      e.preventDefault();
+      let next = idx;
+      if (key === 'ArrowRight') next = (idx + 1) % tabBtns.length;
+      else if (key === 'ArrowLeft') next = (idx - 1 + tabBtns.length) % tabBtns.length;
+      else if (key === 'Home') next = 0;
+      else next = tabBtns.length - 1;
+      const el = tabBtns[next] as HTMLElement;
+      tabBtns.forEach((t) => (t as HTMLElement).setAttribute('tabindex', '-1'));
+      el.setAttribute('tabindex', '0');
+      el.focus();
+      activate(String(el.dataset.tab));
+    });
+  });
 
   // deep-link support: #studio-<tab>
   const initial = (location.hash.match(/^#studio-(.+)$/) || [])[1];
