@@ -19,6 +19,7 @@ import { renderAnalytics } from './analytics';
 import { renderCoverage } from './coverage';
 import { renderFamilyNetwork } from './familyNetwork';
 import { renderAssistant } from './assistant';
+import { renderResearchDesk } from './researchDesk';
 
 interface Tab { id: string; label: string; render: (el: HTMLElement) => void; }
 
@@ -49,6 +50,7 @@ const TABS: Tab[] = [
   { id: 'assistant', label: 'Research assistant', render: renderAssistant },
   { id: 'coverage', label: 'Research coverage', render: renderCoverage },
   { id: 'quality', label: 'Data quality', render: renderQuality },
+  { id: 'desk', label: 'Research Desk', render: renderResearchDesk },
 ];
 
 let mounted = false;

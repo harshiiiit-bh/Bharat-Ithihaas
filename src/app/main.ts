@@ -6,6 +6,7 @@
 //    dashboard, etc.) once the legacy runtime has initialized.
 import '../styles/studio.css';
 import '../features/studio/commandPalette.css';
+import '../features/studio/researchDesk.css';
 import '../legacy/index.mjs';
 import { initHistorian } from '../features/historian/index';
 
