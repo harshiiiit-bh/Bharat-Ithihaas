@@ -6,3 +6,27 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    groups:
+      # CodeQL requires every github/codeql-action step (init/analyze/autobuild)
+      # in a workflow to run the SAME version. Grouping their updates into one
+      # PR prevents Dependabot from bumping init and analyze independently,
+      # which previously caused the "All steps must use the same version" failure.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      vite-tooling:
+        patterns:
+          - "vite"
+          - "vitest"
+          - "@vitejs/*"
+      types-and-lint:
+        patterns:
+          - "typescript"
+          - "@types/*"
