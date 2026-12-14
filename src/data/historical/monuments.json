@@ -1,0 +1,988 @@
+{
+ "meta": {
+  "id": "monuments",
+  "title": "Monuments and archaeology",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Historical monuments, forts, temples, mosques, monasteries, archaeological sites and inscriptions with geographic coordinates and sourcing."
+ },
+ "records": [
+  {
+   "id": "mon-taj-mahal",
+   "name": "Taj Mahal",
+   "startYear": 1632,
+   "endYear": 1653,
+   "region": "north",
+   "type": "tomb",
+   "location": {
+    "name": "Agra, Uttar Pradesh",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "modern": "Uttar Pradesh, India"
+   },
+   "context": "White marble mausoleum built by Shah Jahan for Mumtaz Mahal; a UNESCO World Heritage Site and the epitome of Mughal architecture.",
+   "sources": [
+    "unesco",
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Shah Jahan",
+   "period": "Mughal (1632–1653)",
+   "unesco": true,
+   "architecture": "Central dome, charbagh garden, pietra dura inlay, Calligraphy by Amanat Khan; combines Persian, Islamic and Indian traditions.",
+   "significance": "UNESCO World Heritage (1983); India's most recognised monument."
+  },
+  {
+   "id": "mon-red-fort",
+   "name": "Red Fort (Lal Qila)",
+   "startYear": 1638,
+   "endYear": 1648,
+   "region": "north",
+   "type": "fort",
+   "location": {
+    "name": "Delhi",
+    "lat": 28.6562,
+    "lng": 77.241,
+    "modern": "Delhi, India"
+   },
+   "context": "Shah Jahan's red sandstone fort and palace complex in Delhi; the seat of Mughal power until 1857.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Shah Jahan",
+   "period": "Mughal (1638–1648)",
+   "unesco": true,
+   "architecture": "Red sandstone walls, Diwan-i-Aam, Diwan-i-Khas, Moti Masjid and the Lahori Gate.",
+   "significance": "UNESCO World Heritage (2007); the Prime Minister addresses the nation from its ramparts on Independence Day."
+  },
+  {
+   "id": "mon-qutb-minar",
+   "name": "Qutb Minar",
+   "startYear": 1192,
+   "endYear": 1368,
+   "region": "north",
+   "type": "pillar",
+   "location": {
+    "name": "Mehrauli, Delhi",
+    "lat": 28.5245,
+    "lng": 77.1855,
+    "modern": "Delhi, India"
+   },
+   "context": "The tallest brick minaret in the world, begun by Qutb-ud-din Aibak and completed by Iltutmish and later rulers.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Qutb-ud-din Aibak, Iltutmish, Firuz Shah Tughlaq",
+   "period": "Delhi Sultanate (1192–1368)",
+   "unesco": true,
+   "architecture": "Fluted red sandstone and marble storeys with calligraphic bands; adjacent to the Quwwat-ul-Islam mosque and Iron Pillar.",
+   "significance": "UNESCO World Heritage (1993); an early Indo-Islamic monument."
+  },
+  {
+   "id": "mon-hampi",
+   "name": "Vijayanagara (Hampi) monuments",
+   "startYear": 1336,
+   "endYear": 1565,
+   "region": "south",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Hampi, Karnataka",
+    "lat": 15.335,
+    "lng": 76.46,
+    "modern": "Karnataka, India"
+   },
+   "context": "The ruined capital of the Vijayanagara Empire, a UNESCO World Heritage Site with temples, palaces and bazaars.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Vijayanagara rulers",
+   "period": "Vijayanagara (1336–1565)",
+   "unesco": true,
+   "architecture": "Virupaksha temple, Vittala temple with the stone chariot, Hazara Rama temple, Lotus Mahal and elephant stables.",
+   "significance": "UNESCO World Heritage (1986); one of the largest archaeological sites in India."
+  },
+  {
+   "id": "mon-brihadeeswarar",
+   "name": "Brihadeeswarar Temple, Thanjavur",
+   "startYear": 1003,
+   "endYear": 1010,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Thanjavur, Tamil Nadu",
+    "lat": 10.7828,
+    "lng": 79.1318,
+    "modern": "Tamil Nadu, India"
+   },
+   "context": "The great Chola temple built by Rajaraja Chola I, a UNESCO 'Great Living Chola Temple'.",
+   "sources": [
+    "unesco",
+    "asi",
+    "chola"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Rajaraja Chola I",
+   "period": "Chola (c. 1003–1010)",
+   "unesco": true,
+   "architecture": "Granite vimana rising about 66 metres; monumental Nandi, frescoes and inscriptions.",
+   "significance": "UNESCO World Heritage (1987 as part of the Great Living Chola Temples)."
+  },
+  {
+   "id": "mon-konark",
+   "name": "Konark Sun Temple",
+   "startYear": 1250,
+   "endYear": 1270,
+   "region": "east",
+   "type": "temple",
+   "location": {
+    "name": "Konark, Odisha",
+    "lat": 19.8876,
+    "lng": 86.0945,
+    "modern": "Odisha, India"
+   },
+   "context": "A 13th-century Sun temple designed as a colossal chariot of Surya; a UNESCO World Heritage Site.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Narasimhadeva I (Eastern Ganga)",
+   "period": "Eastern Ganga (c. 1250)",
+   "unesco": true,
+   "architecture": "Stone chariot with 24 carved wheels, horses and a collapsed main tower; Kalinga temple architecture.",
+   "significance": "UNESCO World Heritage (1984)."
+  },
+  {
+   "id": "mon-khajuraho",
+   "name": "Khajuraho Temples",
+   "startYear": 950,
+   "endYear": 1050,
+   "region": "central",
+   "type": "temple",
+   "location": {
+    "name": "Khajuraho, Madhya Pradesh",
+    "lat": 24.8318,
+    "lng": 79.9199,
+    "modern": "Madhya Pradesh, India"
+   },
+   "context": "Group of Nagara-style temples built by the Chandela dynasty, famous for their sculptures.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Chandela dynasty",
+   "period": "Chandela (c. 950–1050)",
+   "unesco": true,
+   "architecture": "Nagara temples with curvilinear shikharas and intricate sculptural bands.",
+   "significance": "UNESCO World Heritage (1986)."
+  },
+  {
+   "id": "mon-ajanta",
+   "name": "Ajanta Caves",
+   "startYear": -200,
+   "endYear": 650,
+   "region": "west",
+   "type": "cave",
+   "location": {
+    "name": "Aurangabad district, Maharashtra",
+    "lat": 20.5519,
+    "lng": 75.7033,
+    "modern": "Maharashtra, India"
+   },
+   "context": "Buddhist rock-cut caves with paintings and sculptures from the Satavahana and Vakataka periods.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Satavahana and Vakataka patrons",
+   "period": "c. 2nd century BCE – 7th century CE",
+   "unesco": true,
+   "architecture": "Cut into a horseshoe-shaped cliff; chaityas, viharas and mural paintings.",
+   "significance": "UNESCO World Heritage (1983); masterpieces of ancient Indian painting."
+  },
+  {
+   "id": "mon-ellora",
+   "name": "Ellora Caves",
+   "startYear": 600,
+   "endYear": 1000,
+   "region": "west",
+   "type": "cave",
+   "location": {
+    "name": "Aurangabad district, Maharashtra",
+    "lat": 20.0269,
+    "lng": 75.1797,
+    "modern": "Maharashtra, India"
+   },
+   "context": "Rock-cut caves representing Buddhist, Hindu and Jain traditions, including the Kailasa temple.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Rashtrakuta and earlier patrons",
+   "period": "c. 6th–10th century CE",
+   "unesco": true,
+   "architecture": "34 caves; the monolithic Kailasa temple carved from a single rock.",
+   "significance": "UNESCO World Heritage (1983)."
+  },
+  {
+   "id": "mon-mahabalipuram",
+   "name": "Group of Monuments at Mahabalipuram",
+   "startYear": 630,
+   "endYear": 728,
+   "region": "south",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Mamallapuram, Tamil Nadu",
+    "lat": 12.6208,
+    "lng": 80.1944,
+    "modern": "Tamil Nadu, India"
+   },
+   "context": "Pallava rock-cut temples and the Shore Temple, a UNESCO World Heritage Site.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Pallava rulers (Mahendravarman I, Narasimhavarman I)",
+   "period": "Pallava (7th–8th century)",
+   "unesco": true,
+   "architecture": "Pancha Rathas, Arjuna's Penance, Varaha cave and the Shore Temple.",
+   "significance": "UNESCO World Heritage (1984)."
+  },
+  {
+   "id": "mon-sanchi",
+   "name": "Sanchi Stupa",
+   "startYear": -300,
+   "endYear": -100,
+   "region": "central",
+   "type": "stupa",
+   "location": {
+    "name": "Sanchi, Madhya Pradesh",
+    "lat": 23.4795,
+    "lng": 77.7397,
+    "modern": "Madhya Pradesh, India"
+   },
+   "context": "Buddhist complex centred on the Great Stupa, originally begun under Ashoka and expanded by the Shungas and Satavahanas.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Ashoka; later Shunga and Satavahana patrons",
+   "period": "c. 3rd century BCE – 1st century CE",
+   "unesco": true,
+   "architecture": "Hemispherical stupa with carved gateways (toranas) and the Ashokan pillar.",
+   "significance": "UNESCO World Heritage (1989)."
+  },
+  {
+   "id": "mon-nalanda",
+   "name": "Nalanda Mahavihara",
+   "startYear": 427,
+   "endYear": 1197,
+   "region": "east",
+   "type": "monastery",
+   "location": {
+    "name": "Nalanda, Bihar",
+    "lat": 25.1366,
+    "lng": 85.4443,
+    "modern": "Bihar, India"
+   },
+   "context": "One of the world's earliest residential universities, a centre of Buddhist and other scholarship for centuries.",
+   "sources": [
+    "unesco",
+    "asi",
+    "asiNalanda"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Gupta and later patrons",
+   "period": "c. 5th–12th century CE",
+   "unesco": true,
+   "architecture": "Monastic cells, temples and stupas; extensive excavated brick structures.",
+   "significance": "UNESCO World Heritage (2016); a landmark of ancient Indian education."
+  },
+  {
+   "id": "mon-mahabodhi",
+   "name": "Mahabodhi Temple Complex, Bodh Gaya",
+   "startYear": -250,
+   "endYear": 600,
+   "region": "east",
+   "type": "temple",
+   "location": {
+    "name": "Bodh Gaya, Bihar",
+    "lat": 24.6957,
+    "lng": 84.9913,
+    "modern": "Bihar, India"
+   },
+   "context": "The temple marking the site of the Buddha's enlightenment, with the descendant of the Bodhi tree.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Ashoka and later patrons",
+   "period": "c. 3rd century BCE onwards",
+   "unesco": true,
+   "architecture": "Brick temple with a tall shikhara; the Bodhi tree and the Vajrasana.",
+   "significance": "UNESCO World Heritage (2002); the holiest site of Buddhism."
+  },
+  {
+   "id": "mon-chola-temples",
+   "name": "Great Living Chola Temples (Gangaikonda Cholapuram, Darasuram)",
+   "startYear": 1014,
+   "endYear": 1250,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Tamil Nadu",
+    "lat": 11.2,
+    "lng": 79.4,
+    "modern": "Tamil Nadu, India"
+   },
+   "context": "The Brihadeeswarar temple at Thanjavur, the temple at Gangaikonda Cholapuram and the Airavatesvara temple at Darasuram.",
+   "sources": [
+    "unesco",
+    "chola"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Chola rulers",
+   "period": "Chola (11th–12th century)",
+   "unesco": true,
+   "significance": "UNESCO World Heritage (1987, extended 2004)."
+  },
+  {
+   "id": "mon-sarnath",
+   "name": "Sarnath",
+   "startYear": -250,
+   "endYear": 500,
+   "region": "north",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Sarnath, Uttar Pradesh",
+    "lat": 25.3811,
+    "lng": 83.0214,
+    "modern": "Uttar Pradesh, India"
+   },
+   "context": "The site of the Buddha's first sermon, with the Ashokan Lion Capital and Dhamek Stupa.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Ashoka and later patrons",
+   "period": "c. 3rd century BCE onwards",
+   "significance": "The Lion Capital from Sarnath is India's national emblem."
+  },
+  {
+   "id": "mon-humayuns-tomb",
+   "name": "Humayun's Tomb",
+   "startYear": 1565,
+   "endYear": 1572,
+   "region": "north",
+   "type": "tomb",
+   "location": {
+    "name": "Delhi",
+    "lat": 28.5933,
+    "lng": 77.2507,
+    "modern": "Delhi, India"
+   },
+   "context": "The first great garden-tomb of the Mughal period, built by Hamida Banu Begum.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Hamida Banu Begum",
+   "period": "Mughal (1565–1572)",
+   "unesco": true,
+   "architecture": "Charbagh garden, red sandstone and white marble, prototype of the Taj Mahal.",
+   "significance": "UNESCO World Heritage (1993)."
+  },
+  {
+   "id": "mon-agra-fort",
+   "name": "Agra Fort",
+   "startYear": 1565,
+   "endYear": 1573,
+   "region": "north",
+   "type": "fort",
+   "location": {
+    "name": "Agra, Uttar Pradesh",
+    "lat": 27.1795,
+    "lng": 78.0211,
+    "modern": "Uttar Pradesh, India"
+   },
+   "context": "Mughal fort of red sandstone, the residence of the emperors until Delhi became the capital.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Akbar (with earlier layers)",
+   "period": "Mughal (1565–1573)",
+   "unesco": true,
+   "significance": "UNESCO World Heritage (1983)."
+  },
+  {
+   "id": "mon-fatehpur-sikri",
+   "name": "Fatehpur Sikri",
+   "startYear": 1571,
+   "endYear": 1585,
+   "region": "north",
+   "type": "palace",
+   "location": {
+    "name": "Fatehpur Sikri, Uttar Pradesh",
+    "lat": 27.094,
+    "lng": 77.667,
+    "modern": "Uttar Pradesh, India"
+   },
+   "context": "Akbar's short-lived capital, with the Buland Darwaza and the Panch Mahal.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Akbar",
+   "period": "Mughal (1571–1585)",
+   "unesco": true,
+   "significance": "UNESCO World Heritage (1986)."
+  },
+  {
+   "id": "mon-jama-masjid",
+   "name": "Jama Masjid, Delhi",
+   "startYear": 1644,
+   "endYear": 1656,
+   "region": "north",
+   "type": "mosque",
+   "location": {
+    "name": "Delhi",
+    "lat": 28.6507,
+    "lng": 77.2334,
+    "modern": "Delhi, India"
+   },
+   "context": "Shah Jahan's principal congregational mosque in Delhi, with a vast courtyard and red sandstone and marble facade.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Shah Jahan",
+   "period": "Mughal (1644–1656)",
+   "significance": "One of the largest mosques in India."
+  },
+  {
+   "id": "mon-golden-temple",
+   "name": "Harmandir Sahib (Golden Temple)",
+   "startYear": 1581,
+   "endYear": 1604,
+   "region": "north",
+   "type": "temple",
+   "location": {
+    "name": "Amritsar, Punjab",
+    "lat": 31.62,
+    "lng": 74.8765,
+    "modern": "Punjab, India"
+   },
+   "context": "The holiest Sikh gurdwara, founded by Guru Ram Das and completed by Guru Arjan, later gilded by Maharaja Ranjit Singh.",
+   "sources": [
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Guru Ram Das, Guru Arjan; Ranjit Singh",
+   "period": "Sikh (1581–1604; gilded 1830)",
+   "significance": "The central spiritual and cultural site of Sikhism."
+  },
+  {
+   "id": "mon-charminar",
+   "name": "Charminar",
+   "startYear": 1591,
+   "endYear": 1591,
+   "region": "south",
+   "type": "other",
+   "location": {
+    "name": "Hyderabad, Telangana",
+    "lat": 17.3616,
+    "lng": 78.4747,
+    "modern": "Telangana, India"
+   },
+   "context": "The four-minaret gateway built by Muhammad Quli Qutb Shah, the emblem of Hyderabad.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Muhammad Quli Qutb Shah",
+   "period": "Qutb Shahi (1591)"
+  },
+  {
+   "id": "mon-golconda",
+   "name": "Golconda Fort",
+   "startYear": 1143,
+   "endYear": 1600,
+   "region": "south",
+   "type": "fort",
+   "location": {
+    "name": "Hyderabad, Telangana",
+    "lat": 17.3833,
+    "lng": 78.4011,
+    "modern": "Telangana, India"
+   },
+   "context": "A hill fort and diamond-trading centre of the Qutb Shahi sultans.",
+   "sources": [
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Kakatiya and Qutb Shahi rulers",
+   "period": "c. 12th–17th century"
+  },
+  {
+   "id": "mon-gateway-india",
+   "name": "Gateway of India",
+   "startYear": 1911,
+   "endYear": 1924,
+   "region": "west",
+   "type": "other",
+   "location": {
+    "name": "Mumbai, Maharashtra",
+    "lat": 18.9217,
+    "lng": 72.8347,
+    "modern": "Maharashtra, India"
+   },
+   "context": "The Basalt arch on Mumbai's waterfront, built to commemorate King George V's 1911 visit.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "George Wittet (architect); British administration",
+   "period": "Colonial (1911–1924)"
+  },
+  {
+   "id": "mon-india-gate",
+   "name": "India Gate",
+   "startYear": 1921,
+   "endYear": 1931,
+   "region": "north",
+   "type": "other",
+   "location": {
+    "name": "New Delhi",
+    "lat": 28.6129,
+    "lng": 77.2295,
+    "modern": "Delhi, India"
+   },
+   "context": "The All India War Memorial arch commemorating Indian soldiers who died in the First World War.",
+   "sources": [
+    "culture",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Sir Edwin Lutyens",
+   "period": "Colonial (1921–1931)",
+   "significance": "A national war memorial; the Amar Jawan Jyoti and the National War Memorial nearby."
+  },
+  {
+   "id": "mon-victoria-memorial",
+   "name": "Victoria Memorial",
+   "startYear": 1906,
+   "endYear": 1921,
+   "region": "east",
+   "type": "other",
+   "location": {
+    "name": "Kolkata, West Bengal",
+    "lat": 22.5448,
+    "lng": 88.3426,
+    "modern": "West Bengal, India"
+   },
+   "context": "A marble memorial museum to Queen Victoria in Kolkata, blending Indo-Saracenic and European styles.",
+   "sources": [
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Sir William Emerson",
+   "period": "Colonial (1906–1921)"
+  },
+  {
+   "id": "mon-mysore-palace",
+   "name": "Mysore Palace",
+   "startYear": 1897,
+   "endYear": 1912,
+   "region": "south",
+   "type": "palace",
+   "location": {
+    "name": "Mysore, Karnataka",
+    "lat": 12.3052,
+    "lng": 76.6552,
+    "modern": "Karnataka, India"
+   },
+   "context": "The Wadiyar palace, an Indo-Saracenic landmark and the centre of Dasara celebrations.",
+   "sources": [
+    "culture",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Wadiyar dynasty (architect Henry Irwin)",
+   "period": "Colonial-era princely state (1897–1912)"
+  },
+  {
+   "id": "mon-meenakshi",
+   "name": "Meenakshi Amman Temple, Madurai",
+   "startYear": 1200,
+   "endYear": 1600,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Madurai, Tamil Nadu",
+    "lat": 9.9195,
+    "lng": 78.1193,
+    "modern": "Tamil Nadu, India"
+   },
+   "context": "The great temple complex of Madurai with its gopurams, rebuilt largely under the Nayakas.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Pandya and Nayaka rulers",
+   "period": "c. 13th–17th century"
+  },
+  {
+   "id": "mon-kailasa-ellora",
+   "name": "Kailasa Temple, Ellora",
+   "startYear": 756,
+   "endYear": 773,
+   "region": "west",
+   "type": "cave",
+   "location": {
+    "name": "Ellora, Maharashtra",
+    "lat": 20.0269,
+    "lng": 75.1797,
+    "modern": "Maharashtra, India"
+   },
+   "context": "The monolithic Shiva temple carved from a single rock under the Rashtrakuta king Krishna I.",
+   "sources": [
+    "asi",
+    "unesco"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Krishna I (Rashtrakuta)",
+   "period": "Rashtrakuta (c. 756–773)"
+  },
+  {
+   "id": "mon-mahabalipuram-shore",
+   "name": "Shore Temple, Mahabalipuram",
+   "startYear": 700,
+   "endYear": 728,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Mamallapuram, Tamil Nadu",
+    "lat": 12.6165,
+    "lng": 80.1994,
+    "modern": "Tamil Nadu, India"
+   },
+   "context": "The structural granite temple on the shore, one of the earliest South Indian stone temples.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Narasimhavarman II (Rajasimha)",
+   "period": "Pallava (c. 700–728)",
+   "unesco": true
+  },
+  {
+   "id": "mon-bodhgaya",
+   "name": "Bodh Gaya — Vajrasana and Bodhi Tree",
+   "startYear": -500,
+   "endYear": 600,
+   "region": "east",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Bodh Gaya, Bihar",
+    "lat": 24.695,
+    "lng": 84.991,
+    "modern": "Bihar, India"
+   },
+   "context": "The site of the Buddha's enlightenment under the Bodhi tree.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Ashoka and later patrons",
+   "period": "c. 3rd century BCE onwards",
+   "unesco": true
+  },
+  {
+   "id": "mon-dholavira",
+   "name": "Dholavira",
+   "startYear": -3000,
+   "endYear": -1500,
+   "region": "west",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Kutch, Gujarat",
+    "lat": 23.8866,
+    "lng": 70.2139,
+    "modern": "Gujarat, India"
+   },
+   "context": "A major Harappan city in the Rann of Kutch, known for its water management and signboard inscription.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Harappan civilisation",
+   "period": "Indus Valley (c. 3000–1500 BCE)",
+   "unesco": true,
+   "significance": "UNESCO World Heritage (2021); the most water-engineered Harappan site."
+  },
+  {
+   "id": "mon-mohenjodaro",
+   "name": "Mohenjo-daro",
+   "startYear": -2600,
+   "endYear": -1900,
+   "region": "north",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Sindh, Pakistan",
+    "lat": 27.3294,
+    "lng": 68.1386,
+    "modern": "Sindh, Pakistan"
+   },
+   "context": "The largest-known Harappan city, with the Great Bath, granaries and grid streets.",
+   "sources": [
+    "unesco",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Harappan civilisation",
+   "period": "Mature Harappan (c. 2600–1900 BCE)",
+   "unesco": true,
+   "significance": "UNESCO World Heritage (1980)."
+  },
+  {
+   "id": "mon-harappa",
+   "name": "Harappa",
+   "startYear": -2600,
+   "endYear": -1900,
+   "region": "north",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Punjab, Pakistan",
+    "lat": 30.6284,
+    "lng": 72.864,
+    "modern": "Punjab, Pakistan"
+   },
+   "context": "One of the two type-sites of the Harappan civilisation, with granaries and workers' quarters.",
+   "sources": [
+    "asi",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Harappan civilisation",
+   "period": "Mature Harappan (c. 2600–1900 BCE)"
+  },
+  {
+   "id": "mon-great-bath",
+   "name": "Great Bath, Mohenjo-daro",
+   "startYear": -2500,
+   "endYear": -2000,
+   "region": "north",
+   "type": "archaeological-site",
+   "location": {
+    "name": "Mohenjo-daro, Sindh",
+    "lat": 27.329,
+    "lng": 68.138,
+    "modern": "Sindh, Pakistan"
+   },
+   "context": "A large public water tank at Mohenjo-daro, one of the earliest public water structures known.",
+   "sources": [
+    "asi",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Harappan civilisation",
+   "period": "Mature Harappan (c. 2500 BCE)"
+  },
+  {
+   "id": "mon-nashik-kumbh",
+   "name": "Kumbh Mela ghats, Nashik",
+   "startYear": 1200,
+   "endYear": 1700,
+   "region": "west",
+   "type": "other",
+   "location": {
+    "name": "Nashik, Maharashtra",
+    "lat": 20.0,
+    "lng": 73.79,
+    "modern": "Maharashtra, India"
+   },
+   "context": "The river ghats of Nashik associated with the Kumbh Mela and Peshwa-era patronage.",
+   "sources": [
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Peshwa and earlier patrons",
+   "period": "Medieval–early modern"
+  },
+  {
+   "id": "mon-belur",
+   "name": "Chennakeshava Temple, Belur",
+   "startYear": 1117,
+   "endYear": 1117,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Belur, Karnataka",
+    "lat": 13.1643,
+    "lng": 75.8656,
+    "modern": "Karnataka, India"
+   },
+   "context": "A Hoysala masterpiece commissioned by King Vishnuvardhana, with intricate soapstone carving.",
+   "sources": [
+    "asi",
+    "unesco"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Vishnuvardhana (Hoysala)",
+   "period": "Hoysala (1117)"
+  },
+  {
+   "id": "mon-halebidu",
+   "name": "Hoysaleswara Temple, Halebidu",
+   "startYear": 1121,
+   "endYear": 1121,
+   "region": "south",
+   "type": "temple",
+   "location": {
+    "name": "Halebidu, Karnataka",
+    "lat": 13.212,
+    "lng": 75.991,
+    "modern": "Karnataka, India"
+   },
+   "context": "The Hoysala capital's great Shiva temple, renowned for its sculptural friezes.",
+   "sources": [
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Hoysala rulers",
+   "period": "Hoysala (12th century)"
+  },
+  {
+   "id": "mon-somanath",
+   "name": "Somnath Temple",
+   "startYear": 950,
+   "endYear": 1000,
+   "region": "west",
+   "type": "temple",
+   "location": {
+    "name": "Prabhas Patan, Gujarat",
+    "lat": 20.888,
+    "lng": 70.401,
+    "modern": "Gujarat, India"
+   },
+   "context": "The celebrated Shiva temple on the Saurashtra coast, repeatedly rebuilt after medieval raids.",
+   "sources": [
+    "culture",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Solanki (Chaulukya) rulers; later rebuilt",
+   "period": "Medieval and modern reconstructions",
+   "certainty": "fact"
+  },
+  {
+   "id": "mon-ranakpur",
+   "name": "Ranakpur Jain Temple",
+   "startYear": 1389,
+   "endYear": 1458,
+   "region": "north",
+   "type": "temple",
+   "location": {
+    "name": "Ranakpur, Rajasthan",
+    "lat": 25.116,
+    "lng": 73.471,
+    "modern": "Rajasthan, India"
+   },
+   "context": "A large marble Jain temple with 1,444 carved pillars, built under the Mewar rulers' patronage.",
+   "sources": [
+    "culture",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Dharana Shah; Mewar patronage",
+   "period": "Mewar (15th century)"
+  },
+  {
+   "id": "mon-dilwara",
+   "name": "Dilwara Temples, Mount Abu",
+   "startYear": 1031,
+   "endYear": 1230,
+   "region": "west",
+   "type": "temple",
+   "location": {
+    "name": "Mount Abu, Rajasthan",
+    "lat": 24.609,
+    "lng": 72.705,
+    "modern": "Rajasthan, India"
+   },
+   "context": "Jain marble temples of the Solanki period, famous for their intricate ceilings and carvings.",
+   "sources": [
+    "asi",
+    "culture"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "builtBy": "Solanki and Jain patrons",
+   "period": "c. 11th–13th century"
+  }
+ ]
+}

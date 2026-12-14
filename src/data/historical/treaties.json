@@ -1,0 +1,545 @@
+{
+ "meta": {
+  "id": "treaties",
+  "title": "Treaties and political agreements",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Structured records of treaties and political agreements involving Indian polities and colonial powers, with parties, terms and consequences."
+ },
+ "records": [
+  {
+   "id": "treaty-purandar",
+   "name": "Treaty of Purandar (1665)",
+   "startYear": 1665,
+   "endYear": 1665,
+   "region": "west",
+   "context": "Shivaji's agreement with the Mughal commander Mirza Raja Jai Singh after the siege of Purandar fort.",
+   "sources": [
+    "maratha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Maratha Swarajya",
+    "Mughal Empire"
+   ],
+   "signatories": [
+    "Shivaji",
+    "Mirza Raja Jai Singh I"
+   ],
+   "terms": [
+    "Shivaji ceded 23 forts to the Mughals",
+    "Accepted Mughal service in the Deccan",
+    "Retained a reduced independent domain around Raigad"
+   ],
+   "consequences": [
+    "Temporary Maratha–Mughal accommodation",
+    "Shivaji later broke with Mughal service and resumed resistance"
+   ],
+   "tags": [
+    "maratha",
+    "mughal",
+    "early-modern"
+   ]
+  },
+  {
+   "id": "treaty-sugauli",
+   "name": "Treaty of Sugauli (1816)",
+   "startYear": 1816,
+   "endYear": 1816,
+   "region": "himalaya",
+   "context": "Ended the Anglo-Nepalese (Gurkha) War between the British East India Company and the Kingdom of Nepal.",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "East India Company",
+    "Kingdom of Nepal"
+   ],
+   "signatories": [
+    "British plenipotentiaries",
+    "Nepalese court"
+   ],
+   "terms": [
+    "Nepal ceded Kumaon, Garhwal and other hill territories to the British",
+    "Territorial adjustments along the Tarai",
+    "British resident stationed at Kathmandu"
+   ],
+   "consequences": [
+    "Fixed the modern India–Nepal boundary in broad outline",
+    "Brought Kumaon and Garhwal under British administration"
+   ],
+   "tags": [
+    "colonial",
+    "himalaya",
+    "nepal"
+   ]
+  },
+  {
+   "id": "treaty-srirangapatna-1792",
+   "name": "Treaty of Seringapatam (1792)",
+   "startYear": 1792,
+   "endYear": 1792,
+   "region": "south",
+   "context": "Ended the Third Anglo–Mysore War between Tipu Sultan and the British with their allies.",
+   "sources": [
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Kingdom of Mysore",
+    "British East India Company",
+    "Hyderabad (Nizam)",
+    "Maratha Confederacy"
+   ],
+   "signatories": [
+    "Tipu Sultan",
+    "Lord Cornwallis"
+   ],
+   "terms": [
+    "Mysore ceded roughly half its territory",
+    "War indemnity imposed on Mysore",
+    "Hostages exchanged until payment"
+   ],
+   "consequences": [
+    "Weakened Mysore substantially",
+    "Strengthened British position in the south"
+   ],
+   "tags": [
+    "colonial",
+    "mysore",
+    "south"
+   ]
+  },
+  {
+   "id": "treaty-mysore-1799",
+   "name": "Partition of Mysore after Seringapatam (1799)",
+   "startYear": 1799,
+   "endYear": 1799,
+   "region": "south",
+   "context": "Settlement following the Fourth Anglo–Mysore War and the death of Tipu Sultan.",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British East India Company",
+    "Hyderabad",
+    "Wodeyar dynasty"
+   ],
+   "terms": [
+    "The Wodeyar dynasty was restored to a reduced Mysore kingdom",
+    "Coimbatore and other districts annexed by the British",
+    "A subsidiary alliance was imposed"
+   ],
+   "consequences": [
+    "British paramountcy consolidated in southern India",
+    "Mysore became a princely state under the Wodeyars"
+   ],
+   "tags": [
+    "colonial",
+    "mysore",
+    "south"
+   ]
+  },
+  {
+   "id": "treaty-bassein",
+   "name": "Treaty of Bassein (1802)",
+   "startYear": 1802,
+   "endYear": 1802,
+   "region": "west",
+   "context": "A subsidiary alliance treaty between the Peshwa Baji Rao II and the British, following the Battle of Poona.",
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Maratha Peshwa",
+    "British East India Company"
+   ],
+   "signatories": [
+    "Baji Rao II",
+    "Lord Wellesley"
+   ],
+   "terms": [
+    "A British subsidiary force stationed in Peshwa territory",
+    "Peshwa to accept British arbitration in external relations",
+    "Subsidy paid by the Peshwa"
+   ],
+   "consequences": [
+    "Triggered the Second Anglo–Maratha War",
+    "Divided the Maratha confederacy"
+   ],
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "treaty-deogaon",
+   "name": "Treaty of Deogaon (1803)",
+   "startYear": 1803,
+   "endYear": 1803,
+   "region": "central",
+   "context": "Settlement with the Bhonsle ruler of Nagpur after the Second Anglo–Maratha War.",
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Bhonsle of Nagpur",
+    "British East India Company"
+   ],
+   "terms": [
+    "Ceded Cuttack and territories in western Odisha",
+    "Accepted a subsidiary alliance",
+    "British overland access between Bengal and the Deccan"
+   ],
+   "consequences": [
+    "British control of the Odisha coast",
+    "Weakened the Maratha confederacy"
+   ],
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "treaty-surji-anjangaon",
+   "name": "Treaty of Surji-Anjangaon (1803)",
+   "startYear": 1803,
+   "endYear": 1803,
+   "region": "central",
+   "context": "Settlement with Daulat Rao Sindhia of Gwalior after the Second Anglo–Maratha War.",
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Sindhia of Gwalior",
+    "British East India Company"
+   ],
+   "terms": [
+    "Ceded territories in the Yamuna–Ganga doab",
+    "Accepted a subsidiary alliance",
+    "Allowed British control of the Delhi region"
+   ],
+   "consequences": [
+    "British dominance of north India",
+    "Sindhia retained a large princely state under paramountcy"
+   ],
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "treaty-rajaghat",
+   "name": "Treaty of Rajghat (1805)",
+   "startYear": 1805,
+   "endYear": 1805,
+   "region": "central",
+   "context": "Revised settlement with Sindhia, restoring some territory after the Second Anglo–Maratha War.",
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Sindhia of Gwalior",
+    "British East India Company"
+   ],
+   "signatories": [
+    "Lord Cornwallis"
+   ],
+   "terms": [
+    "Partial restoration of territory to Sindhia",
+    "Recognition of Sindhia's continuing autonomy in internal affairs"
+   ],
+   "consequences": [
+    "Showed limits of British annexation at the time",
+    "Set the pattern for princely-state treaties"
+   ],
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "treaty-amritsar-1846",
+   "name": "Treaty of Lahore (1846)",
+   "startYear": 1846,
+   "endYear": 1846,
+   "region": "north",
+   "context": "Ended the First Anglo–Sikh War between the British and the Sikh Empire.",
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Sikh Empire",
+    "British East India Company"
+   ],
+   "terms": [
+    "Sikh state ceded the Jalandhar Doab and Kashmir",
+    "British resident at Lahore",
+    "A British-controlled council governed the state"
+   ],
+   "consequences": [
+    "Reduced Sikh power",
+    "Kashmir transferred to Gulab Singh under a separate sale"
+   ],
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "treaty-1849-punjab",
+   "name": "Annexation of Punjab (1849)",
+   "startYear": 1849,
+   "endYear": 1849,
+   "region": "north",
+   "context": "Settlement after the Second Anglo–Sikh War, ending the Sikh Empire.",
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British East India Company",
+    "Sikh Empire"
+   ],
+   "terms": [
+    "Punjab annexed to British India",
+    "Board of Administration established",
+    "Dogra and hill chiefs recognised as princely rulers"
+   ],
+   "consequences": [
+    "British control of the northwest frontier",
+    "Punjab later a key region of the British Indian Army"
+   ],
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "treaty-yandabo-full",
+   "name": "Treaty of Yandabo (1826)",
+   "startYear": 1826,
+   "endYear": 1826,
+   "region": "northeast",
+   "context": "Ended the First Anglo–Burmese War between the British and the Konbaung dynasty.",
+   "sources": [
+    "ahom",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British East India Company",
+    "Kingdom of Burma"
+   ],
+   "signatories": [
+    "British envoys",
+    "Burmese court"
+   ],
+   "terms": [
+    "Burma ceded Assam, Manipur, Arakan and Tenasserim",
+    "Indemnity paid to the British",
+    "Commercial treaty provisions"
+   ],
+   "consequences": [
+    "British control extended into the Northeast",
+    "Changes to the Assam and Manipur political order"
+   ],
+   "tags": [
+    "colonial",
+    "northeast",
+    "burma"
+   ]
+  },
+  {
+   "id": "treaty-anglo-oman-1798",
+   "name": "Anglo–Omani Treaty (1798)",
+   "startYear": 1798,
+   "endYear": 1798,
+   "region": "overseas",
+   "context": "Treaty between the British East India Company and the Sultan of Muscat against French influence in the Gulf and Indian Ocean.",
+   "sources": [
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British East India Company",
+    "Sultanate of Muscat and Oman"
+   ],
+   "terms": [
+    "Mutual cooperation against French interests",
+    "Trade and residency privileges for the British in Muscat"
+   ],
+   "consequences": [
+    "British maritime influence in the western Indian Ocean",
+    "Protection of the India–Gulf trade routes"
+   ],
+   "tags": [
+    "colonial",
+    "maritime",
+    "gulf"
+   ]
+  },
+  {
+   "id": "treaty-anglo-siam-1826",
+   "name": "Burney Treaty (Anglo–Siamese, 1826)",
+   "startYear": 1826,
+   "endYear": 1826,
+   "region": "overseas",
+   "context": "Treaty between the British and Siam (Thailand) defining trade and territorial understandings in the Malay Peninsula.",
+   "sources": [
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British East India Company",
+    "Kingdom of Siam"
+   ],
+   "terms": [
+    "Trade regulations between the parties",
+    "Mutual recognition of territorial spheres in the peninsula"
+   ],
+   "consequences": [
+    "Set the frame for British–Siamese relations for decades"
+   ],
+   "tags": [
+    "colonial",
+    "maritime",
+    "southeast-asia"
+   ]
+  },
+  {
+   "id": "treaty-gandamak-1879",
+   "name": "Treaty of Gandamak (1879)",
+   "startYear": 1879,
+   "endYear": 1879,
+   "region": "north",
+   "context": "Treaty ending the first phase of the Second Anglo–Afghan War.",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British Empire",
+    "Emirate of Afghanistan"
+   ],
+   "signatories": [
+    "Sir Pierre Louis Napoleon Cavagnari",
+    "Emir Yaqub Khan"
+   ],
+   "terms": [
+    "Afghanistan ceded control of its foreign affairs to Britain",
+    "British controlled the Khyber and Kurram passes",
+    "A British resident was posted in Kabul"
+   ],
+   "consequences": [
+    "Set the frame for the Durand Line of 1893",
+    "Strategic buffer against the Russian Empire"
+   ],
+   "tags": [
+    "colonial",
+    "northwest",
+    "afghanistan"
+   ]
+  },
+  {
+   "id": "treaty-durand",
+   "name": "Durand Line Agreement (1893)",
+   "startYear": 1893,
+   "endYear": 1893,
+   "region": "north",
+   "context": "The boundary agreement between British India and Afghanistan, named after Sir Mortimer Durand.",
+   "sources": [
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "British India",
+    "Emirate of Afghanistan"
+   ],
+   "signatories": [
+    "Sir Mortimer Durand",
+    "Abdur Rahman Khan"
+   ],
+   "terms": [
+    "A boundary line delineated across the tribal areas",
+    "Free movement for trans-border tribes for a limited period",
+    "British subsidies to the Afghan ruler"
+   ],
+   "consequences": [
+    "The line became the modern Pakistan–Afghanistan border",
+    "A long-contested frontier in the region"
+   ],
+   "tags": [
+    "colonial",
+    "northwest",
+    "afghanistan",
+    "boundary"
+   ]
+  },
+  {
+   "id": "treaty-amritsar-1809",
+   "name": "Treaty of Amritsar (1809)",
+   "startYear": 1809,
+   "endYear": 1809,
+   "region": "north",
+   "context": "Treaty of Amritsar between the Sikh Empire and the British East India Company fixing the Sutlej boundary.",
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "parties": [
+    "Sikh Empire",
+    "British East India Company"
+   ],
+   "signatories": [
+    "Maharaja Ranjit Singh",
+    "Charles Metcalfe"
+   ],
+   "terms": [
+    "The Sutlej fixed as the boundary between Sikh and British spheres",
+    "Ranjit Singh agreed not to expand south of the Sutlej"
+   ],
+   "consequences": [
+    "Stabilised the Sikh–British frontier for decades",
+    "Left the Cis-Sutlej states under British protection"
+   ],
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  }
+ ]
+}

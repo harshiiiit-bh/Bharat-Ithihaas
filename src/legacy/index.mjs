@@ -1,0 +1,57 @@
+// Ordered entry for the legacy runtime.
+// Import order is significant: it reproduces the original single <script> order.
+import './visualizations/ambient/galaxy.mjs';
+import './data/era-themes.mjs';
+import './data/eras.mjs';
+import './data/quotes.mjs';
+import './data/ticks.mjs';
+import './utils/clock.mjs';
+import './features/gate/gate-shell.mjs';
+import './services/lazy-data.mjs';
+import './features/quiz/historian.mjs';
+import './features/gate/gate-behavior.mjs';
+import './features/gate/welcome-popup.mjs';
+import './features/home/era-grid.mjs';
+import './data/monuments.mjs';
+import './features/home/monuments-grid.mjs';
+import './data/empire-timeline.mjs';
+import './visualizations/empire-chart.mjs';
+import './data/timeline-bands.mjs';
+import './features/timeline/timeline.mjs';
+import './features/search/gateway.mjs';
+import './services/wikipedia.mjs';
+import './services/storage.mjs';
+import './services/dossier-cache.mjs';
+import './services/wikipedia-api.mjs';
+import './utils/text.mjs';
+import './features/result/sections.mjs';
+import './utils/narrative.mjs';
+import './features/result/empire-map.mjs';
+import './data/topic-graph.mjs';
+import './features/journey.mjs';
+import './features/reading-depth.mjs';
+import './services/dossier-builder.mjs';
+import './features/search/run-query.mjs';
+import './features/result/render.mjs';
+import './features/topic-hub.mjs';
+import './core/overlay.mjs';
+import './features/result/graph-view.mjs';
+import './features/result/pdf-export.mjs';
+import './features/on-this-day.mjs';
+import './features/quiz/topic-quiz.mjs';
+import './features/quiz/scholar-record.mjs';
+import './features/story/story-mode.mjs';
+import './features/quiz/guess-mode.mjs';
+import './features/discovery.mjs';
+import './features/home/category-explore.mjs';
+import './features/home/ui-enhancements.mjs';
+import './core/toast.mjs';
+import './features/search/search-history.mjs';
+import './features/home/ui-enhancements-2.mjs';
+import './core/keyboard-shortcuts.mjs';
+import './features/result/copy-button.mjs';
+import './features/home/ui-enhancements-3.mjs';
+import './features/explore-more.mjs';
+
+// Inline-handler bridge (exposes module-scoped handlers used by inline onclick)
+import './bridge.mjs';
