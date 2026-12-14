@@ -74,6 +74,7 @@ An expansion of the v4 Bharat Systems layer (no existing system was removed):
 ### v4 — "Bharat Systems"
 - **Global Quick Search** — open the local historical archive from anywhere with `Ctrl/⌘+K`, `/`, or the header button; navigate ranked matches with arrow keys and open them directly in Studio Search. Works entirely against the curated offline registry.
 - **Private Research Desk** — save archive records, attach private notes and tags, search/filter/sort the reading list, print it, and export/import JSON backups. Data stays in browser storage; import validates versions, known record IDs, string lengths and file size, and clear only removes Research Desk data.
+- **3D Chronosphere** — a lazy-loaded, interactive WebGL globe mapped from geolocated archive records; rotate, zoom, filter record layers and historical dates, inspect sourced entries, and use an accessible list fallback on devices without WebGL.
 - **Interactive Historical Atlas** (Leaflet): accurate base geography from
   local GeoJSON (states + full subcontinent outline incl. Northeast, Himalaya
   and islands), a period selector, a timeline slider, layer controls for

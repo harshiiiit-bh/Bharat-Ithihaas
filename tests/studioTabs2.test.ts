@@ -31,6 +31,7 @@ describe('studio 2.0 tab wiring', () => {
     studio.initStudio();
     await new Promise((r) => setTimeout(r, 30));
     const tabs = ['intelligence', 'civdeep', 'regions', 'diplomacy', 'econ-soc', 'military', 'ops2', 'family', 'analytics', 'assistant', 'coverage'];
+    expect(document.querySelector('.studio-tab[data-tab="chronosphere"]')).toBeTruthy();
     for (const tab of tabs) {
       const btn = document.querySelector(`.studio-tab[data-tab="${tab}"]`) as HTMLElement;
       expect(btn, `tab ${tab} exists`).toBeTruthy();
