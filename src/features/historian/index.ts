@@ -8,8 +8,10 @@ export function initHistorian(): void {
     // Defer Leaflet + the atlas until its section is near the viewport; the
     // studio loads immediately since it is lightweight and text-first.
     const loadAtlas = () => {
-      import('../atlas/index').then((m) => m.initAtlas()).catch((err) => console.error('[historian] atlas init failed', err));
-      import('../warroom/index').then((m) => m.initWarRoom()).catch((err) => console.error('[historian] warroom init failed', err));
+      import('../atlas/index')
+        .then((m) => { m.initAtlas(); return import('../warroom/index'); })
+        .then((m) => m.initWarRoom())
+        .catch((err) => console.error('[historian] atlas/warroom init failed', err));
     };
     const anchor = document.getElementById('empire-chart-sec') || document.getElementById('timeline-sec');
     if (anchor && 'IntersectionObserver' in window) {

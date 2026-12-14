@@ -8,16 +8,19 @@
 // All traversal is bidirectional. No duplicate entities: ids are canonical.
 import {
   dynasties, battles, operations, rulers, monuments, documents, modern, civilizations, treaties,
+  operationsExtra, diplomacy, militaryOrganizations, economicHistory, socialHistory, peopleNetwork, regions,
 } from './registry';
 import type { HistoryRecordBase } from '../types/history';
 import linksRaw from '../data/historical/entity-links.json';
 import deepRaw from '../data/historical/civilisations-deep.json';
 import extraRulersRaw from '../data/historical/entity-rulers.json';
 import warsRaw from '../data/historical/entity-wars.json';
+import peopleRaw from '../data/historical/people-network.json';
 
 export type EntityKind =
   | 'dynasty' | 'ruler' | 'conflict' | 'operation' | 'monument'
-  | 'document' | 'milestone' | 'comparison' | 'treaty' | 'civilisation';
+  | 'document' | 'milestone' | 'comparison' | 'treaty' | 'civilisation'
+  | 'person' | 'diplomacy' | 'institution' | 'economy' | 'society' | 'region';
 
 export interface EntityNode {
   id: string;
@@ -55,7 +58,20 @@ const RELATION_LABEL: Record<string, string> = {
   'same-dynasty': 'same dynasty',
   'shared-personality': 'shared personality',
   'same-theatre': 'same theatre',
-};
+  'parent-of': 'parent of',
+  'child-of': 'child of',
+  'sibling-of': 'sibling of',
+  'married-to': 'married to',
+  'allied-with': 'allied with',
+  'rival-of': 'rival of',
+  'mentor-of': 'mentor of',
+  'student-of': 'student of',
+  'dynastic-link': 'dynastic link',
+  'preceded-by': 'preceded by',
+  'succeeded-by': 'succeeded by',
+  'key-event': 'key event',
+  'documented-by': 'documented by',
+}
 
 export function relationLabel(t: string): string {
   return RELATION_LABEL[t] || t.replace(/-/g, ' ');
@@ -73,6 +89,13 @@ const KINDS: Array<{ dataset: string; kind: EntityKind; records: any[] }> = [
   { dataset: 'modern', kind: 'milestone', records: modern.records },
   { dataset: 'civilizations', kind: 'comparison', records: civilizations.records },
   { dataset: 'civilisations-deep', kind: 'civilisation', records: deepRaw.records },
+  { dataset: 'operations-extra', kind: 'operation', records: operationsExtra.records },
+  { dataset: 'diplomacy', kind: 'diplomacy', records: diplomacy.records },
+  { dataset: 'military-organizations', kind: 'institution', records: militaryOrganizations.records },
+  { dataset: 'economic-history', kind: 'economy', records: economicHistory.records },
+  { dataset: 'social-history', kind: 'society', records: socialHistory.records },
+  { dataset: 'regions', kind: 'region', records: regions.records },
+  { dataset: 'people', kind: 'person', records: (peopleRaw as any).records || [] },
 ];
 
 const norm = (s: unknown) => String(s ?? '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
@@ -203,6 +226,66 @@ export function getGraph() {
       for (let j = i + 1; j < ids.length; j++) {
         add(ids[i], ids[j], 'same-theatre', true);
         add(ids[j], ids[i], 'same-theatre', true);
+      }
+    }
+  }
+
+  // 8. People-network relations → explicit typed edges (only where both endpoints exist)
+  for (const rel of (peopleRaw as any).relations || []) {
+    if (!nodes.has(rel.from) || !nodes.has(rel.to)) continue;
+    const type = rel.disputed ? 'disputed-link' : (rel.type || 'related');
+    add(rel.from, rel.to, type, false);
+    add(rel.to, rel.from, type, false);
+  }
+
+  // 9. Region keyEvents → region ↔ record edges
+  for (const n of nodes.values()) {
+    if (n.kind !== 'region') continue;
+    for (const ev of n.record.keyEvents || []) {
+      if (nodes.has(ev)) { add(n.id, ev, 'key-event', false); add(ev, n.id, 'key-event', false); }
+    }
+  }
+
+  // 10. Diplomacy records ↔ treaties/wars sharing name tokens or overlapping years
+  for (const n of nodes.values()) {
+    if (n.kind !== 'diplomacy') continue;
+    const parties = (n.record.parties || []).join(' ').toLowerCase();
+    for (const m of nodes.values()) {
+      if (m.id === n.id) continue;
+      if (m.kind === 'conflict' && Math.abs(m.startYear - n.startYear) <= 3) {
+        const nm = n.name.toLowerCase();
+        const mm = m.name.toLowerCase();
+        const shared = nm.split(/\s+/).filter((w: string) => w.length > 4 && mm.includes(w));
+        if (shared.length) { add(n.id, m.id, 'related', true); add(m.id, n.id, 'related', true); }
+      }
+      if (m.kind === 'person' && parties.includes(m.name.toLowerCase().split('(')[0].trim())) {
+        add(n.id, m.id, 'related', true); add(m.id, n.id, 'related', true);
+      }
+    }
+  }
+
+  // 11. Institution records ↔ operations sharing service names
+  for (const n of nodes.values()) {
+    if (n.kind !== 'operation') continue;
+    const svcs = (n.record.services || []).join(' ').toLowerCase();
+    if (!svcs) continue;
+    for (const inst of nodes.values()) {
+      if (inst.kind !== 'institution') continue;
+      if (svcs.includes(inst.name.toLowerCase().split('(')[0].trim())) {
+        add(n.id, inst.id, 'related', true); add(inst.id, n.id, 'related', true);
+      }
+    }
+  }
+
+  // 12. Same historical figure: person node ↔ ruler/dynasty node sharing a name
+  for (const p of nodes.values()) {
+    if (p.kind !== 'person') continue;
+    const pn = norm(p.name);
+    for (const r of nodes.values()) {
+      if (r.id === p.id || (r.kind !== 'ruler' && r.kind !== 'dynasty')) continue;
+      const rn = norm(r.name);
+      if (pn === rn || pn.includes(rn) || rn.includes(pn)) {
+        add(p.id, r.id, 'same-figure', true); add(r.id, p.id, 'same-figure', true);
       }
     }
   }

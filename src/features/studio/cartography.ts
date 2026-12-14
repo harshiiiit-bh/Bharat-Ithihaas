@@ -17,7 +17,7 @@ interface MapLayer {
   temporal: string;
   source: string;
   uncertainty: string;
-  items: Array<{ name: string; lat: number; lng: number; year: number; popup: string }>;
+  items: Array<{ name: string; lat: number; lng: number; year: number; end?: number; popup: string }>;
   line?: any; // optional GeoJSON styled layer
 }
 
@@ -43,11 +43,11 @@ function batch(): MapLayer[] {
   for (const d of diplomacy.records as any[]) {
     if (d.location && typeof d.location.lat === 'number') diplomaLayer.items.push({ name: d.name, lat: d.location.lat, lng: d.location.lng, year: d.startYear, popup: `<b>${esc(d.name)}</b><br>${esc(yearLabel(d.startYear))}` });
   }
-  const dynLayer: MapLayer = { id: 'dynasties', label: 'Kingdom / dynasty cores (approx.)', color: '#5AD0A0', temporal: 'Period-specific spheres', source: 'Atlas periods (hist.discovery)', uncertainty: 'Schematic spheres around major centres — not borders.', items: [] };
-  // Use period coreAreas as approximate points
+  const dynLayer: MapLayer = { id: 'dynasties', label: 'Political boundaries — period spheres (schematic)', color: '#5AD0A0', temporal: 'Synchronised to the focus year (period validity)', source: 'Atlas periods (src/data/periods.ts)', uncertainty: 'Schematic spheres around major centres — these are NOT territorial borders.', items: [] };
+  // Political-boundary period overlays for the political-boundaries layer
   for (const p of PERIODS) {
     for (const a of p.coreAreas) {
-      dynLayer.items.push({ name: `${p.name}: ${a.name}`, lat: a.lat, lng: a.lng, year: p.from, popup: `<b>${esc(p.name)}</b><br>${esc(yearLabel(p.from))}–${esc(yearLabel(p.to))}<br>${esc(a.name)}<br><i>Approx. sphere</i>` });
+      dynLayer.items.push({ name: `${p.name}: ${a.name}`, lat: a.lat, lng: a.lng, year: p.from, end: p.to, popup: `<b>${esc(p.name)}</b><br>${esc(yearLabel(p.from))}–${esc(yearLabel(p.to))}<br>${esc(a.name)}<br><i>${esc(p.uncertainty)}</i>` });
     }
   }
   const tradeLayer: MapLayer = {
@@ -72,7 +72,74 @@ function batch(): MapLayer[] {
   ];
   for (const [name, lat, lng, year] of RELIGIOUS) religiousLayer.items.push({ name: name as string, lat: lat as number, lng: lng as number, year: year as number, popup: `<b>${esc(name)}</b><br>centre active from c. ${esc(yearLabel(year as number))}` });
 
-  return [battlesLayer, monLayer, opsLayer, diplomaLayer, dynLayer, tradeLayer, religiousLayer];
+  // 8. Ancient civilisations — approximate cultural cores from curated deep-dive profiles
+  const civLayer: MapLayer = { id: 'civilisations', label: 'Ancient civilisations (cultural cores)', color: '#D9A14A', temporal: 'Prehistoric to early medieval (varies)', source: 'Civilisation deep-dive dataset (curated centres)', uncertainty: 'Approximate cultural spheres/centres — not political territory.', items: [] };
+  const CIV_CENTRES: Array<[string, number, number, string]> = [
+    ['Harappa', 30.63, 72.86, 'Indus Valley Civilisation'], ['Mohenjo-daro', 27.33, 68.14, 'Indus Valley Civilisation'],
+    ['Dholavira', 23.89, 70.21, 'Indus Valley Civilisation'], ['Rakhigarhi', 29.28, 76.11, 'Indus Valley Civilisation'],
+    ['Lothal', 22.52, 72.25, 'Indus Valley Civilisation'], ['Varanasi / Kashi', 25.32, 83.01, 'Vedic & later'],
+    ['Pataliputra', 25.61, 85.14, 'Magadha / Maurya'], ['Taxila', 33.75, 72.79, 'Gandhara / early historic'],
+    ['Ujjain', 23.18, 75.78, 'Avanti / early historic'], ['Madurai', 9.92, 78.12, 'Sangam / Pandya'],
+    ['Thanjavur', 10.79, 79.14, 'Chola'], ['Kanchipuram', 12.84, 79.70, 'Pallava / Chola'],
+    ['Nalanda', 25.14, 85.44, 'Gupta–Pala monastic centre'], ['Vikramashila', 25.32, 87.28, 'Pala monastic centre'],
+    ['Arikamedu', 11.94, 79.80, 'Indo-Roman port'], ['Muziris (Pattanam)', 10.19, 76.20, 'Indo-Roman port'],
+    ['Brahmagiri', 14.44, 76.79, 'Megalithic / Mauryan inscription'], ['Maski', 15.97, 76.65, 'Ashokan minor rock edict'],
+  ];
+  for (const [name, lat, lng, note] of CIV_CENTRES) civLayer.items.push({ name: name as string, lat: lat as number, lng: lng as number, year: -2000, popup: `<b>${esc(name)}</b><br>${esc(note as string)}` });
+
+  // 9. Archaeological sites (excavated / protected sites, curated)
+  const archLayer: MapLayer = { id: 'archaeology', label: 'Archaeological sites', color: '#C08A5A', temporal: 'Prehistoric to medieval', source: 'Curated archaeological site list (ASI reports & excavation literature)', uncertainty: 'Site-centre coordinates; boundaries of protected areas not shown.', items: [] };
+  const ARCH_SITES: Array<[string, number, number, number]> = [
+    ['Dholavira', 23.89, 70.21, -2600], ['Rakhigarhi', 29.28, 76.11, -2600], ['Inamgaon', 18.52, 74.52, -1400],
+    ['Hastinapur', 29.17, 78.02, -1000], ['Atranjikhera', 27.72, 78.55, -1200], ['Chirand', 25.77, 84.86, -2000],
+    ['Pattanam', 10.19, 76.20, -100], ['Adichanallur', 8.65, 77.87, -900], ['Hallur', 14.33, 75.60, -1000],
+    ['Sisupalgarh', 20.23, 85.85, -400], ['Chandraketugarh', 22.70, 88.66, -300], ['Bhangarh', 27.10, 76.29, 1600],
+    ['Nagarjunakonda', 16.53, 79.28, 200], ['Amaravati', 16.57, 80.37, 200], ['Ellora', 20.03, 75.18, 600],
+    ['Ajanta', 20.55, 75.70, -200], ['Dholavira North Gateway', 23.89, 70.22, -2600],
+  ];
+  for (const [name, lat, lng, year] of ARCH_SITES) archLayer.items.push({ name: name as string, lat: lat as number, lng: lng as number, year: year as number, popup: `<b>${esc(name)}</b><br>Excavated / documented site · activity c. ${esc(yearLabel(year as number))}` });
+  archLayer.items = archLayer.items.filter((it, i, a) => a.findIndex((x) => x.name === it.name) === i);
+
+  // 10. Maritime networks (schematic sea-lane connections)
+  const maritimeLayer: MapLayer = {
+    id: 'maritime', label: 'Maritime networks (schematic)', color: '#4DA8C9', temporal: 'Bronze Age to early modern',
+    source: 'Curated maritime trade knowledge (schematic sea lanes)', uncertainty: 'Stylised sea-lane schematics — not precise navigation routes.',
+    items: [],
+    line: {
+      type: 'FeatureCollection',
+      features: [
+        { type: 'Feature', properties: { name: 'Indus–Mesopotamia (Dilmun/Magan) sea lane' }, geometry: { type: 'LineString', coordinates: [[48.0, 29.5], [51.5, 26.2], [56.4, 26.5], [60.0, 25.2], [66.0, 24.0], [68.0, 23.5], [72.2, 22.5]] } },
+        { type: 'Feature', properties: { name: 'Red Sea – India (Indo-Roman)' }, geometry: { type: 'LineString', coordinates: [[43.0, 13.2], [48.0, 13.8], [56.0, 13.5], [63.0, 11.0], [70.0, 9.5], [73.5, 9.0], [76.2, 10.2]] } },
+        { type: 'Feature', properties: { name: 'South India – Sri Lanka – Bay of Bengal' }, geometry: { type: 'LineString', coordinates: [[76.2, 10.2], [78.5, 8.6], [80.3, 13.4], [85.8, 16.0], [92.7, 11.7], [98.5, 8.0], [103.8, 1.3]] } },
+        { type: 'Feature', properties: { name: 'Chola expeditions to Sri Lanka / Srivijaya (schematic)' }, geometry: { type: 'LineString', coordinates: [[79.85, 10.8], [80.6, 8.0], [82.5, 7.5]] } },
+        { type: 'Feature', properties: { name: 'Gujarat – Malabar – Hormuz (medieval)' }, geometry: { type: 'LineString', coordinates: [[72.6, 21.5], [73.5, 15.5], [75.8, 11.2], [72.0, 14.0], [62.0, 20.0], [56.5, 26.8]] } },
+      ],
+    },
+  };
+
+  // 11. Colonial divisions (presidencies & major provinces, schematic)
+  const colonialLayer: MapLayer = { id: 'colonial', label: 'Colonial divisions (presidencies, schematic)', color: '#A67C52', temporal: 'c. 1757–1947 (variable)', source: 'Curated colonial administrative history', uncertainty: 'Schematic headquarters/cores, not surveyed boundaries.', items: [] };
+  const COLONIAL: Array<[string, number, number, number, string]> = [
+    ['Bengal Presidency (Calcutta)', 22.57, 88.36, 1690, 'Fort William / Calcutta'],
+    ['Madras Presidency', 13.08, 80.27, 1640, 'Fort St George / Madras'],
+    ['Bombay Presidency', 18.94, 72.83, 1661, 'Bombay'],
+    ['Punjab Province (Lahore)', 31.55, 74.34, 1849, 'Annexed after 1849'],
+    ['United Provinces (Allahabad)', 25.44, 81.85, 1902, 'Agra & Oudh → United Provinces'],
+    ['Central Provinces (Nagpur)', 21.15, 79.09, 1861, 'Central Provinces'],
+    ['Assam Province (Shillong)', 25.58, 91.89, 1874, 'Assam as separate province'],
+    ['North-West Frontier Province (Peshawar)', 34.02, 71.58, 1901, 'NWFP'],
+    ['Burma (Rangoon)', 16.87, 96.20, 1886, 'Separated 1937'],
+  ];
+  for (const [name, lat, lng, year, note] of COLONIAL) colonialLayer.items.push({ name: name as string, lat: lat as number, lng: lng as number, year: year as number, popup: `<b>${esc(name)}</b><br>${esc(note as string)} · from c. ${esc(year as any)}` });
+
+  // 12. Freedom-struggle locations (documented uprisings & campaigns, 1757–1947)
+  const freedomLayer: MapLayer = { id: 'freedom', label: 'Freedom-struggle locations', color: '#E0A040', temporal: '1757–1947', source: 'Battles dataset & curated struggle records', uncertainty: 'Approximate event locations.', items: [] };
+  for (const b of battles.records as any[]) {
+    if (!b.location || typeof b.location.lat !== 'number') continue;
+    const isStruggle = (b.startYear >= 1757 && b.startYear <= 1947) && ((b.tags || []).some((t: string) => /freedom|rebellion|revolt|uprising|resistance|independence/i.test(t)) || /rebellion|revolt|uprising|movement|resistance/i.test(b.name) || b.kind === 'rebellion');
+    if (isStruggle) freedomLayer.items.push({ name: b.name, lat: b.location.lat, lng: b.location.lng, year: b.startYear, popup: `<b>${esc(b.name)}</b><br>${esc(yearLabel(b.startYear))} · ${esc(b.kind || 'conflict')}<br>${esc(b.location.name || '')}` });
+  }
+  return [civLayer, archLayer, dynLayer, battlesLayer, tradeLayer, maritimeLayer, religiousLayer, monLayer, colonialLayer, freedomLayer, opsLayer, diplomaLayer];
 }
 
 let labMounted = false;
@@ -128,7 +195,8 @@ export function renderCartographyLab(container: HTMLElement) {
   const metaEl = container.querySelector('#clMeta') as HTMLElement;
   const uncEl = container.querySelector('#clUncertainty') as HTMLElement;
 
-  const state: Record<string, boolean> = { battles: true, monuments: true, dynasties: true, trade: true, religious: true, operations: false, diplomacy: false };
+  const state: Record<string, boolean> = { modern: true, civilisations: true, archaeology: false, dynasties: true, battles: true, trade: true, maritime: true, religious: true, monuments: true, colonial: false, freedom: true, operations: false, diplomacy: false };
+  const modernLayer: MapLayer = { id: 'modern', label: 'Modern geography (state boundaries)', color: '#8E8778', temporal: 'Present-day', source: 'DataMeet state boundaries (CC-0)', uncertainty: 'Present-day administrative boundaries for reference only — not historical boundaries.', items: [] };
 
   for (const l of layers) {
     const chip = document.createElement('label');
@@ -138,6 +206,19 @@ export function renderCartographyLab(container: HTMLElement) {
     chip.querySelector('input')!.addEventListener('change', (e) => {
       state[l.id] = (e.target as HTMLInputElement).checked;
       renderLayers();
+      renderMeta();
+    });
+  }
+
+  // modern-geography toggle chip (rendered first)
+  {
+    const chip = document.createElement('label');
+    chip.className = 'atlas-layer-chip';
+    chip.innerHTML = `<input type="checkbox" data-layer="modern" checked><span class="atlas-dot" style="background:#8E8778"></span>${esc(modernLayer.label)}`;
+    layerRow.insertBefore(chip, layerRow.firstChild);
+    chip.querySelector('input')!.addEventListener('change', (e) => {
+      state.modern = (e.target as HTMLInputElement).checked;
+      if (state.modern) base.addTo(m); else m.removeLayer(base);
       renderMeta();
     });
   }
@@ -154,7 +235,16 @@ export function renderCartographyLab(container: HTMLElement) {
       }
       for (const it of l.items) {
         // temporal filter: only show events whose year is within +-80 years or all "static" layers (monuments, dynasties, religious) at any year
-        const isStatic = l.id === 'monuments' || l.id === 'religious' || l.id === 'dynasties' || l.id === 'trade';
+        const isStatic = l.id === 'monuments' || l.id === 'religious' || l.id === 'trade' || l.id === 'civilisations' || l.id === 'archaeology' || l.id === 'colonial' || l.id === 'maritime';
+        if (l.id === 'dynasties' && isStatic !== true) {
+          // period-synchronised political spheres
+          const overlaps = it.year <= y && (it.end ?? it.year + 50) >= y;
+          if (!overlaps) continue;
+          const marker = L.circleMarker([it.lat, it.lng], { radius: 7, color: l.color, weight: 1, fillColor: l.color, fillOpacity: 0.32 });
+          marker.bindPopup(`<div class="atlas-popup">${it.popup}<div class="atlas-popup-src">${esc(l.source)} · ${esc(l.uncertainty)}</div></div>`);
+          marker.addTo(active[l.id]);
+          continue;
+        }
         if (!isStatic && Math.abs(it.year - y) > 80) continue;
         const marker = L.circleMarker([it.lat, it.lng], { radius: l.id === 'dynasties' ? 4 : 5, color: l.color, weight: 1, fillColor: l.color, fillOpacity: 0.65 });
         marker.bindPopup(`<div class="atlas-popup">${it.popup}<div class="atlas-popup-src">${esc(l.source)} · ${esc(l.uncertainty)}</div></div>`);
@@ -167,6 +257,7 @@ export function renderCartographyLab(container: HTMLElement) {
 
   function renderMeta() {
     const selected = layers.filter((l) => state[l.id]);
+    if (state.modern) selected.unshift(modernLayer);
     metaEl.innerHTML = selected.map((l) => `<div class="cl-meta-item"><div class="cl-meta-dot" style="background:${l.color}"></div><div><strong>${esc(l.label)}</strong><div class="cl-meta-line">Temporal: ${esc(l.temporal)}</div><div class="cl-meta-line">Source: ${esc(l.source)}</div><div class="cl-meta-line">Uncertainty: ${esc(l.uncertainty)}</div></div></div>`).join('') || '<p class="studio-note">No layers selected.</p>';
   }
 
@@ -184,6 +275,7 @@ export function renderCartographyLab(container: HTMLElement) {
   (container.querySelector('#clReport') as HTMLElement).addEventListener('click', () => {
     const y = +yearInput.value;
     const selected = layers.filter((l) => state[l.id]);
+    if (state.modern) selected.unshift(modernLayer);
     const reportLines: string[] = [];
     reportLines.push(`BHARAT ITIHAAS — HISTORICAL CARTOGRAPHY LAB REPORT`);
     reportLines.push(`Generated for focus year: ${yearLabel(y)}`);

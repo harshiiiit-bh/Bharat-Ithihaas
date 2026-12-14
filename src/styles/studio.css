@@ -537,3 +537,9 @@ details.interp ul{padding-left:1.1rem;margin-top:.35rem;display:flex;flex-direct
 .as-rec:hover { border-color: var(--bi-gold); background: rgba(223,168,64,0.07); }
 .as-rec-meta { font-size: .68rem; color: #8E8778; white-space: nowrap; }
 .as-disclaimer { font-size: .7rem; color: #8E8778; margin-top: .7rem; font-style: italic; }
+
+/* ── intelligence path finder ── */
+.ie-path { border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: .7rem .9rem; margin-bottom: 1rem; background: rgba(255,255,255,0.015); }
+.ie-path-result { margin-top: .5rem; }
+.ie-path-ends { font-size: .78rem; color: #C9C0B0; margin-bottom: .4rem; display: flex; gap: .6rem; align-items: center; }
+.ie-arrow { color: var(--bi-gold); font-size: .85rem; font-weight: 700; }

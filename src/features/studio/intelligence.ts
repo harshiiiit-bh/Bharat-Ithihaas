@@ -11,12 +11,14 @@ import { esc, yearLabel, statusBadge, sourceList } from './shared';
 const KIND_LABEL: Record<string, string> = {
   dynasty: 'Dynasty', ruler: 'Ruler', conflict: 'Conflict', operation: 'Operation',
   monument: 'Monument', document: 'Document', milestone: 'Milestone', comparison: 'Comparison',
-  treaty: 'Treaty', civilisation: 'Civilisation',
+  treaty: 'Treaty', civilisation: 'Civilisation', person: 'Personality', diplomacy: 'Diplomacy',
+  institution: 'Institution', economy: 'Economic history', society: 'Social history', region: 'Region',
 };
 const KIND_COLOR: Record<string, string> = {
   dynasty: '#DFA840', ruler: '#9B7BE0', conflict: '#E05C42', operation: '#2EC4B6',
   monument: '#5AA9E6', document: '#D9C27A', milestone: '#8BC34A', comparison: '#C982E0',
-  treaty: '#E0A040', civilisation: '#5AD0A0',
+  treaty: '#E0A040', civilisation: '#5AD0A0', person: '#D97FA8', diplomacy: '#B79CF0',
+  institution: '#7FB8D9', economy: '#E0C060', society: '#A8D98A', region: '#7FD9C0',
 };
 
 export function renderIntelligence(container: HTMLElement) {
@@ -33,6 +35,15 @@ export function renderIntelligence(container: HTMLElement) {
     <div class="studio-toolbar">
       <input class="studio-search" id="ieSearch" type="search" placeholder="Search any entity: Akbar, Chola, Taj Mahal, Kargil…" aria-label="Search knowledge graph" autocomplete="off" />
       <button class="mini-btn" id="ieRandom">Open a random entity</button>
+    </div>
+    <div class="ie-path">
+      <h4 class="learn-sub">Find a connection between two entities</h4>
+      <div class="studio-toolbar">
+        <input class="studio-search" id="iePathA" type="search" placeholder="From entity (e.g. Akbar)" aria-label="Path start" autocomplete="off" />
+        <input class="studio-search" id="iePathB" type="search" placeholder="To entity (e.g. Taj Mahal)" aria-label="Path end" autocomplete="off" />
+        <button class="mini-btn" id="iePathGo">Find path</button>
+      </div>
+      <div id="iePathOut"></div>
     </div>
     <div id="ieSearchResults"></div>
     <div id="ieDetail"></div>`;
@@ -155,6 +166,20 @@ export function renderIntelligence(container: HTMLElement) {
     const { nodes } = getGraph();
     const all = [...nodes.values()].filter((n) => n.kind === 'dynasty' || n.kind === 'ruler');
     openEntity(all[Math.floor(Math.random() * all.length)].id);
+  });
+
+  // Path-finding: shortest connection between two entities in the graph
+  (container.querySelector('#iePathGo') as HTMLElement).addEventListener('click', () => {
+    const a = (container.querySelector('#iePathA') as HTMLInputElement).value.trim();
+    const b = (container.querySelector('#iePathB') as HTMLInputElement).value.trim();
+    const out = container.querySelector('#iePathOut') as HTMLElement;
+    if (!a || !b) { out.innerHTML = '<p class="studio-note">Enter both entities.</p>'; return; }
+    const ha = searchEntities(a, 1)[0], hb = searchEntities(b, 1)[0];
+    if (!ha || !hb) { out.innerHTML = '<p class="studio-note">One or both entities were not found in the graph. No path is invented.</p>'; return; }
+    const path = findPath(ha.id, hb.id);
+    if (!path || !path.length) { out.innerHTML = `<p class="studio-note">No connection found between ${esc(ha.name)} and ${esc(hb.name)} within the curated graph.</p>`; return; }
+    out.innerHTML = `<div class="ie-path-result"><div class="ie-path-ends">${esc(ha.name)} → ${esc(hb.name)} <span class="studio-count">${path.length - 1} step${path.length === 2 ? '' : 's'}</span></div><div class="ie-chips">${path.map((n) => `<button class="ie-chip" data-id="${esc(n.id)}" style="border-color:${KIND_COLOR[n.kind] || '#555'}55"><span class="ie-chip-kind">${esc(KIND_LABEL[n.kind] || n.kind)}</span>${esc(n.name)}</button>`).join('<span class="ie-arrow">→</span>')}</div></div>`;
+    out.querySelectorAll('.ie-chip').forEach((c) => c.addEventListener('click', () => openEntity(String((c as HTMLElement).dataset.id))));
   });
 
   // Quick-launch chips for popular entities
