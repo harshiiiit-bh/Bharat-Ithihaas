@@ -13,7 +13,65 @@ Scholar's Record, favourites, reading history, era theme engine, monuments,
 glossary, battles, military operations, science, texts, philosophers, women,
 On This Day, quote wall, PDF export and streaks.
 
-### New in v4 — "Bharat Systems"
+### New in 2.0 — "Historical Intelligence, Civilisation Research & Knowledge Expansion"
+An expansion of the v4 Bharat Systems layer (no existing system was removed):
+
+- **Historical Intelligence Engine** — a universal entity graph over every
+  curated record (527 records, 1,228 typed relationships): search any entity,
+  expand its connections, filter by relation type, and find a path between any
+  two entities. *Studio → Intelligence graph.*
+- **Civilisation Deep-Research** — 16 profiles with archaeology, material
+  evidence, chronology notes, centres, developments, debates and sources.
+  *Studio → Civilisation deep-dive.*
+- **Regional History Project** — 17 independent regional research tracks
+  (Kashmir/Himalaya, Punjab & Sikh, Rajasthan/Rajput, Gujarat, Maharashtra/Maratha,
+  MP/Bundelkhand, Bengal, Bihar/Magadha, Odisha/Kalinga, Assam & Northeast,
+  Tamil Nadu, Kerala/Malabar, Karnataka/Deccan, Andhra/Telangana, Goa/Konkan,
+  Andaman & Nicobar, Lakshadweep & maritime). *Studio → Regional history.*
+- **Historical War Room** — a dedicated conflict-analysis environment with
+  five research views: War Intelligence (profiles), Campaign Atlas (theatre
+  map with a year scrubber), Battle Research (categorised), Conflict Comparison
+  and a synchronized War Timeline. *War Room section.*
+- **Indian Military Heritage Archive** — 25 institutional histories across
+  armed services, Central Armed Police Forces, specialised units and
+  international commitments, typed by institutional category. *Studio → Military
+  heritage.*
+- **Operations Research System 2.0** — an operations archive with record types,
+  objectives, consequences, controversies and a transparent
+  **archive-completeness tracker** that discloses gaps. *Studio → Operations 2.0.*
+- **Diplomatic History** — 23 diplomatic records with background, parties,
+  documented terms, outcome, consequences and historians' interpretations.
+  *Studio → Diplomatic history.*
+- **Economic & Social History** — 14 economic-history and 12 social-history
+  studies with developments, evidence and debates. *Studio → Economic & social.*
+- **Cartography Lab** — 13 independent layers (ancient civilisations,
+  archaeological sites, political-boundary period spheres, battles, trade
+  routes, maritime networks, religious/educational centres, monuments, colonial
+  divisions, freedom-struggle locations, operations, diplomacy, and modern
+  geography), a synchronised focus year, two-year comparison and a downloadable
+  map report. *Studio → Cartography Lab.*
+- **Data & Statistical Analytics Studio** — interactive bar/donut charts derived
+  only from curated records, each stating source, unit, period, status,
+  methodology and limitations. *Studio → Analytics studio.*
+- **Document & Primary-Source Intelligence** — 75 documents spanning
+  inscriptions, copper plates, coins, treaties, edicts, constitutional texts,
+  parliamentary records, colonial administration records, archival letters,
+  maps, government publications, archaeological reports and photographs.
+  *Studio → Documents.*
+- **Personality & Family Network** — 25 personalities, 26 typed relations and
+  6 dynastic families, with switchable family / political / historical views
+  and explicit biological, matrimonial, political and disputed-link styling.
+  *Studio → Family & political network.*
+- **Historical Research Assistant** — answers questions only from curated,
+  sourced records, labelled as established evidence / scholarly interpretation
+  / uncertain or disputed / hypothetical, with the records consulted listed.
+  *Studio → Research assistant.*
+- **Research Coverage Control** — per-dataset coverage dashboard (discovered,
+  verified, published, awaiting sources, conflicting dates, incomplete
+  geography, needs review) and a structured regional research queue. Never
+  claims complete coverage. *Studio → Research coverage.*
+
+### v4 — "Bharat Systems"
 - **Interactive Historical Atlas** (Leaflet): accurate base geography from
   local GeoJSON (states + full subcontinent outline incl. Northeast, Himalaya
   and islands), a period selector, a timeline slider, layer controls for
