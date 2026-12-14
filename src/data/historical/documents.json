@@ -940,6 +940,496 @@
     "colonial",
     "partition"
    ]
+  },
+  {
+   "id": "doc-kharosthi-edicts",
+   "name": "Kharoshthi Ashokan Edicts (Shahbazgarhi, Mansehra)",
+   "startYear": -258,
+   "endYear": -250,
+   "region": "north",
+   "docType": "inscription",
+   "context": "Ashokan rock edicts written in Kharoshthi script in the northwest, showing the empire's multilingual epigraphy.",
+   "repository": "Shahbazgarhi and Mansehra, Khyber Pakhtunkhwa (historical Gandhara); Archaeological Survey of India records",
+   "sources": [
+    "epigraphiaIndica",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "ancient",
+    "epigraphy",
+    "maurya"
+   ]
+  },
+  {
+   "id": "doc-hathigumpha",
+   "name": "Hathigumpha Inscription of Kharavela",
+   "startYear": -50,
+   "endYear": -50,
+   "region": "east",
+   "docType": "inscription",
+   "context": "The Hathigumpha inscription at Udayagiri (near Bhubaneswar) records the career and campaigns of the Kalinga king Kharavela, a key source for post-Mauryan eastern India.",
+   "repository": "Udayagiri caves, Odisha; Archaeological Survey of India",
+   "sources": [
+    "epigraphiaIndica",
+    "asi",
+    "odishaLiterature"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "ancient",
+    "epigraphy",
+    "kalinga"
+   ]
+  },
+  {
+   "id": "doc-prayaga-prashasti",
+   "name": "Prayaga Prashasti (Allahabad Pillar) of Samudragupta",
+   "startYear": 335,
+   "endYear": 375,
+   "region": "north",
+   "docType": "inscription",
+   "context": "Harishena's Sanskrit panegyric listing Samudragupta's conquests and tributary relationships, a principal source for Gupta history.",
+   "repository": "Allahabad (Prayagraj), Uttar Pradesh",
+   "sources": [
+    "epigraphiaIndica",
+    "asi",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "ancient",
+    "epigraphy",
+    "gupta"
+   ]
+  },
+  {
+   "id": "doc-copper-plates",
+   "name": "Indian Copper-Plate Grants (Tamra-patra)",
+   "startYear": 300,
+   "endYear": 1300,
+   "region": "north",
+   "docType": "copper-plate",
+   "context": "Copper-plate charters recording land grants to brahmins, temples and monasteries, a major source for early medieval economy, society and administration.",
+   "repository": "Various museum and ASI collections; Epigraphia Indica",
+   "sources": [
+    "epigraphiaIndica",
+    "dCoder"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "epigraphy",
+    "land-grants",
+    "economy"
+   ]
+  },
+  {
+   "id": "doc-punch-marked-coins",
+   "name": "Punch-Marked Coins (Silver Karshapana)",
+   "startYear": -600,
+   "endYear": -200,
+   "region": "north",
+   "docType": "coin",
+   "context": "India's earliest widely circulating coins, punched with symbols, marking the monetisation of the Ganga-valley economy.",
+   "repository": "Indian Museum, Kolkata; National Museum, New Delhi; ASI collections",
+   "sources": [
+    "numismaticSociety",
+    "dCoder"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "numismatics",
+    "ancient"
+   ]
+  },
+  {
+   "id": "doc-kushan-coins",
+   "name": "Kushan Gold Coinage (Kanishka and successors)",
+   "startYear": 127,
+   "endYear": 230,
+   "region": "north",
+   "docType": "coin",
+   "context": "Gold dinars bearing Greek and Brahmi legends and deities, evidence of Kushan trade, religious pluralism and the Silk Road economy.",
+   "repository": "National Museum; British Museum; private collections",
+   "sources": [
+    "numismaticSociety",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "numismatics",
+    "kushan"
+   ]
+  },
+  {
+   "id": "doc-gupta-coins",
+   "name": "Gupta Gold Coinage (Dinaras)",
+   "startYear": 320,
+   "endYear": 550,
+   "region": "north",
+   "docType": "coin",
+   "context": "Gold coins with Sanskrit legends and kingly imagery — archer, horseman, tiger-slayer — a key source for Gupta chronology and ideology.",
+   "repository": "National Museum; ASI collections",
+   "sources": [
+    "numismaticSociety",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "numismatics",
+    "gupta"
+   ]
+  },
+  {
+   "id": "doc-mughal-farmans",
+   "name": "Mughal Farmans, Nishans and Insha Collections",
+   "startYear": 1500,
+   "endYear": 1750,
+   "region": "north",
+   "docType": "archival-letter",
+   "context": "Mughal imperial orders, diplomatic letters and manuals of correspondence (insha) recording administration and diplomacy.",
+   "repository": "National Archives of India; British Library India Office Records; Rajasthan State Archives, Bikaner",
+   "sources": [
+    "archivesNational",
+    "britishLibrary",
+    "mughalDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "mughal",
+    "archival"
+   ]
+  },
+  {
+   "id": "doc-akbarnama",
+   "name": "Akbarnama and Ain-i-Akbari",
+   "startYear": 1590,
+   "endYear": 1598,
+   "region": "north",
+   "docType": "manuscript",
+   "context": "Abul Fazl's official chronicle of Akbar's reign and statistical-administrative compendium of the Mughal empire.",
+   "repository": "British Library; various collections; translated editions",
+   "sources": [
+    "mughalDocs",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "mughal",
+    "manuscript"
+   ]
+  },
+  {
+   "id": "doc-1717-farman",
+   "name": "Mughal Farman of 1717 (English Company privileges)",
+   "startYear": 1717,
+   "endYear": 1717,
+   "region": "east",
+   "docType": "archival-letter",
+   "context": "A farman granting the English East India Company trade privileges in Bengal, often cited in the lead-up to Plassey (1757).",
+   "repository": "British Library India Office Records",
+   "sources": [
+    "britishLibrary",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "mughal",
+    "company"
+   ]
+  },
+  {
+   "id": "doc-permanent-settlement",
+   "name": "Permanent Settlement Proclamations (1793)",
+   "startYear": 1793,
+   "endYear": 1793,
+   "region": "east",
+   "docType": "gazette",
+   "context": "Cornwallis's land-revenue settlement in Bengal fixing zamindari rights in perpetuity.",
+   "repository": "British Library India Office Records; National Archives of India",
+   "sources": [
+    "britishLibrary",
+    "roy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "land-revenue"
+   ]
+  },
+  {
+   "id": "doc-1909-reforms",
+   "name": "Morley–Minto Reforms and the Indian Councils Act 1909",
+   "startYear": 1909,
+   "endYear": 1909,
+   "region": "north",
+   "docType": "gazette",
+   "context": "Introduced separate electorates and expanded legislative councils.",
+   "repository": "British Parliamentary Papers; National Archives of India",
+   "sources": [
+    "metcalf",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "constitution"
+   ]
+  },
+  {
+   "id": "doc-1919-act",
+   "name": "Government of India Act 1919",
+   "startYear": 1919,
+   "endYear": 1919,
+   "region": "north",
+   "docType": "gazette",
+   "context": "The Montagu–Chelmsford reforms introducing dyarchy in the provinces.",
+   "repository": "British Parliamentary Papers; National Archives of India",
+   "sources": [
+    "metcalf",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "constitution"
+   ]
+  },
+  {
+   "id": "doc-1935-act",
+   "name": "Government of India Act 1935",
+   "startYear": 1935,
+   "endYear": 1935,
+   "region": "north",
+   "docType": "gazette",
+   "context": "Provided for provincial autonomy and a federal structure; a basis for the post-1947 Constitution.",
+   "repository": "British Parliamentary Papers; National Archives of India",
+   "sources": [
+    "metcalf",
+    "mehta"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "constitution"
+   ]
+  },
+  {
+   "id": "doc-census-reports",
+   "name": "Census of India Reports (1872–2011)",
+   "startYear": 1872,
+   "endYear": 2011,
+   "region": "north",
+   "docType": "gazette",
+   "context": "Decennial census volumes, a key source for population, literacy, occupation and social classification in modern India.",
+   "repository": "Office of the Registrar General & Census Commissioner",
+   "accessUrl": "https://censusindia.gov.in/",
+   "sources": [
+    "census"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "colonial",
+    "statistics"
+   ]
+  },
+  {
+   "id": "doc-asi-reports",
+   "name": "Archaeological Survey of India Annual Reports",
+   "startYear": 1862,
+   "endYear": 2026,
+   "region": "north",
+   "docType": "archaeological-report",
+   "context": "Reports of the Archaeological Survey of India from Alexander Cunningham onwards, documenting excavations and conservation.",
+   "repository": "Archaeological Survey of India",
+   "accessUrl": "https://asi.nic.in/",
+   "sources": [
+    "asiReports",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "archaeology",
+    "colonial",
+    "modern"
+   ]
+  },
+  {
+   "id": "doc-harappa-maps",
+   "name": "Historical Maps and Surveys of India",
+   "startYear": 1767,
+   "endYear": 1947,
+   "region": "north",
+   "docType": "map",
+   "context": "Colonial surveys and maps — the Survey of India (1767), Trigonometrical Survey, and district gazetteers — documenting changing political geography.",
+   "repository": "Survey of India; British Library Map Room; National Archives of India",
+   "sources": [
+    "impDocs",
+    "britishLibrary"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "maps",
+    "colonial",
+    "geography"
+   ]
+  },
+  {
+   "id": "doc-historical-photographs",
+   "name": "Historical Photograph Collections (19th–20th century)",
+   "startYear": 1850,
+   "endYear": 1950,
+   "region": "north",
+   "docType": "archival-photo",
+   "context": "Photographic archives documenting monuments, people, cities and events of the colonial and early modern period.",
+   "repository": "British Library; Alkazi Collection; National Archives of India; Cambridge and other collections",
+   "sources": [
+    "britishLibrary",
+    "archivesNational",
+    "asiReports"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "photography",
+    "colonial"
+   ]
+  },
+  {
+   "id": "doc-parliamentary-debates",
+   "name": "Parliamentary Debates and Lok Sabha/ Rajya Sabha Records",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "north",
+   "docType": "parliamentary",
+   "context": "Debates and papers of the Indian Parliament, a primary source for post-independence politics and policy.",
+   "repository": "Parliament of India — Lok Sabha and Rajya Sabha Secretariat",
+   "accessUrl": "https://sansad.in/",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "post-independence",
+    "parliamentary"
+   ]
+  },
+  {
+   "id": "doc-rbi-publications",
+   "name": "Reserve Bank of India Publications and Annual Reports",
+   "startYear": 1935,
+   "endYear": 2026,
+   "region": "west",
+   "docType": "government-publication",
+   "context": "Annual reports, monetary policy documents and the History of the Reserve Bank of India.",
+   "repository": "Reserve Bank of India",
+   "accessUrl": "https://www.rbi.org.in/",
+   "sources": [
+    "rbi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "economy",
+    "modern"
+   ]
+  },
+  {
+   "id": "doc-economic-survey",
+   "name": "Economic Survey of India",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "north",
+   "docType": "government-publication",
+   "context": "Annual government economic report presented before the Union Budget, a key modern economic source.",
+   "repository": "Ministry of Finance",
+   "accessUrl": "https://www.indiabudget.gov.in/",
+   "sources": [
+    "economicSurvey"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "economy",
+    "modern"
+   ]
+  },
+  {
+   "id": "doc-five-year-plans",
+   "name": "Five Year Plan Documents",
+   "startYear": 1951,
+   "endYear": 2017,
+   "region": "north",
+   "docType": "government-publication",
+   "context": "Planning Commission documents outlining India's development strategy from the First to the Twelfth Plan.",
+   "repository": "Planning Commission / NITI Aayog",
+   "sources": [
+    "planningCommission"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "planning",
+    "modern"
+   ]
+  },
+  {
+   "id": "doc-turner-coin-catalogue",
+   "name": "Numismatic Catalogues of Indian Coins",
+   "startYear": 1889,
+   "endYear": 1900,
+   "region": "north",
+   "docType": "catalogue",
+   "context": "Standard catalogues of Ancient Indian Coins and the Mughal and colonial coin series, key reference works for numismatics.",
+   "repository": "British Museum / National Museum reference collections",
+   "sources": [
+    "numismaticSociety"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "numismatics",
+    "reference"
+   ]
+  },
+  {
+   "id": "doc-unsc-resolutions",
+   "name": "UN Security Council Resolutions on South Asia",
+   "startYear": 1948,
+   "endYear": 2026,
+   "region": "overseas",
+   "docType": "diplomatic-document",
+   "context": "UNSCR resolutions on Kashmir, India–Pakistan and related South Asian questions, documenting international diplomacy.",
+   "repository": "United Nations Digital Library",
+   "accessUrl": "https://digitallibrary.un.org/",
+   "sources": [
+    "un"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "diplomacy",
+    "un"
+   ]
   }
  ]
 }

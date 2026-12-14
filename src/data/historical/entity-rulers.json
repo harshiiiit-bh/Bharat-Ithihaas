@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "id": "entity-rulers",
+  "title": "Additional ruler entities",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Additional historical figure entities referenced by the intelligence engine."
+ },
+ "records": [
+  {
+   "id": "ruler-guru-gobind-singh",
+   "name": "Guru Gobind Singh",
+   "startYear": 1675,
+   "endYear": 1708,
+   "region": "north",
+   "dynasty": "Sikh Gurus",
+   "reign": "1675–1708",
+   "context": "The tenth Sikh Guru, founder of the Khalsa (1699) and a major figure in Sikh political and military history.",
+   "military": "Sikh military organisation, battles including Anandpur, Muktsar and Chamkaur.",
+   "administration": "Institution of the Khalsa and the Guru Granth Sahib as the eternal Guru.",
+   "diplomacy": "Dealings with Mughal authorities and the hill rajas.",
+   "culture": "Composition of religious texts; patronage of Sikh institutions.",
+   "achievements": [
+    "The Khalsa (1699)",
+    "Leadership in the Sikh resistance",
+    "Armed Sikh identity"
+   ],
+   "debates": [
+    "Chronology of the Khalsa founding and the Zafarnama"
+   ],
+   "sources": [
+    "sikh",
+    "sikhSources"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "sikh",
+    "early-modern"
+   ]
+  },
+  {
+   "id": "ruler-bahadur-shah-i",
+   "name": "Bahadur Shah I",
+   "startYear": 1707,
+   "endYear": 1712,
+   "region": "north",
+   "dynasty": "Mughal Empire",
+   "reign": "1707–1712",
+   "context": "Mughal emperor after Aurangzeb, whose death opened the era of successor states and European expansion.",
+   "military": "Campaigns in Rajputana, the Deccan and against the Sikhs.",
+   "administration": "Attempted consolidation of a fiscally strained empire.",
+   "diplomacy": "Dealings with the Marathas, Rajputs and the English.",
+   "culture": "Patronage continued at a more limited scale.",
+   "achievements": [
+    "Accession after Aurangzeb",
+    "Attempts at imperial consolidation"
+   ],
+   "debates": [
+    "The degree of Mughal decline under his successors"
+   ],
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "mughal",
+    "decline"
+   ]
+  },
+  {
+   "id": "ruler-maharana-pratap",
+   "name": "Maharana Pratap",
+   "startYear": 1572,
+   "endYear": 1597,
+   "region": "west",
+   "dynasty": "Sisodia Rajputs (Mewar)",
+   "reign": "1572–1597",
+   "context": "Sisodia ruler of Mewar who resisted Mughal overlordship, remembered for Haldighati (1576).",
+   "military": "Guerrilla resistance from the Aravalli hills; Battle of Haldighati (1576) and later campaigns.",
+   "administration": "Maintenance of a rump Mewar state under difficult conditions.",
+   "diplomacy": "Alliances with other Rajput houses and attempts at anti-Mughal coalitions.",
+   "culture": "Symbol of Rajput resistance in later historiography and memory.",
+   "achievements": [
+    "Continued resistance to Akbar",
+    "Restoration of Mewar territory by the 1580s"
+   ],
+   "debates": [
+    "The scale and outcome of Haldighati",
+    "Pratap's later fortunes and the memory of resistance"
+   ],
+   "sources": [
+    "rajasthanSources",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "rajput",
+    "early-modern"
+   ]
+  }
+ ]
+}

@@ -9,6 +9,7 @@ export function initHistorian(): void {
     // studio loads immediately since it is lightweight and text-first.
     const loadAtlas = () => {
       import('../atlas/index').then((m) => m.initAtlas()).catch((err) => console.error('[historian] atlas init failed', err));
+      import('../warroom/index').then((m) => m.initWarRoom()).catch((err) => console.error('[historian] warroom init failed', err));
     };
     const anchor = document.getElementById('empire-chart-sec') || document.getElementById('timeline-sec');
     if (anchor && 'IntersectionObserver' in window) {
@@ -28,6 +29,12 @@ export function initHistorian(): void {
     Promise.all([
       import('../studio/index').then((m) => m.initStudio()).catch((err) => console.error('[historian] studio init failed', err)),
     ]).then(() => {
+      // Deep-link support: #studio-<tab> and #warroom-sec / #warroom-<tab>
+      if (location.hash.startsWith('#studio-')) {
+        const tab = location.hash.slice('#studio-'.length);
+        const btn = document.querySelector(`.studio-tab[data-tab="${tab}"]`) as HTMLElement | null;
+        if (btn) setTimeout(() => btn.click(), 50);
+      }
       tries++;
       if (!document.getElementById('studio-sec') && tries < 10) setTimeout(mount, 150);
     });

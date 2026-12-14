@@ -21,6 +21,14 @@ import documentsRaw from '../data/historical/documents.json';
 import modernRaw from '../data/historical/modern.json';
 import civilizationsRaw from '../data/historical/civilizations.json';
 import treatiesRaw from '../data/historical/treaties.json';
+import civilisationsDeepRaw from '../data/historical/civilisations-deep.json';
+import regionsRaw from '../data/historical/regions.json';
+import milOrgsRaw from '../data/historical/military-organizations.json';
+import opsExtraRaw from '../data/historical/operations-extra.json';
+import diplomacyRaw from '../data/historical/diplomacy.json';
+import econRaw from '../data/historical/economic-history.json';
+import socialRaw from '../data/historical/social-history.json';
+import peopleRaw from '../data/historical/people-network.json';
 
 export interface Dataset<T = HistoryRecordBase> {
   meta: { id: string; title: string; description: string; version: string; lastReviewed: string };
@@ -36,6 +44,14 @@ export const documents = documentsRaw as unknown as Dataset<DocumentRecord>;
 export const modern = modernRaw as unknown as Dataset<any>;
 export const civilizations = civilizationsRaw as unknown as Dataset<any>;
 export const treaties = treatiesRaw as unknown as Dataset<any>;
+export const civilisationsDeep = civilisationsDeepRaw as unknown as Dataset<any>;
+export const regions = regionsRaw as unknown as Dataset<any>;
+export const militaryOrganizations = milOrgsRaw as unknown as Dataset<any>;
+export const operationsExtra = opsExtraRaw as unknown as Dataset<any>;
+export const diplomacy = diplomacyRaw as unknown as Dataset<any>;
+export const economicHistory = econRaw as unknown as Dataset<any>;
+export const socialHistory = socialRaw as unknown as Dataset<any>;
+export const peopleNetwork = peopleRaw as unknown as { meta: any; records: any[]; relations: any[]; families: any[] };
 
 export interface UnifiedRecord extends HistoryRecordBase {
   /** Which dataset this record came from */
@@ -53,6 +69,14 @@ const DATASETS: Array<{ key: string; title: string; records: any[] }> = [
   { key: 'documents', title: 'Document', records: documents.records },
   { key: 'modern', title: 'Milestone', records: modern.records },
   { key: 'treaties', title: 'Treaty', records: treaties.records },
+  { key: 'civilisations-deep', title: 'Civilisation', records: civilisationsDeep.records },
+  { key: 'regions', title: 'Region', records: regions.records },
+  { key: 'military-organizations', title: 'Military organisation', records: militaryOrganizations.records },
+  { key: 'operations-extra', title: 'Operation', records: operationsExtra.records },
+  { key: 'diplomacy', title: 'Diplomatic record', records: diplomacy.records },
+  { key: 'economic-history', title: 'Economic history', records: economicHistory.records },
+  { key: 'social-history', title: 'Social history', records: socialHistory.records },
+  { key: 'people-network', title: 'Person', records: peopleNetwork.records },
 ];
 
 let _index: UnifiedRecord[] | null = null;
@@ -84,6 +108,14 @@ export function getDataset(key: string): Dataset<any> | undefined {
     modern,
     civilizations,
     treaties,
+    civilisationsDeep,
+    regions,
+    militaryOrganizations,
+    operationsExtra,
+    diplomacy,
+    economicHistory,
+    socialHistory,
+    peopleNetwork,
   };
   return map[key];
 }
@@ -218,6 +250,14 @@ export function registryStats() {
     { key: 'modern', title: 'Modern milestones', count: modern.records.length },
     { key: 'civilizations', title: 'Civilisation comparisons', count: civilizations.records.length },
     { key: 'treaties', title: 'Treaties & agreements', count: treaties.records.length },
+    { key: 'civilisations-deep', title: 'Civilisation profiles', count: civilisationsDeep.records.length },
+    { key: 'regions', title: 'Regional history tracks', count: regions.records.length },
+    { key: 'military-organizations', title: 'Military & security institutions', count: militaryOrganizations.records.length },
+    { key: 'operations-extra', title: 'Additional operations', count: operationsExtra.records.length },
+    { key: 'diplomacy', title: 'Diplomatic records', count: diplomacy.records.length },
+    { key: 'economic-history', title: 'Economic history topics', count: economicHistory.records.length },
+    { key: 'social-history', title: 'Social history topics', count: socialHistory.records.length },
+    { key: 'people-network', title: 'Historical people', count: peopleNetwork.records.length },
   ];
   return { datasets: ds, total: ds.reduce((a, d) => a + d.count, 0) };
 }

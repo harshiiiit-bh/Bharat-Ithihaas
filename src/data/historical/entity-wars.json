@@ -1,0 +1,589 @@
+{
+ "meta": {
+  "id": "entity-wars",
+  "title": "Conflict-event entities",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "War and conflict-event entities anchoring the battles and operations records. Tactical outcomes are not equated with strategic victories."
+ },
+ "records": [
+  {
+   "id": "war-kalinga",
+   "name": "Kalinga War",
+   "startYear": -261,
+   "endYear": -261,
+   "region": "east",
+   "context": "Ashoka's conquest of Kalinga (modern Odisha), described in his Edict XIII as a turning point in his policy.",
+   "belligerents": [
+    {
+     "side": "Maurya Empire"
+    },
+    {
+     "side": "Kalinga"
+    }
+   ],
+   "commanders": [
+    "Ashoka"
+   ],
+   "location": {
+    "name": "Kalinga (Odisha)",
+    "lat": 20.3,
+    "lng": 85.5,
+    "modern": "Odisha, India"
+   },
+   "outcome": {
+    "summary": "Mauryan victory; Ashoka's edicts record the suffering and his subsequent dhamma policy.",
+    "result": "victory"
+   },
+   "significance": "The last major Mauryan conquest and the origin of Ashoka's dhamma policy.",
+   "interpretations": [
+    "The casualty figures in Edict XIII are conventionally cited but debated"
+   ],
+   "sources": [
+    "thaparMaurya",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "maurya",
+    "ancient"
+   ]
+  },
+  {
+   "id": "war-seleucid-mauryan",
+   "name": "Seleucid–Mauryan War",
+   "startYear": -305,
+   "endYear": -303,
+   "region": "north",
+   "context": "Conflict between Chandragupta Maurya and Seleucus I Nicator in the northwest, ending with a treaty and territorial settlement.",
+   "belligerents": [
+    {
+     "side": "Maurya Empire"
+    },
+    {
+     "side": "Seleucid Empire"
+    }
+   ],
+   "commanders": [
+    "Chandragupta Maurya",
+    "Seleucus I Nicator"
+   ],
+   "location": {
+    "name": "Northwest frontier",
+    "lat": 33.5,
+    "lng": 72.5,
+    "modern": "Punjab / Khyber region"
+   },
+   "outcome": {
+    "summary": "Treaty c. 303 BCE: Seleucus ceded territories in the northwest; marriage alliance and 500 war elephants exchanged; Megasthenes went to Pataliputra.",
+    "result": "negotiated"
+   },
+   "significance": "Established Mauryan control of the northwest and the boundary with the Hellenistic world.",
+   "interpretations": [
+    "The exact terms and date of the treaty are reconstructed from later classical sources"
+   ],
+   "sources": [
+    "thaparMaurya",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "maurya",
+    "hellenistic"
+   ]
+  },
+  {
+   "id": "war-maratha-mughal",
+   "name": "Mughal–Maratha Wars",
+   "startYear": 1681,
+   "endYear": 1707,
+   "region": "west",
+   "context": "Aurangzeb's Deccan campaigns and the long Maratha resistance, extending through the 18th century.",
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Maratha Confederacy"
+    }
+   ],
+   "commanders": [
+    "Aurangzeb",
+    "Shivaji",
+    "Sambhaji",
+    "Rajaram"
+   ],
+   "location": {
+    "name": "Deccan and western India",
+    "lat": 19.0,
+    "lng": 75.5,
+    "modern": "Maharashtra / Deccan, India"
+   },
+   "outcome": {
+    "summary": "The Mughals failed to extinguish the Marathas; after Aurangzeb's death the Marathas expanded into north India.",
+    "result": "inconclusive"
+   },
+   "significance": "A key phase in the decline of Mughal power and the rise of the Maratha confederacy.",
+   "interpretations": [
+    "How far the Deccan wars bankrupted the Mughal state is debated"
+   ],
+   "sources": [
+    "maratha",
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "maratha",
+    "mughal"
+   ]
+  },
+  {
+   "id": "war-vijayanagara-bahmani",
+   "name": "Vijayanagara–Bahmani Wars",
+   "startYear": 1347,
+   "endYear": 1565,
+   "region": "south",
+   "context": "A long series of conflicts between Vijayanagara and the Bahmani and Deccan sultanates, ending at Talikota (1565).",
+   "belligerents": [
+    {
+     "side": "Vijayanagara Empire"
+    },
+    {
+     "side": "Bahmani Sultanate / Deccan sultanates"
+    }
+   ],
+   "commanders": [
+    "Krishnadevaraya",
+    "Ramaraya",
+    "Ala-ud-Din Bahman Shah"
+   ],
+   "location": {
+    "name": "Raichur Doab and the Deccan",
+    "lat": 16.2,
+    "lng": 77.3,
+    "modern": "Karnataka / Telangana, India"
+   },
+   "outcome": {
+    "summary": "Recurrent wars with shifting fortunes; Talikota (1565) shattered Vijayanagara's central power.",
+    "result": "inconclusive"
+   },
+   "significance": "Shaped the political geography of the Deccan for two centuries.",
+   "interpretations": [
+    "The causes of Talikota and Vijayanagara's subsequent decline"
+   ],
+   "sources": [
+    "vijayanagara",
+    "eaton",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "vijayanagara",
+    "deccan"
+   ]
+  },
+  {
+   "id": "war-anglo-mysore",
+   "name": "Anglo–Mysore Wars",
+   "startYear": 1767,
+   "endYear": 1799,
+   "region": "south",
+   "context": "Four wars between the Kingdom of Mysore (Hyder Ali and Tipu Sultan) and the British East India Company with its allies.",
+   "belligerents": [
+    {
+     "side": "Kingdom of Mysore"
+    },
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Hyderabad"
+    },
+    {
+     "side": "Maratha Confederacy"
+    }
+   ],
+   "commanders": [
+    "Hyder Ali",
+    "Tipu Sultan",
+    "Warren Hastings",
+    "Lord Cornwallis"
+   ],
+   "location": {
+    "name": "Southern India",
+    "lat": 12.5,
+    "lng": 77.0,
+    "modern": "Karnataka / Tamil Nadu, India"
+   },
+   "outcome": {
+    "summary": "Mysore defeated; Tipu killed at Seringapatam (1799); the Wodeyars restored as a dependent kingdom.",
+    "result": "victory"
+   },
+   "significance": "British consolidation in southern India and the defeat of a major Indian modernising state.",
+   "interpretations": [
+    "Tipu's religious policies and alliance with France remain debated"
+   ],
+   "sources": [
+    "metcalf",
+    "karnatakaSources"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "mysore",
+    "colonial"
+   ]
+  },
+  {
+   "id": "war-anglo-maratha",
+   "name": "Anglo–Maratha Wars",
+   "startYear": 1775,
+   "endYear": 1818,
+   "region": "west",
+   "context": "Three wars between the British and the Maratha confederacy, ending with British paramountcy over the Marathas.",
+   "belligerents": [
+    {
+     "side": "Maratha Confederacy"
+    },
+    {
+     "side": "British East India Company"
+    }
+   ],
+   "commanders": [
+    "Nana Phadnavis",
+    "Peshwa Baji Rao II",
+    "Lord Wellesley",
+    "Gerard Lake"
+   ],
+   "location": {
+    "name": "Western and central India",
+    "lat": 19.5,
+    "lng": 75.0,
+    "modern": "Maharashtra / Madhya Pradesh, India"
+   },
+   "outcome": {
+    "summary": "Maratha defeat; the Peshwa's territory annexed (1818) and princely states became British subsidiaries.",
+    "result": "victory"
+   },
+   "significance": "The end of the Maratha confederacy as a major power and British control of western and central India.",
+   "interpretations": [
+    "The role of internal Maratha divisions versus British alliances is debated"
+   ],
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "maratha",
+    "colonial"
+   ]
+  },
+  {
+   "id": "war-anglo-sikh",
+   "name": "Anglo–Sikh Wars",
+   "startYear": 1845,
+   "endYear": 1849,
+   "region": "north",
+   "context": "Two wars between the British and the Sikh Empire of Punjab, ending with the annexation of Punjab.",
+   "belligerents": [
+    {
+     "side": "Sikh Empire"
+    },
+    {
+     "side": "British East India Company"
+    }
+   ],
+   "commanders": [
+    "Lal Singh",
+    "Chattar Singh",
+    "Hugh Gough",
+    "Henry Hardinge"
+   ],
+   "location": {
+    "name": "Punjab",
+    "lat": 31.2,
+    "lng": 75.0,
+    "modern": "Punjab, India"
+   },
+   "outcome": {
+    "summary": "Sikh defeat; Punjab annexed in 1849 after the Battle of Gujrat.",
+    "result": "victory"
+   },
+   "significance": "Completion of British control over northern India and the integration of Punjab into the colonial army.",
+   "interpretations": [
+    "The role of factional conflict at the Lahore court"
+   ],
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "tags": [
+    "sikh",
+    "colonial"
+   ]
+  },
+  {
+   "id": "war-1857-rebellion",
+   "name": "Indian Rebellion of 1857",
+   "startYear": 1857,
+   "endYear": 1858,
+   "region": "north",
+   "context": "A widespread revolt of sepoys, taluqdars, rajas and peasants against British rule, beginning at Meerut in May 1857.",
+   "belligerents": [
+    {
+     "side": "Indian rebels"
+    },
+    {
+     "side": "British East India Company"
+    }
+   ],
+   "commanders": [
+    "Bahadur Shah Zafar",
+    "Nana Sahib",
+    "Rani Lakshmibai",
+    "Tantia Tope",
+    "Colin Campbell"
+   ],
+   "location": {
+    "name": "Northern India",
+    "lat": 26.8,
+    "lng": 80.0,
+    "modern": "Uttar Pradesh / Delhi region, India"
+   },
+   "outcome": {
+    "summary": "Rebellion suppressed; the Company's rule ended and the Crown assumed direct rule in 1858.",
+    "result": "victory"
+   },
+   "significance": "A watershed for colonial administration, the end of Company rule and the beginning of the Raj.",
+   "interpretations": [
+    "Whether it was a mutiny, a rebellion or a war of independence"
+   ],
+   "sources": [
+    "metcalf",
+    "guha",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "rebellion",
+   "approximate": false,
+   "tags": [
+    "colonial",
+    "rebellion"
+   ]
+  },
+  {
+   "id": "war-indo-pak-1947",
+   "name": "Indo–Pakistani War of 1947–48",
+   "startYear": 1947,
+   "endYear": 1948,
+   "region": "north",
+   "context": "First Kashmir war following the accession of Jammu and Kashmir to India and the UN ceasefire.",
+   "belligerents": [
+    {
+     "side": "India"
+    },
+    {
+     "side": "Pakistan (non-official forces and later army)"
+    }
+   ],
+   "commanders": [
+    "K.M. Cariappa",
+    "L.P. Sen",
+    "A.A.K. Niazi"
+   ],
+   "location": {
+    "name": "Jammu and Kashmir",
+    "lat": 34.1,
+    "lng": 74.8,
+    "modern": "Jammu & Kashmir / Ladakh, India"
+   },
+   "outcome": {
+    "summary": "Ceasefire and the UN-sponsored Line of Control (1949); Kashmir's status remained disputed.",
+    "result": "inconclusive"
+   },
+   "significance": "Established the Kashmir dispute and the Line of Control.",
+   "interpretations": [
+    "The role of tribal militias and the timing of accession"
+   ],
+   "sources": [
+    "ramachandraGuha",
+    "indianArmyHist",
+    "un"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": false,
+   "tags": [
+    "post-independence",
+    "kashmir"
+   ]
+  },
+  {
+   "id": "war-indo-pak-1965",
+   "name": "Indo–Pakistani War of 1965",
+   "startYear": 1965,
+   "endYear": 1965,
+   "region": "north",
+   "context": "War across the Rann of Kutch and the international border, ending with the Tashkent Declaration.",
+   "belligerents": [
+    {
+     "side": "India"
+    },
+    {
+     "side": "Pakistan"
+    }
+   ],
+   "commanders": [
+    "J.N. Chaudhuri",
+    "Ayub Khan"
+   ],
+   "location": {
+    "name": "Punjab and Rann of Kutch",
+    "lat": 31.0,
+    "lng": 73.5,
+    "modern": "Punjab / Gujarat border regions, India & Pakistan"
+   },
+   "outcome": {
+    "summary": "Ceasefire; Tashkent Declaration (1966) restored the status quo ante.",
+    "result": "inconclusive"
+   },
+   "significance": "Demonstrated conventional military build-up and shaped Cold War alignments in South Asia.",
+   "interpretations": [
+    "Assessments of gains and losses on both sides"
+   ],
+   "sources": [
+    "ramachandraGuha",
+    "indianArmyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": false,
+   "tags": [
+    "post-independence"
+   ]
+  },
+  {
+   "id": "war-indo-pak-1971",
+   "name": "Indo–Pakistani War of 1971",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "east",
+   "context": "War leading to the independence of Bangladesh, beginning with the crisis in East Pakistan.",
+   "belligerents": [
+    {
+     "side": "India"
+    },
+    {
+     "side": "Mukti Bahini"
+    },
+    {
+     "side": "Pakistan"
+    }
+   ],
+   "commanders": [
+    "Sam Manekshaw",
+    "J.S. Arora",
+    "A.A.K. Niazi"
+   ],
+   "location": {
+    "name": "East Pakistan (Bangladesh) and the western front",
+    "lat": 23.5,
+    "lng": 89.5,
+    "modern": "Bangladesh / India–Pakistan border"
+   },
+   "outcome": {
+    "summary": "Pakistan's eastern command surrendered on 16 December 1971; Bangladesh became independent.",
+    "result": "victory"
+   },
+   "significance": "A decisive Indian military and diplomatic success and the creation of Bangladesh.",
+   "interpretations": [
+    "The humanitarian and refugee dimensions and the diplomatic role of the superpowers"
+   ],
+   "sources": [
+    "ramachandraGuha",
+    "indianArmyHist",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": false,
+   "tags": [
+    "post-independence",
+    "bangladesh"
+   ]
+  },
+  {
+   "id": "war-kargil-1999",
+   "name": "Kargil War",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "north",
+   "context": "Conflict in the Kargil sector of Ladakh following the infiltration of Pakistani forces onto heights overlooking the Srinagar–Leh highway.",
+   "belligerents": [
+    {
+     "side": "India"
+    },
+    {
+     "side": "Pakistan"
+    }
+   ],
+   "commanders": [
+    "V.P. Malik",
+    "Lieutenant General Krishan Pal"
+   ],
+   "location": {
+    "name": "Kargil, Ladakh",
+    "lat": 34.56,
+    "lng": 76.13,
+    "modern": "Ladakh, India"
+   },
+   "outcome": {
+    "summary": "Indian forces recaptured the occupied heights; the Line of Control was largely restored.",
+    "result": "victory"
+   },
+   "significance": "A limited conventional conflict with nuclear overtones; shaped India's later military and diplomatic posture.",
+   "interpretations": [
+    "The scale and nature of involvement from across the Line of Control"
+   ],
+   "sources": [
+    "indianArmyHist",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": false,
+   "tags": [
+    "post-independence",
+    "kargil"
+   ]
+  }
+ ]
+}

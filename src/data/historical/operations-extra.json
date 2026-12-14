@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "id": "operations-extra",
+  "title": "Operations archive — additional research records",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Additional publicly documented operations: UN peacekeeping, HADR, evacuations and joint-service missions."
+ },
+ "records": [
+  {
+   "id": "op-unk-medical",
+   "name": "India's Korean War Medical Mission",
+   "officialName": "60th Parachute Field Ambulance and Custodian Force",
+   "startYear": 1950,
+   "endYear": 1953,
+   "region": "overseas",
+   "context": "India dispatched a field ambulance unit to Korea (1950) and later a Custodian Force to repatriate prisoners of war (1953–54) under the UN Command.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Korean Peninsula",
+   "sources": [
+    "un",
+    "pib",
+    "indianArmyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Korea",
+    "lat": 38.0,
+    "lng": 127.0,
+    "modern": "Korean Peninsula"
+   },
+   "overview": "The 60th Parachute Field Ambulance served in Korea during the Korean War; India later chaired the Neutral Nations Repatriation Commission (1953).",
+   "outcome": "Medical support and POW repatriation completed; India's first major UN peacekeeping contribution.",
+   "strategicConsequences": [
+    "Began India's UN peacekeeping tradition",
+    "Established India's non-aligned diplomatic positioning"
+   ],
+   "tags": [
+    "peacekeeping",
+    "overseas",
+    "un"
+   ]
+  },
+  {
+   "id": "op-onuc-congo",
+   "name": "India in ONUC (UN Operation in the Congo)",
+   "officialName": "United Nations Operation in the Congo",
+   "startYear": 1960,
+   "endYear": 1964,
+   "region": "overseas",
+   "context": "Indian contingents served in the UN mission in the Congo during the Congo Crisis.",
+   "services": [
+    "Indian Army",
+    "Indian Air Force"
+   ],
+   "theatre": "Congo",
+   "sources": [
+    "un",
+    "indianArmyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Congo",
+    "lat": -4.0,
+    "lng": 21.0,
+    "modern": "Democratic Republic of the Congo"
+   },
+   "overview": "Indian infantry, engineers and air personnel served as part of the UN force in the Congo (ONUC) between 1960 and 1964.",
+   "outcome": "UN mission concluded; Indian troops served in a large and complex peace-enforcement operation.",
+   "strategicConsequences": [
+    "Consolidated India's reputation as a major troop contributor",
+    "Shaped later UN peacekeeping doctrine"
+   ],
+   "tags": [
+    "peacekeeping",
+    "overseas",
+    "un"
+   ]
+  },
+  {
+   "id": "op-untag-namibia",
+   "name": "India in UNTAG (Namibia)",
+   "officialName": "United Nations Transition Assistance Group",
+   "startYear": 1989,
+   "endYear": 1990,
+   "region": "overseas",
+   "context": "Indian forces participated in the UN mission supervising Namibia's transition to independence.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Namibia",
+   "sources": [
+    "un"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Namibia",
+    "lat": -22.0,
+    "lng": 17.0,
+    "modern": "Namibia"
+   },
+   "overview": "Indian engineers and support personnel took part in UNTAG's election monitoring and demobilisation work.",
+   "outcome": "Namibia held its first democratic elections in 1989 and became independent in 1990.",
+   "tags": [
+    "peacekeeping",
+    "overseas",
+    "un"
+   ]
+  },
+  {
+   "id": "op-unosom-somalia",
+   "name": "India in UNOSOM II (Somalia)",
+   "officialName": "United Nations Operation in Somalia II",
+   "startYear": 1993,
+   "endYear": 1994,
+   "region": "overseas",
+   "context": "Indian troops served in the UN peacekeeping mission in Somalia.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Somalia",
+   "sources": [
+    "un"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Somalia",
+    "lat": 5.0,
+    "lng": 46.0,
+    "modern": "Somalia"
+   },
+   "overview": "Indian infantry and support units served in UNOSOM II during the humanitarian crisis in Somalia.",
+   "outcome": "UN mission ended in 1995; India contributed to humanitarian and security operations.",
+   "tags": [
+    "peacekeeping",
+    "overseas",
+    "un"
+   ]
+  },
+  {
+   "id": "op-tsunami-2004",
+   "name": "Operation Sea Waves (2004 Tsunami Relief)",
+   "officialName": "Operation Sea Waves / Tsunami Relief",
+   "startYear": 2004,
+   "endYear": 2005,
+   "region": "south",
+   "context": "Joint services and civil administration relief after the Indian Ocean earthquake and tsunami of 26 December 2004.",
+   "services": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Andaman & Nicobar, Tamil Nadu, Sri Lanka, Maldives",
+   "sources": [
+    "pib",
+    "ndma",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Andaman and Nicobar Islands",
+    "lat": 11.7,
+    "lng": 92.7,
+    "modern": "Andaman & Nicobar Islands, India"
+   },
+   "overview": "The armed forces mounted search and rescue, medical relief, logistics and reconstruction support across the Andaman and Nicobar Islands and the mainland coast, and assisted Sri Lanka and the Maldives.",
+   "outcome": "Large-scale relief and reconstruction support; review led to strengthened disaster-management institutions.",
+   "tags": [
+    "disaster-response",
+    "humanitarian"
+   ]
+  },
+  {
+   "id": "op-rainbow-2005",
+   "name": "Operation Rainbow (2005 Kashmir Earthquake Relief)",
+   "officialName": "Operation Rainbow",
+   "startYear": 2005,
+   "endYear": 2005,
+   "region": "north",
+   "context": "Indian armed forces' relief operation after the October 2005 Kashmir earthquake, including cross-LoC humanitarian cooperation.",
+   "services": [
+    "Indian Army",
+    "Indian Air Force"
+   ],
+   "theatre": "Jammu & Kashmir",
+   "sources": [
+    "pib",
+    "indianArmyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Kashmir region",
+    "lat": 34.4,
+    "lng": 73.5,
+    "modern": "Jammu & Kashmir, India / Pakistan-administered region"
+   },
+   "overview": "Relief columns, medical teams, airlift and shelter support for earthquake-affected areas in Jammu & Kashmir; India also offered assistance across the Line of Control.",
+   "outcome": "Extensive relief provided; a rare instance of cross-LoC cooperation in disaster response.",
+   "tags": [
+    "disaster-response",
+    "humanitarian",
+    "kashmir"
+   ]
+  },
+  {
+   "id": "op-nistar-2020",
+   "name": "Operation Nistar (COVID-19 Relief)",
+   "officialName": "Operation Nistar",
+   "startYear": 2020,
+   "endYear": 2020,
+   "region": "west",
+   "context": "Indian Navy relief operation during the COVID-19 pandemic, delivering medical and essential supplies to island and coastal communities.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Lakshadweep, Andaman & Nicobar, coastal India",
+   "sources": [
+    "pib",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Lakshadweep / Andaman & Nicobar",
+    "lat": 10.6,
+    "lng": 72.6,
+    "modern": "Lakshadweep, India"
+   },
+   "overview": "Naval ships and aircraft transported medical teams and essential supplies to island and coastal communities during the pandemic.",
+   "outcome": "Medical and logistics support delivered to isolated communities.",
+   "tags": [
+    "disaster-response",
+    "humanitarian",
+    "covid"
+   ]
+  },
+  {
+   "id": "op-madad-2015",
+   "name": "Operation Madad (2015 Chennai Floods)",
+   "officialName": "Operation Madad",
+   "startYear": 2015,
+   "endYear": 2015,
+   "region": "south",
+   "context": "Indian Navy and Army relief during the December 2015 Chennai floods.",
+   "services": [
+    "Indian Navy",
+    "Indian Army"
+   ],
+   "theatre": "Chennai and coastal Tamil Nadu",
+   "sources": [
+    "pib",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Chennai, Tamil Nadu",
+    "lat": 13.08,
+    "lng": 80.27,
+    "modern": "Tamil Nadu, India"
+   },
+   "overview": "Naval and Army teams conducted rescue, evacuation, medical camps and supply distribution across flooded Chennai.",
+   "outcome": "Rescue and relief support to affected residents.",
+   "tags": [
+    "disaster-response",
+    "humanitarian"
+   ]
+  },
+  {
+   "id": "op-samudra-setu2",
+   "name": "Operation Samudra Setu II (COVID-19 Oxygen Logistics)",
+   "officialName": "Operation Samudra Setu II",
+   "startYear": 2021,
+   "endYear": 2021,
+   "region": "overseas",
+   "context": "Indian Navy missions transporting liquid medical oxygen and medical supplies from abroad during the second wave of COVID-19.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Indian Ocean, Persian Gulf, Southeast Asia",
+   "sources": [
+    "pib",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Indian Ocean / Persian Gulf",
+    "lat": 20.0,
+    "lng": 68.0,
+    "modern": "Indian Ocean"
+   },
+   "overview": "Naval ships were deployed to bring oxygen containers and medical equipment from friendly countries to Indian ports.",
+   "outcome": "Medical oxygen and equipment delivered during the pandemic surge.",
+   "tags": [
+    "disaster-response",
+    "humanitarian",
+    "covid",
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-rahat-yemen-2015",
+   "name": "Operation Rahat (Yemen Evacuation)",
+   "officialName": "Operation Rahat",
+   "startYear": 2015,
+   "endYear": 2015,
+   "region": "overseas",
+   "context": "Indian Navy and Air Force evacuation of Indian nationals and foreign citizens from Yemen during the civil war.",
+   "services": [
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Yemen / Red Sea",
+   "sources": [
+    "pib",
+    "indianNavyHist",
+    "meaBilateral"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Yemen",
+    "lat": 15.5,
+    "lng": 47.0,
+    "modern": "Yemen"
+   },
+   "overview": "Naval ships and IAF aircraft evacuated thousands of civilians from Yemen including Indian nationals and citizens of several other countries.",
+   "outcome": "One of the largest evacuation operations by sea and air from a conflict zone.",
+   "tags": [
+    "evacuation",
+    "humanitarian",
+    "overseas"
+   ]
+  }
+ ]
+}

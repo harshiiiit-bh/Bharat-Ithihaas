@@ -1,0 +1,776 @@
+{
+ "meta": {
+  "id": "entity-links",
+  "title": "Universal entity links",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Bidirectional relationship edges between entities across datasets (rulers, dynasties, conflicts, operations, documents, monuments, civilisations, treaties)."
+ },
+ "links": [
+  {
+   "from": "ruler-ashoka",
+   "to": "dyn-maurya",
+   "type": "member-of"
+  },
+  {
+   "from": "ruler-ashoka",
+   "to": "war-kalinga",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-ashoka",
+   "to": "battle-kalinga",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-ashoka",
+   "to": "doc-ashokan-rock-edicts",
+   "type": "patron-of"
+  },
+  {
+   "from": "ruler-ashoka",
+   "to": "civ-buddhist",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-ashoka",
+   "to": "ruler-chandragupta-maurya",
+   "type": "successor-of"
+  },
+  {
+   "from": "ruler-chandragupta-maurya",
+   "to": "dyn-maurya",
+   "type": "founder-of"
+  },
+  {
+   "from": "ruler-chandragupta-maurya",
+   "to": "battle-hydaspes",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-chandragupta-maurya",
+   "to": "war-seleucid-mauryan",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-chandragupta-maurya",
+   "to": "battle-seleucid-maurya",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "dyn-mughal",
+   "type": "member-of"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "battle-panipat-2",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "battle-tughlaqabad-1562",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "battle-chittorgarh-1568",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "battle-haldighati",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "doc-ain-i-akbari",
+   "type": "patron-of"
+  },
+  {
+   "from": "ruler-akbar",
+   "to": "civ-governance",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-shivaji",
+   "to": "battle-sinhagad",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-shivaji",
+   "to": "battle-mughal-maratha",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-shivaji",
+   "to": "war-maratha-mughal",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-shivaji",
+   "to": "doc-treaty-purandar",
+   "type": "signatory-of"
+  },
+  {
+   "from": "ruler-shivaji",
+   "to": "treaty-purandar",
+   "type": "signatory-of"
+  },
+  {
+   "from": "ruler-rajendra-chola",
+   "to": "dyn-chola",
+   "type": "member-of"
+  },
+  {
+   "from": "ruler-rajendra-chola",
+   "to": "battle-rajaraja-srilanka",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-rajendra-chola",
+   "to": "battle-srivijaya",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-rajendra-chola",
+   "to": "doc-uttaramerur",
+   "type": "patron-of"
+  },
+  {
+   "from": "ruler-tipu-sultan",
+   "to": "battle-pollilur",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-tipu-sultan",
+   "to": "battle-srirangapatna-1799",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-tipu-sultan",
+   "to": "war-anglo-mysore",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-tipu-sultan",
+   "to": "treaty-srirangapatna-1792",
+   "type": "signatory-of"
+  },
+  {
+   "from": "ruler-tipu-sultan",
+   "to": "treaty-mysore-1799",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-guru-gobind-singh",
+   "to": "dyn-sikh-misls",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-guru-gobind-singh",
+   "to": "war-anglo-sikh",
+   "type": "linked-to"
+  },
+  {
+   "from": "ruler-bahadur-shah-i",
+   "to": "dyn-mughal",
+   "type": "member-of"
+  },
+  {
+   "from": "ruler-bahadur-shah-i",
+   "to": "war-maratha-mughal",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-krishnadevaraya",
+   "to": "dyn-vijayanagara",
+   "type": "member-of"
+  },
+  {
+   "from": "ruler-krishnadevaraya",
+   "to": "battle-raichur-1520",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-krishnadevaraya",
+   "to": "war-vijayanagara-bahmani",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-maharana-pratap",
+   "to": "battle-haldighati",
+   "type": "commander-in"
+  },
+  {
+   "from": "ruler-maharana-pratap",
+   "to": "dyn-rajput",
+   "type": "member-of"
+  },
+  {
+   "from": "war-kalinga",
+   "to": "battle-kalinga",
+   "type": "contains"
+  },
+  {
+   "from": "war-kalinga",
+   "to": "dyn-maurya",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-seleucid-mauryan",
+   "to": "battle-seleucid-maurya",
+   "type": "contains"
+  },
+  {
+   "from": "war-seleucid-mauryan",
+   "to": "battle-hydaspes",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-maratha-mughal",
+   "to": "battle-samugarh",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-maratha-mughal",
+   "to": "battle-dharmat",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-maratha-mughal",
+   "to": "dyn-maratha",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-maratha-mughal",
+   "to": "dyn-mughal",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-vijayanagara-bahmani",
+   "to": "battle-talikota",
+   "type": "contains"
+  },
+  {
+   "from": "war-vijayanagara-bahmani",
+   "to": "dyn-vijayanagara",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-vijayanagara-bahmani",
+   "to": "dyn-bahmani",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-vijayanagara-bahmani",
+   "to": "battle-vijaynagar-bahmani",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "battle-pollilur",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "battle-srirangapatna-1799",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "dyn-mysore",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "dyn-company",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "treaty-srirangapatna-1792",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-mysore",
+   "to": "treaty-mysore-1799",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "battle-assaye",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "battle-delhi-1803",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "battle-koregaon",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "battle-peshwa-bajirao",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "treaty-bassein",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "treaty-deogaon",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-maratha",
+   "to": "treaty-surji-anjangaon",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-ferozeshah",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-mudki",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-aliwal",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-sobraon",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-chillianwala",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "battle-gujrat",
+   "type": "contains"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "treaty-amritsar-1809",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "treaty-amritsar-1846",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-anglo-sikh",
+   "to": "treaty-1849-punjab",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-1857-delhi",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-1857-kanpur",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-1857-lucknow",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-1857-jhansi",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-1857-gwalior",
+   "type": "contains"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "battle-bloods-1857",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "dyn-company",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-1857-rebellion",
+   "to": "doc-government-of-india-act-1858",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-indo-pak-1947",
+   "to": "mod-kashmir-accession",
+   "type": "linked-to"
+  },
+  {
+   "from": "war-indo-pak-1965",
+   "to": "op-1965-sl",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1965",
+   "to": "op-1965-navy",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1971",
+   "to": "op-vijay-1971",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1971",
+   "to": "op-trident",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1971",
+   "to": "op-python",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1971",
+   "to": "op-wind",
+   "type": "contains"
+  },
+  {
+   "from": "war-indo-pak-1971",
+   "to": "mod-first-general-election",
+   "type": "related"
+  },
+  {
+   "from": "war-kargil-1999",
+   "to": "op-vijay-1999",
+   "type": "contains"
+  },
+  {
+   "from": "war-kargil-1999",
+   "to": "op-safed-sagar",
+   "type": "contains"
+  },
+  {
+   "from": "war-kargil-1999",
+   "to": "op-prahaar",
+   "type": "contains"
+  },
+  {
+   "from": "war-kargil-1999",
+   "to": "op-vijay-1999",
+   "type": "related"
+  },
+  {
+   "from": "dyn-maurya",
+   "to": "civ-urbanisation",
+   "type": "related"
+  },
+  {
+   "from": "dyn-maurya",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-maurya",
+   "to": "civ-buddhist",
+   "type": "patron-of"
+  },
+  {
+   "from": "dyn-maurya",
+   "to": "doc-ashokan-rock-edicts",
+   "type": "related"
+  },
+  {
+   "from": "dyn-maurya",
+   "to": "doc-edict-13",
+   "type": "related"
+  },
+  {
+   "from": "dyn-gupta",
+   "to": "civ-science",
+   "type": "related"
+  },
+  {
+   "from": "dyn-gupta",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "dyn-gupta",
+   "to": "doc-allahabad-pillar",
+   "type": "related"
+  },
+  {
+   "from": "dyn-gupta",
+   "to": "doc-iron-pillar",
+   "type": "related"
+  },
+  {
+   "from": "dyn-chola",
+   "to": "civ-trade",
+   "type": "related"
+  },
+  {
+   "from": "dyn-chola",
+   "to": "civ-water",
+   "type": "related"
+  },
+  {
+   "from": "dyn-chola",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "dyn-chola",
+   "to": "doc-uttaramerur",
+   "type": "related"
+  },
+  {
+   "from": "dyn-mughal",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-mughal",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "dyn-mughal",
+   "to": "doc-ain-i-akbari",
+   "type": "related"
+  },
+  {
+   "from": "dyn-mughal",
+   "to": "doc-baburnama",
+   "type": "related"
+  },
+  {
+   "from": "dyn-mughal",
+   "to": "doc-treaty-purandar",
+   "type": "related"
+  },
+  {
+   "from": "dyn-vijayanagara",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "dyn-vijayanagara",
+   "to": "civ-trade",
+   "type": "related"
+  },
+  {
+   "from": "dyn-sangam",
+   "to": "civ-sangam",
+   "type": "related"
+  },
+  {
+   "from": "dyn-sangam",
+   "to": "civ-trade",
+   "type": "related"
+  },
+  {
+   "from": "dyn-harappan",
+   "to": "civ-indus",
+   "type": "related"
+  },
+  {
+   "from": "dyn-harappan",
+   "to": "civ-water",
+   "type": "related"
+  },
+  {
+   "from": "dyn-harappan",
+   "to": "civ-trade",
+   "type": "related"
+  },
+  {
+   "from": "dyn-vedic",
+   "to": "civ-vedic",
+   "type": "related"
+  },
+  {
+   "from": "dyn-satavahana",
+   "to": "civ-urbanisation",
+   "type": "related"
+  },
+  {
+   "from": "dyn-satavahana",
+   "to": "civ-trade",
+   "type": "related"
+  },
+  {
+   "from": "dyn-pala",
+   "to": "civ-buddhist",
+   "type": "patron-of"
+  },
+  {
+   "from": "dyn-pala",
+   "to": "civ-education",
+   "type": "related"
+  },
+  {
+   "from": "dyn-pala",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "dyn-khalji",
+   "to": "civ-urbanisation",
+   "type": "related"
+  },
+  {
+   "from": "dyn-tughlaq",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-maratha",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-sikh-misls",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-british-raj",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "dyn-republic",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "civ-science",
+   "to": "civ-art",
+   "type": "related"
+  },
+  {
+   "from": "mon-taj-mahal",
+   "to": "dyn-mughal",
+   "type": "patron-of"
+  },
+  {
+   "from": "mon-qutb-minar",
+   "to": "dyn-slave",
+   "type": "patron-of"
+  },
+  {
+   "from": "mon-brihadeeswarar",
+   "to": "dyn-chola",
+   "type": "patron-of"
+  },
+  {
+   "from": "mon-hampi",
+   "to": "dyn-vijayanagara",
+   "type": "patron-of"
+  },
+  {
+   "from": "mon-sanchi",
+   "to": "civ-buddhist",
+   "type": "related"
+  },
+  {
+   "from": "mon-nalanda",
+   "to": "civ-education",
+   "type": "related"
+  },
+  {
+   "from": "mon-dholavira",
+   "to": "civ-indus",
+   "type": "related"
+  },
+  {
+   "from": "doc-constitution",
+   "to": "dyn-republic",
+   "type": "related"
+  },
+  {
+   "from": "doc-uttaramerur",
+   "to": "dyn-chola",
+   "type": "related"
+  },
+  {
+   "from": "doc-aihole-inscription",
+   "to": "dyn-chalukya-badami",
+   "type": "related"
+  },
+  {
+   "from": "doc-rajatarangini",
+   "to": "dyn-kashmir-utpala",
+   "type": "related"
+  },
+  {
+   "from": "doc-arthashastra",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "doc-arthashastra",
+   "to": "dyn-maurya",
+   "type": "related"
+  },
+  {
+   "from": "op-blue-star",
+   "to": "mod-panchayati-raj",
+   "type": "related"
+  },
+  {
+   "from": "op-vijay-1999",
+   "to": "war-kargil-1999",
+   "type": "part-of"
+  },
+  {
+   "from": "op-vijay-1971",
+   "to": "war-indo-pak-1971",
+   "type": "part-of"
+  },
+  {
+   "from": "mod-1991-reforms",
+   "to": "civ-governance",
+   "type": "related"
+  },
+  {
+   "from": "mod-non-alignment",
+   "to": "civ-exchanges",
+   "type": "related"
+  },
+  {
+   "from": "mod-green-revolution",
+   "to": "civ-agriculture",
+   "type": "related"
+  },
+  {
+   "from": "mod-space-programme",
+   "to": "civ-science",
+   "type": "related"
+  },
+  {
+   "from": "mod-chandrayaan-3",
+   "to": "civ-science",
+   "type": "related"
+  }
+ ]
+}

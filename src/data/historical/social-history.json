@@ -1,0 +1,424 @@
+{
+ "meta": {
+  "id": "social-history",
+  "title": "Social history of India",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Social history division: community structures, education, women, tribal histories, reform movements, religion, urbanisation, migration, everyday life, languages, cultural exchange and arts."
+ },
+ "records": [
+  {
+   "id": "soc-community-structure",
+   "name": "Community and Social Structures",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Varna, jati, tribe and kinship: how Indian social organisation evolved from the Vedic period through medieval and modern changes.",
+   "sources": [
+    "sharma",
+    "upinderSingh",
+    "census"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Vedic varna and later jati development",
+    "Tribal societies and forest polities",
+    "Caste in colonial classification and modern politics"
+   ],
+   "evidence": [
+    "Dharmashastra and other textual sources",
+    "Inscriptions (jati/merchant guild references)",
+    "Colonial census and ethnography"
+   ],
+   "debates": [
+    "The nature and origins of caste; the relationship between varna and jati"
+   ],
+   "tags": [
+    "society",
+    "caste"
+   ]
+  },
+  {
+   "id": "soc-education-literacy",
+   "name": "Education and Literacy",
+   "startYear": -600,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Gurukulas, monasteries and madrasas, colonial education, and literacy statistics.",
+   "sources": [
+    "unescoEdu",
+    "census",
+    "mehta"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Gurukula and monastic education",
+    "Mughal-era madrasas and maktabs",
+    "Charter Act 1813 and English education",
+    "Macaulay's Minute (1835)",
+    "Universal elementary education and RTE (2009)"
+   ],
+   "evidence": [
+    "Textual sources on education",
+    "Colonial education reports",
+    "Census literacy figures"
+   ],
+   "debates": [
+    "The aims and impact of colonial education",
+    "Literacy measurement and comparability"
+   ],
+   "tags": [
+    "education",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-women",
+   "name": "Women in Different Historical Periods",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Women's status, rights and roles: from the Vedic and Buddhist periods through the medieval era to reform and constitutional equality.",
+   "sources": [
+    "upinderSingh",
+    "guha",
+    "constitution"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Vedic and Buddhist-era women's roles",
+    "Women in Sangam and Bhakti traditions",
+    "Reform movements: widow remarriage (1856), child marriage (1929)",
+    "Constituent Assembly and constitutional rights",
+    "Women's movements and legal reforms"
+   ],
+   "evidence": [
+    "Textual sources (Rigveda, Buddhist canon, Sangam poetry)",
+    "Inscriptions and reform-era writings",
+    "National data"
+   ],
+   "debates": [
+    "How far textual prescriptions reflected lived reality"
+   ],
+   "tags": [
+    "women",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-tribal",
+   "name": "Tribal Histories and Adivasi Communities",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "central",
+   "context": "Adivasi and tribal histories: forest polities, the colonial forest economy, resistance movements and constitutional recognition.",
+   "sources": [
+    "guha",
+    "census",
+    "constitution"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Early references in Sanskrit literature and inscriptions",
+    "Colonial forest laws and revenue surveys",
+    "Resistance movements (Bhils, Santhals, Birsa Munda)",
+    "Fifth and Sixth Schedules and PESA (1996)"
+   ],
+   "evidence": [
+    "Colonial ethnography and forest records",
+    "Tribal oral traditions and movements' records"
+   ],
+   "debates": [
+    "The political and economic causes of tribal revolts"
+   ],
+   "tags": [
+    "tribal",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-social-reform",
+   "name": "Social Reform Movements",
+   "startYear": 1800,
+   "endYear": 1980,
+   "region": "west",
+   "context": "Social and religious reform: Brahmo Samaj, Arya Samaj, Ramakrishna Mission, Naicker and Periyar, Ambedkar's anti-caste movement and others.",
+   "sources": [
+    "bRams",
+    "guha",
+    "mehta"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Modern",
+   "developments": [
+    "Brahmo Samaj (1828)",
+    "Sati abolition (1829)",
+    "Arya Samaj (1875)",
+    "Non-Brahmin and self-respect movements",
+    "Ambedkar's anti-caste politics and the 1950 Constitution"
+   ],
+   "evidence": [
+    "Reformers' writings and journals",
+    "Legislative records",
+    "Autobiographies and movement records"
+   ],
+   "debates": [
+    "How far reform movements changed caste and gender relations"
+   ],
+   "tags": [
+    "reform",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-religion",
+   "name": "Religious Traditions in Indian History",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Hindu traditions, Buddhism, Jainism, Sikhism, Islam, Christianity, Zoroastrianism and Judaism in India, and their interactions.",
+   "sources": [
+    "paliCanon",
+    "upinderSingh",
+    "sikh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Vedic and later Hindu traditions",
+    "Buddhism and Jainism as shramana traditions",
+    "Bhakti and Sufi movements",
+    "Sikhism from the 15th century",
+    "Religious reform and modern public religion"
+   ],
+   "evidence": [
+    "Religious texts and inscriptions",
+    "Architecture and art",
+    "Colonial and modern records"
+   ],
+   "debates": [
+    "Continuity vs. change in religious traditions; the nature of religious exchange"
+   ],
+   "tags": [
+    "religion",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-urbanisation",
+   "name": "Urbanisation and Cities",
+   "startYear": -2600,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From Harappan planned cities to the second urbanisation, medieval cities and colonial/modern urbanisation.",
+   "sources": [
+    "jhaChakravarti",
+    "census",
+    "asiReports"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Harappan urban planning",
+    "Ganga-valley cities (NBPW)",
+    "Temple and market cities",
+    "Colonial port cities",
+    "Modern megacities"
+   ],
+   "evidence": [
+    "Archaeology and settlement surveys",
+    "Census data and municipal records"
+   ],
+   "debates": [
+    "The nature of 'urban decay' in the early medieval period"
+   ],
+   "tags": [
+    "urbanisation",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-migration",
+   "name": "Migration and Mobility",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Migration across the subcontinent: trade diasporas, pastoral movements, partition displacement and modern labour migration.",
+   "sources": [
+    "census",
+    "upinderSingh",
+    "roy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Indo-Aryan and other early migrations (debated)",
+    "Merchant and artisan mobility",
+    "Indian Ocean labour migration in the colonial period",
+    "1947 partition migration",
+    "Post-1991 internal and international migration"
+   ],
+   "evidence": [
+    "Languages and material culture",
+    "Colonial shipping and plantation records",
+    "Census migration tables"
+   ],
+   "debates": [
+    "The nature of early Indo-Aryan migration and its archaeological correlates"
+   ],
+   "tags": [
+    "migration",
+    "society"
+   ]
+  },
+  {
+   "id": "soc-food-life",
+   "name": "Food, Everyday Life and Material Culture",
+   "startYear": -2000,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Diet, cuisine, clothing and material culture across regions and periods.",
+   "sources": [
+    "nationalMuseum",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Agricultural diet and spice trade",
+    "Textiles and dyes",
+    "Colonial consumer change",
+    "Regional cuisines and food practices"
+   ],
+   "evidence": [
+    "Archaeobotany and zooarchaeology",
+    "Textual and traveller accounts",
+    "Museum collections"
+   ],
+   "debates": [
+    "How much everyday life can be reconstructed from elite sources"
+   ],
+   "tags": [
+    "culture",
+    "everyday-life"
+   ]
+  },
+  {
+   "id": "soc-languages",
+   "name": "Regional Languages and Literature",
+   "startYear": -1500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The development of Sanskrit, Prakrit, Pali, Tamil and the regional languages, and their literary traditions.",
+   "sources": [
+    "upinderSingh",
+    "sangamTexts",
+    "ichr"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Sanskrit and Prakrit",
+    "Pali and Buddhist literature",
+    "Sangam Tamil",
+    "Regional languages from the early medieval period",
+    "Modern literary movements"
+   ],
+   "evidence": [
+    "Manuscripts and inscriptions",
+    "Linguistic evidence",
+    "Literary histories"
+   ],
+   "debates": [
+    "The dating and classification of early texts"
+   ],
+   "tags": [
+    "languages",
+    "culture"
+   ]
+  },
+  {
+   "id": "soc-cultural-exchange",
+   "name": "Cultural Exchange Between Regions and Civilisations",
+   "startYear": -300,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "Indian interactions with Central Asia, China, Southeast Asia, the Middle East and Europe in art, religion, science and trade.",
+   "sources": [
+    "thapar",
+    "bayly",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Buddhist transmission to East Asia",
+    "Astronomy and mathematics exchanges",
+    "Persianate court culture under the Sultanate and Mughals",
+    "Colonial cultural encounter and modern global Indian culture"
+   ],
+   "evidence": [
+    "Travel accounts (Xuanzang, Ibn Battuta, European travellers)",
+    "Manuscripts and art objects",
+    "Archaeology of trade ports"
+   ],
+   "debates": [
+    "Directionality and agency in cultural exchange"
+   ],
+   "tags": [
+    "exchange",
+    "culture"
+   ]
+  },
+  {
+   "id": "soc-arts-crafts",
+   "name": "Art, Craft and Performing Traditions",
+   "startYear": -2000,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Sculpture, painting, textiles, metalwork and the performing arts across Indian history.",
+   "sources": [
+    "nationalMuseum",
+    "asi",
+    "unescoWh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Harappan craft traditions",
+    "Stupa and temple sculpture",
+    "Miniature painting",
+    "Textile arts (block print, ikat, brocade)",
+    "Classical and folk performing traditions"
+   ],
+   "evidence": [
+    "Surviving art and craft objects",
+    "Treatises (Shilpa Shastra, Natya Shastra)",
+    "Museum and ASI collections"
+   ],
+   "debates": [
+    "Continuity and change in artistic traditions"
+   ],
+   "tags": [
+    "art",
+    "culture"
+   ]
+  }
+ ]
+}
