@@ -7,6 +7,7 @@
 import '../styles/studio.css';
 import '../features/studio/commandPalette.css';
 import '../features/studio/researchDesk.css';
+import '../features/studio/chronosphere.css';
 import '../legacy/index.mjs';
 import { initHistorian } from '../features/historian/index';
 
