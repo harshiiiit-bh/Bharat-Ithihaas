@@ -50,3 +50,7 @@ export function setActive(container: HTMLElement, selector: string, activeBtn: H
   container.querySelectorAll(selector).forEach((el) => el.classList.remove('is-active'));
   activeBtn.classList.add('is-active');
 }
+
+export function listOf(items: string[]): string {
+  return `<ul>${items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
+}

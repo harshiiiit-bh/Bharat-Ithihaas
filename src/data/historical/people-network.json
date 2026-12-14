@@ -1,0 +1,625 @@
+{
+  "meta": {
+    "id": "people-network",
+    "title": "Personality and family network",
+    "version": "1.0",
+    "lastReviewed": "2026-12-14",
+    "description": "Historical people, family trees, political relationships, mentorship, rivalries and alliances. Relationship kinds distinguish biological, matrimonial, political and disputed ties."
+  },
+  "records": [
+    {
+      "id": "p-chandragupta",
+      "name": "Chandragupta Maurya",
+      "region": "north",
+      "startYear": -321,
+      "endYear": -297,
+      "sources": [
+        "thaparMaurya",
+        "upinderSingh"
+      ],
+      "context": "Founder of the Maurya Empire.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-bindusara",
+      "name": "Bindusara",
+      "region": "north",
+      "startYear": -297,
+      "endYear": -273,
+      "sources": [
+        "thaparMaurya"
+      ],
+      "context": "Son of Chandragupta and father of Ashoka.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-ashoka",
+      "name": "Ashoka",
+      "region": "north",
+      "startYear": -268,
+      "endYear": -232,
+      "sources": [
+        "thaparMaurya"
+      ],
+      "context": "Third Mauryan emperor.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-kautilya",
+      "name": "Kautilya (Chanakya)",
+      "region": "north",
+      "startYear": -350,
+      "endYear": -275,
+      "sources": [
+        "kautilya",
+        "thaparMaurya"
+      ],
+      "context": "Thinker and adviser credited with the Arthashastra.",
+      "status": "scholarly-debate",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-akbar",
+      "name": "Akbar",
+      "region": "north",
+      "startYear": 1556,
+      "endYear": 1605,
+      "sources": [
+        "chandra",
+        "mughalDocs"
+      ],
+      "context": "Third Mughal emperor.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-babur",
+      "name": "Babur",
+      "region": "north",
+      "startYear": 1526,
+      "endYear": 1530,
+      "sources": [
+        "chandra",
+        "mughalDocs"
+      ],
+      "context": "Founder of the Mughal Empire.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-humayun",
+      "name": "Humayun",
+      "region": "north",
+      "startYear": 1530,
+      "endYear": 1556,
+      "sources": [
+        "chandra"
+      ],
+      "context": "Mughal emperor, father of Akbar.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-shah-jahan",
+      "name": "Shah Jahan",
+      "region": "north",
+      "startYear": 1628,
+      "endYear": 1658,
+      "sources": [
+        "chandra"
+      ],
+      "context": "Mughal emperor and patron of the Taj Mahal.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-aurangzeb",
+      "name": "Aurangzeb",
+      "region": "north",
+      "startYear": 1658,
+      "endYear": 1707,
+      "sources": [
+        "chandra",
+        "sarkar"
+      ],
+      "context": "Mughal emperor whose reign saw the empire's greatest territorial extent and fiscal strain.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-shivaji",
+      "name": "Shivaji",
+      "region": "west",
+      "startYear": 1674,
+      "endYear": 1680,
+      "sources": [
+        "maratha",
+        "marathiSources"
+      ],
+      "context": "Founder of the Maratha state.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-sambhaji",
+      "name": "Sambhaji",
+      "region": "west",
+      "startYear": 1681,
+      "endYear": 1689,
+      "sources": [
+        "maratha"
+      ],
+      "context": "Son and successor of Shivaji.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-rajendra-chola",
+      "name": "Rajendra Chola I",
+      "region": "south",
+      "startYear": 1014,
+      "endYear": 1044,
+      "sources": [
+        "chola",
+        "tamilInscriptions"
+      ],
+      "context": "Chola emperor.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-rajaraja-chola",
+      "name": "Rajaraja Chola I",
+      "region": "south",
+      "startYear": 985,
+      "endYear": 1014,
+      "sources": [
+        "chola",
+        "tamilInscriptions"
+      ],
+      "context": "Chola emperor, builder of the Brihadeeswarar Temple.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-tipu",
+      "name": "Tipu Sultan",
+      "region": "south",
+      "startYear": 1782,
+      "endYear": 1799,
+      "sources": [
+        "karnatakaSources",
+        "metcalf"
+      ],
+      "context": "Ruler of Mysore.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-hyder-ali",
+      "name": "Hyder Ali",
+      "region": "south",
+      "startYear": 1761,
+      "endYear": 1782,
+      "sources": [
+        "karnatakaSources"
+      ],
+      "context": "Father of Tipu Sultan and ruler of Mysore.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-bahadur-shah",
+      "name": "Bahadur Shah I",
+      "region": "north",
+      "startYear": 1707,
+      "endYear": 1712,
+      "sources": [
+        "chandra",
+        "sarkar"
+      ],
+      "context": "Mughal emperor after Aurangzeb.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-guru-nanak",
+      "name": "Guru Nanak",
+      "region": "north",
+      "startYear": 1469,
+      "endYear": 1539,
+      "sources": [
+        "sikhSources",
+        "sikh"
+      ],
+      "context": "Founder of Sikhism.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-guru-gobind-singh",
+      "name": "Guru Gobind Singh",
+      "region": "north",
+      "startYear": 1675,
+      "endYear": 1708,
+      "sources": [
+        "sikhSources",
+        "sikh"
+      ],
+      "context": "The tenth Sikh Guru.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-ranjit-singh",
+      "name": "Maharaja Ranjit Singh",
+      "region": "north",
+      "startYear": 1799,
+      "endYear": 1839,
+      "sources": [
+        "sikh",
+        "metcalf"
+      ],
+      "context": "Founder of the Sikh Empire.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-krishnadevaraya",
+      "name": "Krishnadevaraya",
+      "region": "south",
+      "startYear": 1509,
+      "endYear": 1529,
+      "sources": [
+        "vijayanagara"
+      ],
+      "context": "Vijayanagara emperor.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-gandhi",
+      "name": "M.K. Gandhi",
+      "region": "west",
+      "startYear": 1869,
+      "endYear": 1948,
+      "sources": [
+        "guha",
+        "chandraFreedom"
+      ],
+      "context": "Leader of the Indian independence movement.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-nehru",
+      "name": "Jawaharlal Nehru",
+      "region": "north",
+      "startYear": 1889,
+      "endYear": 1964,
+      "sources": [
+        "ramachandraGuha",
+        "mehta"
+      ],
+      "context": "First Prime Minister of India.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-ambedkar",
+      "name": "B.R. Ambedkar",
+      "region": "west",
+      "startYear": 1891,
+      "endYear": 1956,
+      "sources": [
+        "mehta",
+        "bRams"
+      ],
+      "context": "Chief architect of the Indian Constitution.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-bose",
+      "name": "Subhas Chandra Bose",
+      "region": "east",
+      "startYear": 1897,
+      "endYear": 1945,
+      "sources": [
+        "chandraFreedom",
+        "guha"
+      ],
+      "context": "Leader of the Indian National Army.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "p-patel",
+      "name": "Vallabhbhai Patel",
+      "region": "west",
+      "startYear": 1875,
+      "endYear": 1950,
+      "sources": [
+        "ramachandraGuha",
+        "mehta"
+      ],
+      "context": "First Deputy Prime Minister and Home Minister of India.",
+      "status": "documented",
+      "lastReviewed": "2026-12-14"
+    }
+  ],
+  "relations": [
+    {
+      "from": "p-chandragupta",
+      "to": "p-bindusara",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Mauryan succession traditions (Buddhist, Jain and Puranic accounts).",
+      "disputed": false
+    },
+    {
+      "from": "p-bindusara",
+      "to": "p-ashoka",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Ashokan and Buddhist sources.",
+      "disputed": false
+    },
+    {
+      "from": "p-babur",
+      "to": "p-humayun",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Mughal chronicles.",
+      "disputed": false
+    },
+    {
+      "from": "p-humayun",
+      "to": "p-akbar",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Mughal chronicles.",
+      "disputed": false
+    },
+    {
+      "from": "p-akbar",
+      "to": "p-shah-jahan",
+      "type": "grandparent-grandchild",
+      "kind": "biological",
+      "evidence": "Akbar → Jahangir → Shah Jahan.",
+      "disputed": false
+    },
+    {
+      "from": "p-shivaji",
+      "to": "p-sambhaji",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Maratha chronicles.",
+      "disputed": false
+    },
+    {
+      "from": "p-hyder-ali",
+      "to": "p-tipu",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Mysore histories.",
+      "disputed": false
+    },
+    {
+      "from": "p-rajaraja-chola",
+      "to": "p-rajendra-chola",
+      "type": "parent-child",
+      "kind": "biological",
+      "evidence": "Chola inscriptions.",
+      "disputed": false
+    },
+    {
+      "from": "p-chandragupta",
+      "to": "p-bindusara",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Succession from Chandragupta to Bindusara.",
+      "disputed": false
+    },
+    {
+      "from": "p-bindusara",
+      "to": "p-ashoka",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Bindusara's successor Ashoka, after a struggle for the throne.",
+      "disputed": false
+    },
+    {
+      "from": "p-babur",
+      "to": "p-humayun",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Mughal succession.",
+      "disputed": false
+    },
+    {
+      "from": "p-humayun",
+      "to": "p-akbar",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Mughal succession.",
+      "disputed": false
+    },
+    {
+      "from": "p-aurangzeb",
+      "to": "p-bahadur-shah",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Aurangzeb's successors; Bahadur Shah I (1707–1712).",
+      "disputed": false
+    },
+    {
+      "from": "p-shivaji",
+      "to": "p-sambhaji",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Sambhaji succeeded Shivaji.",
+      "disputed": false
+    },
+    {
+      "from": "p-hyder-ali",
+      "to": "p-tipu",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Tipu succeeded his father in Mysore.",
+      "disputed": false
+    },
+    {
+      "from": "p-rajaraja-chola",
+      "to": "p-rajendra-chola",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "Rajendra succeeded Rajaraja.",
+      "disputed": false
+    },
+    {
+      "from": "p-guru-nanak",
+      "to": "p-guru-gobind-singh",
+      "type": "succession",
+      "kind": "political",
+      "evidence": "The chain of ten Sikh Gurus, not direct father-son succession in later generations.",
+      "disputed": false
+    },
+    {
+      "from": "p-kautilya",
+      "to": "p-chandragupta",
+      "type": "mentor",
+      "kind": "political",
+      "evidence": "Tradition and the Arthashastra's association with Chanakya; the precise relationship is debated.",
+      "disputed": true
+    },
+    {
+      "from": "p-gandhi",
+      "to": "p-nehru",
+      "type": "mentor",
+      "kind": "political",
+      "evidence": "Gandhi's political mentorship of Nehru in the Congress.",
+      "disputed": false
+    },
+    {
+      "from": "p-gandhi",
+      "to": "p-patel",
+      "type": "political-alliance",
+      "kind": "political",
+      "evidence": "Congress colleagues and close collaborators in the freedom movement.",
+      "disputed": false
+    },
+    {
+      "from": "p-gandhi",
+      "to": "p-ambedkar",
+      "type": "political-rivalry",
+      "kind": "political",
+      "evidence": "Disagreements over separate electorates; the Poona Pact (1932).",
+      "disputed": false
+    },
+    {
+      "from": "p-nehru",
+      "to": "p-patel",
+      "type": "political-alliance",
+      "kind": "political",
+      "evidence": "First national government; differing approaches to economic policy.",
+      "disputed": false
+    },
+    {
+      "from": "p-aurangzeb",
+      "to": "p-shivaji",
+      "type": "political-rivalry",
+      "kind": "political",
+      "evidence": "Mughal–Maratha conflict.",
+      "disputed": false
+    },
+    {
+      "from": "p-guru-gobind-singh",
+      "to": "p-ranjit-singh",
+      "type": "political-succession",
+      "kind": "political",
+      "evidence": "Sikh political tradition from the Gurus to the Sikh misls and Ranjit Singh's empire.",
+      "disputed": false
+    },
+    {
+      "from": "p-bose",
+      "to": "p-gandhi",
+      "type": "political-rivalry",
+      "kind": "political",
+      "evidence": "Differences within the Congress over strategy; Bose's resignation and the INA.",
+      "disputed": false
+    },
+    {
+      "from": "p-ambedkar",
+      "to": "p-nehru",
+      "type": "political-rivalry",
+      "kind": "political",
+      "evidence": "Disagreements in the Constituent Assembly and later politics.",
+      "disputed": false
+    }
+  ],
+  "families": [
+    {
+      "id": "fam-maurya",
+      "name": "Maurya family",
+      "members": [
+        "p-chandragupta",
+        "p-bindusara",
+        "p-ashoka"
+      ],
+      "notes": "Founder, son and grandson in the Mauryan line."
+    },
+    {
+      "id": "fam-mughal",
+      "name": "Mughal imperial family",
+      "members": [
+        "p-babur",
+        "p-humayun",
+        "p-akbar",
+        "p-shah-jahan",
+        "p-aurangzeb"
+      ],
+      "notes": "Five generations of the Timurid-Mughal dynasty."
+    },
+    {
+      "id": "fam-maratha",
+      "name": "Bhonsle (Maratha) family",
+      "members": [
+        "p-shivaji",
+        "p-sambhaji"
+      ],
+      "notes": "Shivaji and his son Sambhaji."
+    },
+    {
+      "id": "fam-mysore",
+      "name": "Mysore rulers",
+      "members": [
+        "p-hyder-ali",
+        "p-tipu"
+      ],
+      "notes": "Hyder Ali and Tipu Sultan."
+    },
+    {
+      "id": "fam-chola",
+      "name": "Chola imperial house",
+      "members": [
+        "p-rajaraja-chola",
+        "p-rajendra-chola"
+      ],
+      "notes": "Rajaraja I and his son Rajendra I."
+    },
+    {
+      "id": "fam-sikh-gurus",
+      "name": "Sikh Gurus and the Sikh political tradition",
+      "members": [
+        "p-guru-nanak",
+        "p-guru-gobind-singh",
+        "p-ranjit-singh"
+      ],
+      "notes": "From Guru Nanak to Guru Gobind Singh and the later Sikh Empire."
+    }
+  ]
+}

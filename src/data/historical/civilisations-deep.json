@@ -1,0 +1,714 @@
+{
+ "meta": {
+  "id": "civilisations-deep",
+  "title": "Civilisation deep-research profiles",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Thematic profiles of India's civilisational development: archaeology, material evidence, chronology, centres, debates and sources."
+ },
+ "records": [
+  {
+   "id": "civ-prehistoric",
+   "name": "Prehistoric Settlements and Early Cultures",
+   "startYear": -2000000,
+   "endYear": -1500,
+   "region": "north",
+   "context": "Palaeolithic, Mesolithic, Neolithic and Chalcolithic cultures across the subcontinent, from the Soan and Narmada valleys to Mehrgarh and the Deccan.",
+   "sources": [
+    "sharma",
+    "upinderSingh",
+    "asiReports"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Acheulian hand-axes (Attirampakkam, Hunsgi), Mesolithic microlith sites (Bagor, Adamgarh), rock shelters with paintings (Bhimbetka), and early farming at Mehrgarh (c. 7000 BCE).",
+   "materialEvidence": [
+    "Microliths and bone tools at Bagor and Adamgarh",
+    "Rock art at Bhimbetka",
+    "Neolithic-Chalcolithic pottery at Mehrgarh, Koldihwa and Chirand"
+   ],
+   "chronologyNote": "Dating spans several hundred thousand years; regional sequences differ and absolute dates for many sites remain debated.",
+   "centres": [
+    "Attirampakkam (Tamil Nadu)",
+    "Hunsgi (Karnataka)",
+    "Bagor (Rajasthan)",
+    "Bhimbetka (Madhya Pradesh)",
+    "Mehrgarh (Balochistan)",
+    "Chirand (Bihar)",
+    "Koldihwa (Uttar Pradesh)"
+   ],
+   "developments": [
+    "Hunting-gathering to farming transition",
+    "Early domestication of wheat, barley and cattle",
+    "Rock art and symbolic behaviour"
+   ],
+   "debates": [
+    "The earliest dates for Acheulian tools at Attirampakkam are contested",
+    "Neolithic origins in the Deccan and Northeast follow distinct regional trajectories"
+   ],
+   "tags": [
+    "prehistoric",
+    "archaeology"
+   ]
+  },
+  {
+   "id": "civ-indus",
+   "name": "Indus Valley Civilisation (Harappan Civilisation)",
+   "startYear": -3300,
+   "endYear": -1300,
+   "region": "north",
+   "context": "The Bronze Age urban civilisation of the Indus and Ghaggar-Hakra basins and Gujarat, with planned cities, standardised weights and an undeciphered script.",
+   "sources": [
+    "harappaCom",
+    "sharma",
+    "upinderSingh",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Excavations at Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, Lothal, Kalibangan and Ganweriwala reveal gridded streets, drains, granaries, dockyards and cemeteries.",
+   "materialEvidence": [
+    "Steatite seals with undeciphered script",
+    "Standardised cubical chert weights",
+    "Baked brick architecture and covered drains",
+    "Bead industry and copper-bronze metallurgy"
+   ],
+   "chronologyNote": "Mature Harappan phase c. 2600–1900 BCE (conventional dates); early and late phases extend the total range to c. 3300–1300 BCE.",
+   "centres": [
+    "Harappa",
+    "Mohenjo-daro",
+    "Dholavira",
+    "Rakhigarhi",
+    "Lothal",
+    "Kalibangan",
+    "Ganweriwala"
+   ],
+   "developments": [
+    "Urban planning and sanitation",
+    "Long-distance trade with Mesopotamia and the Gulf",
+    "Standardisation of weights, measures and seals",
+    "Craft specialisation and bead-making"
+   ],
+   "debates": [
+    "Nature of the script and language",
+    "Causes of deurbanisation (climate, rivers, trade decline)",
+    "The extent of political centralisation"
+   ],
+   "tags": [
+    "indus",
+    "urbanisation",
+    "bronze-age"
+   ]
+  },
+  {
+   "id": "civ-vedic",
+   "name": "Vedic Society and Early Settlements",
+   "startYear": -1500,
+   "endYear": -600,
+   "region": "north",
+   "context": "The Vedic corpus and the society of the Punjab and Ganga-Yamuna doab, moving from pastoral clans to agrarian kingdoms.",
+   "sources": [
+    "romilaThapar",
+    "sharma",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Painted Grey Ware settlements (Hastinapur, Atranjikhera) and the later Northern Black Polished Ware horizon.",
+   "materialEvidence": [
+    "Rigvedic hymns (oral tradition)",
+    "Painted Grey Ware pottery",
+    "Iron tools appearing in later Vedic contexts"
+   ],
+   "chronologyNote": "The dates of the Rigveda and the 'Aryan migration' debate remain contested among scholars; the conventional range is presented here.",
+   "centres": [
+    "Hastinapur",
+    "Atranjikhera",
+    "Kurukshetra region",
+    "Videha (Mithila)"
+   ],
+   "developments": [
+    "Composition of the Vedas and Brahmanas",
+    "Shift from pastoralism to agriculture",
+    "Rise of janapadas and early kingship"
+   ],
+   "debates": [
+    "Chronology of the Rigveda",
+    "The nature and routes of Indo-Aryan migration"
+   ],
+   "tags": [
+    "vedic",
+    "literature",
+    "settlement"
+   ]
+  },
+  {
+   "id": "civ-megalithic",
+   "name": "Megalithic and Iron Age South India",
+   "startYear": -1200,
+   "endYear": -300,
+   "region": "south",
+   "context": "Megalithic burial cultures of the Deccan and Tamil country described in Sangam literature and excavated across Karnataka, Tamil Nadu, Kerala and Andhra.",
+   "sources": [
+    "upinderSingh",
+    "sangamTexts",
+    "asiReports"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Cist burials, urn burials, dolmens and stone circles at Brahmagiri, Hallur, Adichanallur and Hire Benakal.",
+   "materialEvidence": [
+    "Black-and-red ware pottery",
+    "Iron implements (Hallur, c. 1000 BCE)",
+    "Beads, horse fittings and grave goods"
+   ],
+   "chronologyNote": "Dating ranges from c. 1200 BCE to the early centuries CE; regional sequences vary.",
+   "centres": [
+    "Brahmagiri",
+    "Hallur",
+    "Adichanallur",
+    "Hire Benakal",
+    "Kodumanal"
+   ],
+   "developments": [
+    "Iron technology in the peninsula",
+    "Early chiefdoms and warrior society",
+    "Trade links with the Roman world in later phases"
+   ],
+   "debates": [
+    "The relationship of megalithic cultures to Sangam society and early Tamilakam"
+   ],
+   "tags": [
+    "iron-age",
+    "south",
+    "megalithic"
+   ]
+  },
+  {
+   "id": "civ-sangam",
+   "name": "Sangam Society and Early Tamilakam",
+   "startYear": -300,
+   "endYear": 300,
+   "region": "south",
+   "context": "The society of the early Tamil country described in Sangam literature: chieftaincies, trade, poetry and institutions.",
+   "sources": [
+    "sangamTexts",
+    "upinderSingh",
+    "srinivasan"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Excavations at Keeladi, Arikamedu, Kodumanal and Adichanallur, with Roman-period trade goods.",
+   "materialEvidence": [
+    "Sangam poetry (Purananuru, Kuruntokai, etc.)",
+    "Roman coins and amphorae at Arikamedu",
+    "Brick structures at Keeladi"
+   ],
+   "chronologyNote": "Sangam literature is dated to roughly the last centuries BCE to the early centuries CE; recent excavations at Keeladi have prompted debate on earlier dates.",
+   "centres": [
+    "Madurai",
+    "Uraiyur",
+    "Vanji",
+    "Arikamedu",
+    "Keeladi"
+   ],
+   "developments": [
+    "Three crowned kings (Chera, Chola, Pandya) and chieftaincies",
+    "Sea trade with the Roman world",
+    "Early Tamil bardic poetry"
+   ],
+   "debates": [
+    "Chronology of Sangam texts",
+    "The dating of Keeladi and the nature of early urbanism in Tamilakam"
+   ],
+   "tags": [
+    "sangam",
+    "south",
+    "trade"
+   ]
+  },
+  {
+   "id": "civ-buddhist",
+   "name": "Buddhist Centres and the Shramana World",
+   "startYear": -600,
+   "endYear": 1200,
+   "region": "north",
+   "context": "The Buddhist monastic network, from the Buddha's lifetime through the Mauryan, Kushan and Pala periods, plus the contemporary Jain and Ajivika traditions.",
+   "sources": [
+    "paliCanon",
+    "upinderSingh",
+    "thaparMaurya"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Stupas and monasteries at Sanchi, Bharhut, Amaravati, Nalanda, Vikramashila and Ajanta.",
+   "materialEvidence": [
+    "Ashokan edicts",
+    "Sanchi and Bharhut stupa sculptures",
+    "Nalanda seals and excavation records"
+   ],
+   "chronologyNote": "From c. 6th–5th century BCE onwards; the traditional dates of the Buddha are c. 563–483 BCE, with scholarly revision around 480–560 BCE for the parinirvana.",
+   "centres": [
+    "Sarnath",
+    "Bodh Gaya",
+    "Nalanda",
+    "Sanchi",
+    "Amaravati",
+    "Ajanta",
+    "Taxila"
+   ],
+   "developments": [
+    "Monastic universities (Nalanda, Vikramashila)",
+    "Pilgrimage and stupa architecture",
+    "Transmissions to Sri Lanka, Central Asia and East Asia"
+   ],
+   "debates": [
+    "Dates of the historical Buddha",
+    "Nalanda's chronology and its decline"
+   ],
+   "tags": [
+    "religion",
+    "buddhism",
+    "education"
+   ]
+  },
+  {
+   "id": "civ-jain",
+   "name": "Jain Heritage and Centres",
+   "startYear": -500,
+   "endYear": 2026,
+   "region": "west",
+   "context": "The Jain tradition from Mahavira through the Shvetambara-Digambara division to major temple and manuscript centres.",
+   "sources": [
+    "jainaTexts",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Caves and temples at Junagadh (Girnar), Palitana, Mount Abu (Dilwara), Shravanabelagola and Ellora.",
+   "materialEvidence": [
+    "Jaina Agamas",
+    "Gommateshwara monolith at Shravanabelagola",
+    "Dilwara marble temples"
+   ],
+   "chronologyNote": "Mahavira c. 599–527 BCE or 540–468 BCE, according to the two Jain traditions.",
+   "centres": [
+    "Girnar",
+    "Palitana",
+    "Shravanabelagola",
+    "Mount Abu",
+    "Ellora"
+   ],
+   "developments": [
+    "Council at Pataliputra and the Shvetambara-Digambara split",
+    "Temple architecture and manuscript culture"
+   ],
+   "debates": [
+    "The date of Mahavira and the division's timing"
+   ],
+   "tags": [
+    "religion",
+    "jainism",
+    "west"
+   ]
+  },
+  {
+   "id": "civ-urbanisation",
+   "name": "Early Historic Urbanisation and the Second Urbanisation",
+   "startYear": -600,
+   "endYear": 600,
+   "region": "north",
+   "context": "The rise of cities across the Ganga valley from the 6th century BCE: NBPW horizon, iron technology, coinage and trade.",
+   "sources": [
+    "jhaChakravarti",
+    "dCoder",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Northern Black Polished Ware (NBPW) sites: Pataliputra, Rajghat, Hastinapur, Kaushambi, Mathura.",
+   "materialEvidence": [
+    "Northern Black Polished Ware",
+    "Punch-marked coins",
+    "Brick ramparts and urban drains"
+   ],
+   "chronologyNote": "The second urbanisation horizon is dated from roughly 600 BCE, with regional variation; the issue of later 'urban decay' (c. 600–1000 CE) is contested.",
+   "centres": [
+    "Pataliputra",
+    "Kaushambi",
+    "Mathura",
+    "Ujjain",
+    "Taxila",
+    "Varanasi"
+   ],
+   "developments": [
+    "Iron ploughshares and agrarian surplus",
+    "Punch-marked coinage",
+    "Guilds and long-distance trade"
+   ],
+   "debates": [
+    "Whether the post-Gupta period saw 'urban decay' or only urban transformation"
+   ],
+   "tags": [
+    "urbanisation",
+    "trade",
+    "economy"
+   ]
+  },
+  {
+   "id": "civ-agriculture",
+   "name": "Agriculture, Metallurgy and Technology",
+   "startYear": -7000,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Farming systems, iron and steel, textiles, pottery and engineering across Indian history.",
+   "sources": [
+    "sharma",
+    "inSA",
+    "iitkaw"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Iron tools at Hallur and Atranjikhera; wootz steel; the Delhi Iron Pillar; stepwells and tank systems.",
+   "materialEvidence": [
+    "Iron and crucible steel (wootz)",
+    "Cotton textiles and dyeing",
+    "Stepwells, tanks and canal systems"
+   ],
+   "chronologyNote": "Agricultural origins c. 7000 BCE at Mehrgarh; iron appears from the late second millennium BCE in the peninsula.",
+   "centres": [
+    "Mehrgarh",
+    "Hallur",
+    "Rakhigarhi",
+    "Pattadakal",
+    "Dholavira water systems"
+   ],
+   "developments": [
+    "Crop domestication",
+    "Iron and steel metallurgy",
+    "Cotton cultivation and spinning",
+    "Water harvesting and irrigation"
+   ],
+   "debates": [
+    "The dating of iron in the subcontinent",
+    "The quality and export of wootz steel"
+   ],
+   "tags": [
+    "technology",
+    "agriculture",
+    "metallurgy"
+   ]
+  },
+  {
+   "id": "civ-trade",
+   "name": "Trade, Commerce and Maritime Exchanges",
+   "startYear": -2600,
+   "endYear": 1800,
+   "region": "west",
+   "context": "Harappan sea trade, Indo-Roman commerce, the Indian Ocean network and the merchant guilds of the medieval and early modern periods.",
+   "sources": [
+    "jhaChakravarti",
+    "jhaChakravarti",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Ports at Lothal, Arikamedu, Muziris (Pattanam), Kaveripattinam and Tamralipta; Periplus of the Erythraean Sea; Roman coin hoards.",
+   "materialEvidence": [
+    "Roman coins and amphorae",
+    "Harappan seals in the Gulf",
+    "Pepper, cloth and gemstone trade"
+   ],
+   "chronologyNote": "From the third millennium BCE to the early modern period, with distinct trade regimes in each era.",
+   "centres": [
+    "Lothal",
+    "Arikamedu",
+    "Muziris",
+    "Tamralipta",
+    "Surat",
+    "Masulipatnam"
+   ],
+   "developments": [
+    "Indo-Roman trade and monsoon navigation",
+    "Guilds (shreni) and merchant associations",
+    "Indian Ocean trade networks"
+   ],
+   "debates": [
+    "The scale of Indo-Roman trade deficit",
+    "Muziris's identification with Pattanam"
+   ],
+   "tags": [
+    "trade",
+    "maritime",
+    "economy"
+   ]
+  },
+  {
+   "id": "civ-education",
+   "name": "Education, Learning Centres and Universities",
+   "startYear": -600,
+   "endYear": 1500,
+   "region": "north",
+   "context": "Gurukulas, mathas, monastic universities and the tradition of higher learning in India.",
+   "sources": [
+    "upinderSingh",
+    "ichr",
+    "paliCanon"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Remains of Nalanda, Vikramashila, Odantapuri, Takshashila and Kanchipuram.",
+   "materialEvidence": [
+    "Nalanda's seal and excavation",
+    "Chinese pilgrims' accounts (Xuanzang, Faxian)",
+    "Manuscript collections"
+   ],
+   "chronologyNote": "From the Upanishadic gurukulas to Nalanda's decline around the 12th–13th century CE.",
+   "centres": [
+    "Nalanda",
+    "Vikramashila",
+    "Takshashila",
+    "Kanchipuram",
+    "Ujjain",
+    "Varanasi"
+   ],
+   "developments": [
+    "Monastic universities and Buddhist learning networks",
+    "Mathematics and astronomy schools (Kerala school)"
+   ],
+   "debates": [
+    "The meaning and scale of 'Takshashila university'",
+    "Nalanda's end and its causes"
+   ],
+   "tags": [
+    "education",
+    "literature"
+   ]
+  },
+  {
+   "id": "civ-science",
+   "name": "Science, Mathematics, Astronomy and Medicine",
+   "startYear": -500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From the Sulvasutras and Aryabhata to the Kerala school and Ayurveda.",
+   "sources": [
+    "inSA",
+    "iitkaw",
+    "indianJournalHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Manuscripts and commentaries; observatories at Ujjain and Jaipur (Jantar Mantar).",
+   "materialEvidence": [
+    "Bakhshali manuscript",
+    "Surya Siddhanta and Aryabhatiya",
+    "Charaka Samhita, Sushruta Samhita"
+   ],
+   "chronologyNote": "Classical mathematics and astronomy flourishes from the 5th century CE through the 12th and the Kerala school into the 16th–17th centuries.",
+   "centres": [
+    "Ujjain",
+    "Pataliputra",
+    "Nalanda",
+    "Kusumapura (Pataliputra)",
+    "Thrissur (Kerala school)"
+   ],
+   "developments": [
+    "Decimal place-value numerals and zero",
+    "Trigonometric functions",
+    "Ayurveda and surgical traditions",
+    "Iron pillar and metallurgy"
+   ],
+   "debates": [
+    "The transmission of Indian numerals to the Arabs and Europe",
+    "Dates and authorship of the Bakhshali manuscript"
+   ],
+   "tags": [
+    "science",
+    "mathematics",
+    "medicine"
+   ]
+  },
+  {
+   "id": "civ-art",
+   "name": "Art, Architecture and Sculpture",
+   "startYear": -2500,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From Harappan seals and Mauryan pillars to rock-cut caves, temple forms and Indo-Islamic architecture.",
+   "sources": [
+    "asi",
+    "unescoWh",
+    "nationalMuseum"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Ajanta and Ellora caves, Sanchi stupa, Brihadeeswarar Temple, Khajuraho, Qutb Minar, Taj Mahal.",
+   "materialEvidence": [
+    "Sculptures, bronzes (Chola), murals (Ajanta)",
+    "Temple and mosque architecture",
+    "Miniature painting schools"
+   ],
+   "chronologyNote": "Continuous tradition from the Harappan period, with distinct regional styles and periods.",
+   "centres": [
+    "Ajanta",
+    "Ellora",
+    "Khajuraho",
+    "Thanjavur",
+    "Konark",
+    "Hampi",
+    "Agra",
+    "Delhi"
+   ],
+   "developments": [
+    "Mauryan polish and pillars",
+    "Rock-cut architecture",
+    "Nagara, Dravida and Vesara temple forms",
+    "Indo-Islamic and Rajput architecture"
+   ],
+   "debates": [
+    "Attribution of specific monuments to patrons and periods"
+   ],
+   "tags": [
+    "art",
+    "architecture",
+    "heritage"
+   ]
+  },
+  {
+   "id": "civ-water",
+   "name": "Water Management, Irrigation and Engineering",
+   "startYear": -2600,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Harappan drains and reservoirs, stepwells, tanks, canals and the modern irrigation system.",
+   "sources": [
+    "sharma",
+    "asi",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Great Bath at Mohenjo-daro, Dholavira reservoirs, Girnar's Sudarshana lake, Rani ki Vav, Grand Anicut.",
+   "materialEvidence": [
+    "Dholavira water reservoirs",
+    "Kallanai (Grand Anicut) on the Kaveri",
+    "Stepwells (baori) and tanks"
+   ],
+   "chronologyNote": "From the Harappan period; the Grand Anicut is attributed to the Chola king Karikalan (c. 2nd century CE) and remains in use.",
+   "centres": [
+    "Mohenjo-daro",
+    "Dholavira",
+    "Girnar",
+    "Pattadakal",
+    "Kallanai",
+    "Rani ki Vav (Patan)"
+   ],
+   "developments": [
+    "Urban drainage and reservoirs",
+    "Tank and canal irrigation",
+    "Engineering of the Grand Anicut"
+   ],
+   "debates": [
+    "Attribution and dating of the Grand Anicut"
+   ],
+   "tags": [
+    "water",
+    "engineering",
+    "technology"
+   ]
+  },
+  {
+   "id": "civ-governance",
+   "name": "Governance, Law and Political Thought",
+   "startYear": -300,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From the Arthashastra and Ashokan edicts to the Chola local assemblies, Mughal administration and the Constitution of 1950.",
+   "sources": [
+    "kautilya",
+    "kautilya",
+    "althusser",
+    "mehta",
+    "tamilInscriptions"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Ashokan edicts, Uttaramerur inscriptions, Mughal farmans and the Constituent Assembly records.",
+   "materialEvidence": [
+    "Arthashastra",
+    "Dharmashastra",
+    "Uttaramerur inscriptions",
+    "Ain-i-Akbari",
+    "Constitution of India"
+   ],
+   "chronologyNote": "A continuous tradition with major innovations in the Mauryan, Chola, Mughal and republican periods.",
+   "centres": [
+    "Pataliputra",
+    "Thanjavur",
+    "Delhi",
+    "Agra",
+    "New Delhi"
+   ],
+   "developments": [
+    "Arthashastra statecraft and taxation",
+    "Village assemblies (Uttaramerur)",
+    "Mansabdari and jagirdari",
+    "Constitutional democracy"
+   ],
+   "debates": [
+    "Whether the Arthashastra describes a real or ideal state",
+    "The nature of Mughal centralisation"
+   ],
+   "tags": [
+    "governance",
+    "law",
+    "polity"
+   ]
+  },
+  {
+   "id": "civ-exchanges",
+   "name": "Religious and Cultural Exchanges Across Asia",
+   "startYear": -300,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "The spread of Buddhism, Hinduism, art and trade along the Silk Roads and maritime routes to Central Asia, Southeast Asia and East Asia.",
+   "sources": [
+    "thapar",
+    "thapar",
+    "upinderSingh",
+    "unescoWh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "archaeology": "Borobudur and Angkor Wat in Southeast Asia; Buddhist manuscripts from Central Asia (Dunhuang); Nalanda's international students.",
+   "materialEvidence": [
+    "Xuanzang's travel record",
+    "Buddhist manuscripts and translations",
+    "Hindu-Buddhist iconography across Southeast Asia"
+   ],
+   "chronologyNote": "From the Mauryan missions (c. 3rd century BCE) through the medieval maritime trade to the early modern period.",
+   "centres": [
+    "Nalanda",
+    "Taxila",
+    "Dunhuang (China)",
+    "Angkor (Cambodia)",
+    "Borobudur (Indonesia)"
+   ],
+   "developments": [
+    "Ashoka's dhamma missions to Sri Lanka and beyond",
+    "Transmission of Indian astronomy and mathematics westwards",
+    "Indian Ocean cultural networks"
+   ],
+   "debates": [
+    "The degree of Indian influence on Southeast Asian states",
+    "The transmission of Indian numerals"
+   ],
+   "tags": [
+    "exchange",
+    "religion",
+    "maritime"
+   ]
+  }
+ ]
+}

@@ -12,6 +12,13 @@ import { renderSearch } from './search';
 import { renderAltHistory } from './altHistory';
 import { renderLearning } from './learning';
 import { renderQuality } from './quality';
+import { renderIntelligence } from './intelligence';
+import { renderCivilisationsDeep, renderRegions, renderMilitaryHeritage, renderOperationsArchive, renderDiplomacy, renderEconomicSocial } from './researchViews';
+import { renderCartographyLab } from './cartography';
+import { renderAnalytics } from './analytics';
+import { renderCoverage } from './coverage';
+import { renderFamilyNetwork } from './familyNetwork';
+import { renderAssistant } from './assistant';
 
 interface Tab { id: string; label: string; render: (el: HTMLElement) => void; }
 
@@ -29,6 +36,18 @@ const TABS: Tab[] = [
   { id: 'search', label: 'Search', render: renderSearch },
   { id: 'alt', label: 'What-if lab', render: renderAltHistory },
   { id: 'learn', label: 'Learning lab', render: renderLearning },
+  { id: 'intelligence', label: 'Intelligence graph', render: renderIntelligence },
+  { id: 'civdeep', label: 'Civilisation deep-dive', render: renderCivilisationsDeep },
+  { id: 'regions', label: 'Regional history', render: renderRegions },
+  { id: 'diplomacy', label: 'Diplomatic history', render: renderDiplomacy },
+  { id: 'econ-soc', label: 'Economic & social', render: renderEconomicSocial },
+  { id: 'military', label: 'Military heritage', render: renderMilitaryHeritage },
+  { id: 'ops2', label: 'Operations 2.0', render: renderOperationsArchive },
+  { id: 'family', label: 'Family & political network', render: renderFamilyNetwork },
+  { id: 'cartography', label: 'Cartography Lab', render: renderCartographyLab },
+  { id: 'analytics', label: 'Analytics studio', render: renderAnalytics },
+  { id: 'assistant', label: 'Research assistant', render: renderAssistant },
+  { id: 'coverage', label: 'Research coverage', render: renderCoverage },
   { id: 'quality', label: 'Data quality', render: renderQuality },
 ];
 

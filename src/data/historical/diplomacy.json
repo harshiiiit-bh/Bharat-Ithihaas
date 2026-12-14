@@ -1,0 +1,891 @@
+{
+ "meta": {
+  "id": "diplomacy",
+  "title": "Diplomatic history of India",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "India's historical external relations across periods, with background, parties, documented terms, outcomes and consequences. Official positions, contemporary statements and historians' interpretations are distinguished in the 'interpretation' field."
+ },
+ "records": [
+  {
+   "id": "dip-ashoka-dhamma-missions",
+   "name": "Ashokan Dhamma Missions",
+   "startYear": -260,
+   "endYear": -232,
+   "region": "north",
+   "context": "Ashoka's edicts record missions to Sri Lanka (Mahinda, Sanghamitta) and to Hellenistic courts, marking the first documented Indian diplomatic outreach.",
+   "sources": [
+    "thaparMaurya",
+    "paliCanon",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient",
+   "recordType": "mission",
+   "parties": [
+    "Maurya Empire",
+    "Sri Lanka",
+    "Hellenistic kingdoms"
+   ],
+   "background": "After the Kalinga War (c. 261 BCE), Ashoka's dhamma policy was propagated through edicts and envoys.",
+   "terms": [
+    "Religious and ethical missions",
+    "Ambassadorial exchanges with Hellenistic rulers named in Edict XIII"
+   ],
+   "outcome": "Dhamma missions to Sri Lanka and beyond; Buddhism established in Sri Lanka.",
+   "consequences": [
+    "Buddhism becomes a transregional religion",
+    "Early Indian diplomatic practice documented in inscriptions"
+   ],
+   "interpretation": "Scholars debate whether 'dhamma' was state policy or personal ethical teaching.",
+   "tags": [
+    "ancient",
+    "buddhism",
+    "diplomacy"
+   ]
+  },
+  {
+   "id": "dip-maurya-seleucid",
+   "name": "Maurya–Seleucid Relations",
+   "startYear": -305,
+   "endYear": -250,
+   "region": "north",
+   "context": "Diplomatic and matrimonial relations between the Mauryas and the Seleucid empire after the treaty of c. 303 BCE; Megasthenes served as Seleucid envoy at Pataliputra.",
+   "sources": [
+    "thaparMaurya",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient",
+   "recordType": "treaty",
+   "parties": [
+    "Maurya Empire",
+    "Seleucid Empire"
+   ],
+   "background": "The Seleucid–Mauryan War ended with a territorial settlement and the exchange of gifts and envoys.",
+   "terms": [
+    "Territorial settlement in the northwest",
+    "Marriage alliance (according to classical sources)",
+    "Megasthenes' embassy at Pataliputra"
+   ],
+   "outcome": "Stable relations between the two empires for decades.",
+   "consequences": [
+    "Greek accounts of Mauryan India",
+    "Cultural and commercial exchange"
+   ],
+   "interpretation": "The exact terms and the reality of the marriage alliance are debated by historians.",
+   "tags": [
+    "ancient",
+    "hellenistic",
+    "diplomacy"
+   ]
+  },
+  {
+   "id": "dip-indo-roman-trade",
+   "name": "Indo-Roman Commerce and Embassies",
+   "startYear": -100,
+   "endYear": 300,
+   "region": "south",
+   "context": "Roman accounts (Periplus of the Erythraean Sea, Ptolemy) and Tamil Sangam texts describe trade between the Roman world and the Tamil and western Indian ports.",
+   "sources": [
+    "jhaChakravarti",
+    "sangamTexts",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient",
+   "recordType": "trade-relation",
+   "parties": [
+    "Roman Empire",
+    "Chera, Chola, Pandya kingdoms",
+    "Western Indian ports"
+   ],
+   "background": "Monsoon navigation connected Red Sea ports to Muziris, Arikamedu and Barygaza.",
+   "terms": [
+    "Regular maritime trade in pepper, textiles, pearls and gems",
+    "Roman coin flows into India",
+    "Embassies mentioned in Roman and Tamil sources"
+   ],
+   "outcome": "Large-scale trade; Roman coin hoards in south India.",
+   "consequences": [
+    "Cultural exchange and early Christian communities in Kerala",
+    "Debate on the balance of trade"
+   ],
+   "interpretation": "The scale of the trade and the identification of Muziris with Pattanam remain debated.",
+   "tags": [
+    "ancient",
+    "trade",
+    "roman"
+   ]
+  },
+  {
+   "id": "dip-chola-srivijaya",
+   "name": "Chola–Srivijaya Relations",
+   "startYear": 1025,
+   "endYear": 1025,
+   "region": "overseas",
+   "context": "Rajendra I's naval expedition against the Srivijaya empire in Southeast Asia and Chola diplomatic activity across the Bay of Bengal.",
+   "sources": [
+    "chola",
+    "tamilInscriptions",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Medieval",
+   "recordType": "expedition",
+   "parties": [
+    "Chola Empire",
+    "Srivijaya (Sumatra/Malaya)"
+   ],
+   "background": "Chola maritime expansion and the control of trade routes to China.",
+   "terms": [
+    "Naval expedition against Srivijaya (1025)",
+    "Chola embassy to China (in Chinese records, c. 1033)"
+   ],
+   "outcome": "Chola raids and the disruption of Srivijaya's dominance; Chola prestige across the Bay of Bengal.",
+   "consequences": [
+    "Chola trade and cultural influence in Southeast Asia",
+    "Debate over the expedition's nature (raid vs. control)"
+   ],
+   "interpretation": "The campaign's scale and purpose are debated by historians.",
+   "tags": [
+    "medieval",
+    "maritime",
+    "southeast-asia"
+   ]
+  },
+  {
+   "id": "dip-southeast-asia-indic",
+   "name": "Indian Cultural and Commercial Exchanges with Southeast Asia",
+   "startYear": -100,
+   "endYear": 1500,
+   "region": "overseas",
+   "context": "The long history of Indian Ocean trade, religious missions and cultural exchange that shaped states in Southeast Asia.",
+   "sources": [
+    "thapar",
+    "unescoWh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Early Modern",
+   "recordType": "trade-relation",
+   "parties": [
+    "Indian kingdoms and merchant networks",
+    "Funan, Champa, Srivijaya, Khmer, Java, Burma"
+   ],
+   "background": "Monsoon trading networks carried brahmin priests, Buddhist monks, merchants and artisans across the Bay of Bengal.",
+   "terms": [
+    "Maritime trade and port networks",
+    "Transmission of Buddhism and Hinduism",
+    "Sanskrit as a cosmopolitan court language"
+   ],
+   "outcome": "Indic cultural elements became central to Southeast Asian states (e.g. Angkor, Borobudur).",
+   "consequences": [
+    "Deep cultural and religious exchange",
+    "Long trade routes to China and the Indonesian archipelago"
+   ],
+   "interpretation": "Historians debate the degree of Indian influence versus local agency ('Indianisation' debate).",
+   "tags": [
+    "maritime",
+    "exchange",
+    "southeast-asia"
+   ]
+  },
+  {
+   "id": "dip-mughal-european",
+   "name": "Mughal Relations with European Companies and Persia",
+   "startYear": 1540,
+   "endYear": 1750,
+   "region": "north",
+   "context": "Mughal diplomacy with the Portuguese, English, Dutch and French trading companies, and with Safavid Persia and the Uzbeks.",
+   "sources": [
+    "chandra",
+    "mughalDocs",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Early Modern",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "Mughal Empire",
+    "Portuguese Estado da Índia",
+    "English/Dutch/French companies",
+    "Safavid Persia"
+   ],
+   "background": "Mughal expansion brought the empire into contact with European sea powers in Gujarat and Bengal.",
+   "terms": [
+    "Trade permissions (farmans) to European companies",
+    "Embassies to Persia and Central Asia",
+    "Mughal campaigns against the Portuguese in Bengal and Gujarat"
+   ],
+   "outcome": "Mughal courts hosted European envoys while maintaining an imperial diplomatic order.",
+   "consequences": [
+    "European footholds in coastal India",
+    "Persianate diplomatic culture"
+   ],
+   "interpretation": "The 'Mughal decline' and its relation to European expansion remains a major debate.",
+   "tags": [
+    "early-modern",
+    "mughal",
+    "europe"
+   ]
+  },
+  {
+   "id": "dip-company-acts",
+   "name": "British Parliamentary Control over the Company",
+   "startYear": 1773,
+   "endYear": 1858,
+   "region": "east",
+   "context": "The series of Acts — Regulating (1773), Pitt's India Act (1784), Charter Acts (1813, 1833) and the Government of India Act (1858) — that transformed the Company into a colonial state.",
+   "sources": [
+    "bayly",
+    "metcalf",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Colonial",
+   "recordType": "agreement",
+   "parties": [
+    "British Parliament",
+    "East India Company"
+   ],
+   "background": "The Company's territorial acquisitions required formal parliamentary oversight.",
+   "terms": [
+    "Regulating Act 1773: Governor-General and Supreme Court",
+    "Pitt's India Act 1784: Board of Control",
+    "Charter Acts: expansion of Crown sovereignty",
+    "1858 Act: Crown rule after the revolt"
+   ],
+   "outcome": "India under formal British state administration by 1858.",
+   "consequences": [
+    "Legal and administrative consolidation of colonial India",
+    "Direct rule by the Secretary of State for India"
+   ],
+   "interpretation": "Historians debate how far these reforms were driven by Company failures vs. imperial strategy.",
+   "tags": [
+    "colonial",
+    "british-parliament"
+   ]
+  },
+  {
+   "id": "dip-colonial-diplomacy",
+   "name": "Colonial India and Imperial Diplomacy",
+   "startYear": 1858,
+   "endYear": 1947,
+   "region": "north",
+   "context": "India under the Raj as an element of British imperial diplomacy, from the Anglo-Russian rivalry in Central Asia to colonial participation in the World Wars.",
+   "sources": [
+    "metcalf",
+    "bayly",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Colonial",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "British India",
+    "Great Britain",
+    "Afghanistan",
+    "Persia",
+    "Tibet",
+    "China"
+   ],
+   "background": "India was a keystone of Britain's Asian strategy, with a large standing army and frontier diplomacy.",
+   "terms": [
+    "Frontier agreements (Durand Line 1893, Anglo-Russian Convention 1907)",
+    "Colonial participation in the World Wars",
+    "Indian diplomatic appointments"
+   ],
+   "outcome": "India served as a base and actor in British imperial diplomacy.",
+   "consequences": [
+    "The independence movement's critique of colonial foreign policy",
+    "India's post-1947 inheritance of the bureaucratic and military apparatus"
+   ],
+   "interpretation": "The 'imperial debate' on whether India was a liability or asset to Britain.",
+   "tags": [
+    "colonial",
+    "british-empire"
+   ]
+  },
+  {
+   "id": "dip-independence-diplomacy",
+   "name": "Indian Nationalist International Connections",
+   "startYear": 1885,
+   "endYear": 1947,
+   "region": "north",
+   "context": "The international politics of the Indian freedom struggle: Congress contacts with anti-colonial movements, Bose's Axis alliances, Nehru's anti-fascist and anti-colonial activism.",
+   "sources": [
+    "guha",
+    "chandraFreedom",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Freedom Era",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "Indian National Congress",
+    "Indian National Army",
+    "British government",
+    "international anti-colonial movements"
+   ],
+   "background": "Indian nationalists engaged with global anti-colonialism and the realities of World War II.",
+   "terms": [
+    "Congress contacts with European and Asian movements",
+    "Bose's alliances with Germany and Japan (1941–45)",
+    "The Cripps and Cabinet Mission proposals"
+   ],
+   "outcome": "Influence on the shape of post-independence foreign policy.",
+   "consequences": [
+    "India's anti-colonial internationalism at the UN after 1945"
+   ],
+   "interpretation": "The INA's Axis alliances remain a contested topic in anti-colonial ethics.",
+   "tags": [
+    "freedom-struggle",
+    "international"
+   ]
+  },
+  {
+   "id": "dip-nam",
+   "name": "Non-Aligned Movement and India",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "India's role in the Non-Aligned Movement (Belgrade, 1961) and its five principles (Panchsheel) with China (1954).",
+   "sources": [
+    "meaBilateral",
+    "ramachandraGuha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "summit",
+   "parties": [
+    "India",
+    "Yugoslavia",
+    "Egypt",
+    "Indonesia",
+    "Ghana and others"
+   ],
+   "background": "India sought independence from Cold War blocs while building external relations.",
+   "terms": [
+    "Panchsheel (1954) with China",
+    "Bandung Conference (1955)",
+    "Belgrade NAM summit (1961)"
+   ],
+   "outcome": "India as a leading voice of the non-aligned world.",
+   "consequences": [
+    "Strategic autonomy in the Cold War",
+    "India's decline in NAM influence after the 1960s"
+   ],
+   "interpretation": "Scholars debate how successful non-alignment was in practice.",
+   "tags": [
+    "post-independence",
+    "foreign-policy",
+    "cold-war"
+   ]
+  },
+  {
+   "id": "dip-indo-china",
+   "name": "India–China Relations",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From the 1950 Panchsheel and the 1950s 'Hindi-Chini bhai-bhai' to the 1962 war, the 1993/1996 confidence-building agreements and the modern boundary dispute.",
+   "sources": [
+    "meaBilateral",
+    "ramachandraGuha",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "China",
+    "Tibet (to 1959)"
+   ],
+   "background": "A shared frontier, Himalayan border and Tibet were central to relations from the start.",
+   "terms": [
+    "1954 Panchsheel",
+    "1962 Sino-Indian War",
+    "1993 and 1996 border agreements",
+    "2005 and later border-management protocols"
+   ],
+   "outcome": "Normalised trade ties alongside a persistent boundary dispute and periodic border tensions (e.g. Galwan 2020).",
+   "consequences": [
+    "India's shift in strategic alignment",
+    "Modern border-management mechanisms"
+   ],
+   "interpretation": "Historians differ on responsibility for the 1962 conflict and on the status of the Line of Actual Control.",
+   "tags": [
+    "post-independence",
+    "china",
+    "border"
+   ]
+  },
+  {
+   "id": "dip-indo-pak",
+   "name": "India–Pakistan Relations",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Relations from partition and the 1947–48 war through the Indus Waters Treaty (1960),1965 and 1971 wars, Simla Agreement (1972) and the nuclearisation of the 1990s.",
+   "sources": [
+    "meaBilateral",
+    "ramachandraGuha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "Pakistan"
+   ],
+   "background": "Partition created disputes over Kashmir, refugees, water and borders.",
+   "terms": [
+    "UN ceasefire line (1949)",
+    "Indus Waters Treaty (1960, World Bank brokered)",
+    "Simla Agreement (1972)",
+    "Lahore Declaration (1999)"
+   ],
+   "outcome": "Ongoing strategic rivalry with intermittent crises and wars.",
+   "consequences": [
+    "South Asia's nuclear reality since 1998",
+    "Repeated attempts at peace (Agartala, Lahore, 2000s composite dialogue)"
+   ],
+   "interpretation": "Historians debate the extent of non-state actors' role in cross-border conflict.",
+   "tags": [
+    "post-independence",
+    "pakistan",
+    "kashmir"
+   ]
+  },
+  {
+   "id": "dip-neighbourhood",
+   "name": "India and its Immediate Neighbours",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Relations with Nepal, Bhutan, Bangladesh, Sri Lanka, Myanmar, Maldives and Afghanistan — including the 1950 India–Nepal treaty, 1971–72 with Bangladesh, and the 1987 accord with Sri Lanka.",
+   "sources": [
+    "meaBilateral",
+    "ramachandraGuha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Bangladesh",
+    "Sri Lanka",
+    "Myanmar",
+    "Maldives",
+    "Afghanistan"
+   ],
+   "background": "Geography, shared rivers, migration and trade tie India to its neighbours.",
+   "terms": [
+    "India–Nepal Treaty of Peace and Friendship (1950)",
+    "Indo-Sri Lanka Accord (1987)",
+    "Land Boundary Agreement with Bangladesh (2015)",
+    "Maldives and Bhutan cooperation agreements"
+   ],
+   "outcome": "A mixed record of close economic ties and periodic disputes (water, migration, territory).",
+   "consequences": [
+    "Regional institutions such as SAARC and BIMSTEC",
+    "Guaranteed development cooperation"
+   ],
+   "interpretation": "Assessments vary on India's neighbourhood diplomacy and its 'big neighbour' image.",
+   "tags": [
+    "post-independence",
+    "neighbourhood"
+   ]
+  },
+  {
+   "id": "dip-india-us",
+   "name": "India–United States Relations",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From early Cold War friction to the 2008 nuclear cooperation agreement, strategic partnership and the Quad.",
+   "sources": [
+    "meaBilateral",
+    "pib"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "United States"
+   ],
+   "background": "Differences over non-alignment and Pakistan gave way to converging security and economic interests after 1991.",
+   "terms": [
+    "Civil nuclear agreement (2008)",
+    "Defence framework agreements (2016, 2018, 2020)",
+    "Quad grouping"
+   ],
+   "outcome": "A broad strategic partnership, though trade and governance issues persist.",
+   "consequences": [
+    "India's civil nuclear status recognised internationally"
+   ],
+   "interpretation": "Scholars debate the pace and limits of the 'strategic convergence'.",
+   "tags": [
+    "post-independence",
+    "united-states"
+   ]
+  },
+  {
+   "id": "dip-india-russia",
+   "name": "India–Soviet/Russian Relations",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "India's long relationship with the Soviet Union and post-1991 Russia: the 1971 Treaty of Peace, Friendship and Cooperation, defence supplies and energy partnerships.",
+   "sources": [
+    "meaBilateral",
+    "ramachandraGuha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "Soviet Union",
+    "Russian Federation"
+   ],
+   "background": "The 1971 treaty gave India important diplomatic cover during the Bangladesh war.",
+   "terms": [
+    "Indo-Soviet Treaty (1971)",
+    "Long-standing defence procurement and co-production",
+    "Energy and trade cooperation"
+   ],
+   "outcome": "A durable strategic relationship surviving the end of the Cold War.",
+   "consequences": [
+    "India's defence industrial ties with Russia",
+    "Balancing between Russia and the West"
+   ],
+   "interpretation": "Historians debate India's dependence on Soviet arms during the Cold War.",
+   "tags": [
+    "post-independence",
+    "russia",
+    "cold-war"
+   ]
+  },
+  {
+   "id": "dip-india-europe",
+   "name": "India and Europe (Britain, EU/EU states)",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Post-independence relations with Britain and continental Europe, from decolonisation and the Commonwealth to the EU partnership and trade.",
+   "sources": [
+    "meaBilateral",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "United Kingdom",
+    "European Union and member states"
+   ],
+   "background": "The colonial link persisted as Commonwealth membership while new ties grew with Europe.",
+   "terms": [
+    "Commonwealth membership (1949)",
+    "India–EU strategic partnership (2004)",
+    "Trade and investment frameworks"
+   ],
+   "outcome": "Broad cooperation on trade, technology and climate, with periodic friction.",
+   "consequences": [
+    "Institutionalised dialogue mechanisms"
+   ],
+   "interpretation": "The legacy of colonial relations continues to shape assessments.",
+   "tags": [
+    "post-independence",
+    "europe"
+   ]
+  },
+  {
+   "id": "dip-indian-ocean",
+   "name": "Indian Ocean Diplomacy and Multilateralism",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "India's maritime diplomacy: the Indian Ocean Rim Association, naval cooperation, anti-piracy operations and the SAGAR vision.",
+   "sources": [
+    "meaBilateral",
+    "indianNavyHist"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "summit",
+   "parties": [
+    "India",
+    "IORA members",
+    "ASEAN",
+    "Indian Ocean littoral states"
+   ],
+   "background": "Maritime trade routes and security make the Indian Ocean central to India's interests.",
+   "terms": [
+    "Indian Ocean Rim Association (1997)",
+    "Indian Navy anti-piracy deployments",
+    "Maritime security cooperation with Sri Lanka, Maldives, Seychelles and Mauritius"
+   ],
+   "outcome": "India as a net security provider in the Indian Ocean region.",
+   "consequences": [
+    "Maritime domain awareness initiatives",
+    "Port and connectivity projects"
+   ],
+   "interpretation": "Critics debate the balance between security and development in India's maritime vision.",
+   "tags": [
+    "post-independence",
+    "maritime",
+    "indian-ocean"
+   ]
+  },
+  {
+   "id": "dip-un-multilateral",
+   "name": "India at the United Nations and Multilateral Bodies",
+   "startYear": 1945,
+   "endYear": 2026,
+   "region": "north",
+   "context": "India's role in the UN from its founding membership to peacekeeping, UNSC reform, WTO and climate negotiations.",
+   "sources": [
+    "un",
+    "meaBilateral",
+    "pib"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "summit",
+   "parties": [
+    "India",
+    "United Nations",
+    "WTO",
+    "G20 and other multilateral bodies"
+   ],
+   "background": "India was a founding UN member (1945) and a major peacekeeping contributor.",
+   "terms": [
+    "Support for decolonisation at the UN",
+    "UN peacekeeping contributions since 1950",
+    "Claim to permanent UNSC membership",
+    "G20 presidency (2023)"
+   ],
+   "outcome": "India as an active multilateral actor seeking institutional reform.",
+   "consequences": [
+    "UNSC reform debate",
+    "Leadership in South–South cooperation"
+   ],
+   "interpretation": "Assessments of India's influence in multilateral institutions vary.",
+   "tags": [
+    "post-independence",
+    "multilateral",
+    "un"
+   ]
+  },
+  {
+   "id": "dip-india-gulf",
+   "name": "India and the Gulf / West Asia",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "Relations with Gulf states: energy imports, migration and remittances, and security cooperation.",
+   "sources": [
+    "meaBilateral",
+    "economicSurvey"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "GCC states",
+    "Iran",
+    "Iraq",
+    "Israel"
+   ],
+   "background": "Energy needs and a large diaspora tie India to the Gulf.",
+   "terms": [
+    "Energy supply agreements",
+    "Labour migration arrangements",
+    "Defence and maritime security cooperation"
+   ],
+   "outcome": "A vital economic relationship with periodic regional crises affecting the diaspora.",
+   "consequences": [
+    "India's energy security strategy",
+    "Large remittance flows"
+   ],
+   "interpretation": "Historians and analysts debate the balance of dependence in the relationship.",
+   "tags": [
+    "post-independence",
+    "gulf",
+    "energy"
+   ]
+  },
+  {
+   "id": "dip-india-africa",
+   "name": "India and Africa",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "India's engagement with Africa: anti-colonial solidarity, the India–Africa summits and development partnership.",
+   "sources": [
+    "meaBilateral",
+    "un"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "summit",
+   "parties": [
+    "India",
+    "African Union and African states"
+   ],
+   "background": "Shared anti-colonial history and the Non-Aligned Movement shaped early ties.",
+   "terms": [
+    "India–Africa Forum Summits (2008 onward)",
+    "Lines of credit and capacity-building programmes",
+    "UN peacekeeping cooperation"
+   ],
+   "outcome": "Growing economic and strategic engagement with Africa.",
+   "consequences": [
+    "Development partnership model distinct from other powers"
+   ],
+   "interpretation": "Scholars debate the extent of India's influence relative to China in Africa.",
+   "tags": [
+    "post-independence",
+    "africa"
+   ]
+  },
+  {
+   "id": "dip-india-asean",
+   "name": "India–ASEAN and the Act East Policy",
+   "startYear": 1992,
+   "endYear": 2026,
+   "region": "northeast",
+   "context": "From the Look East policy (1992) to the Act East policy: India's deepening ties with ASEAN and East Asia.",
+   "sources": [
+    "meaBilateral",
+    "pib"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "ASEAN",
+    "East Asian states"
+   ],
+   "background": "Trade, connectivity and security interests drew India eastward after the Cold War.",
+   "terms": [
+    "Sectoral dialogue partnership with ASEAN (1992)",
+    "Summit-level partnership (2002)",
+    "Act East Policy"
+   ],
+   "outcome": "Strong trade and institutional links with Southeast and East Asia.",
+   "consequences": [
+    "Northeast India as a gateway to Southeast Asia",
+    "The Quad and Indo-Pacific frameworks"
+   ],
+   "interpretation": "Scholars assess the policy's success unevenly across connectivity and trade.",
+   "tags": [
+    "post-independence",
+    "asean",
+    "indopacific"
+   ]
+  },
+  {
+   "id": "dip-india-israel",
+   "name": "India–Israel Relations",
+   "startYear": 1992,
+   "endYear": 2026,
+   "region": "overseas",
+   "context": "The full establishment of diplomatic relations in 1992 and subsequent defence, agriculture and technology cooperation.",
+   "sources": [
+    "meaBilateral"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "diplomatic-relations",
+   "parties": [
+    "India",
+    "Israel"
+   ],
+   "background": "Informal contacts existed before 1992; the 1992 normalisation followed Cold War shifts.",
+   "terms": [
+    "Establishment of diplomatic relations (1992)",
+    "Defence and technology cooperation",
+    "Agricultural water-management projects"
+   ],
+   "outcome": "A growing strategic and economic relationship.",
+   "consequences": [
+    "India's balancing among West Asian partners"
+   ],
+   "interpretation": "The relationship remains sensitive given India's historic support for the Palestinian cause.",
+   "tags": [
+    "post-independence",
+    "west-asia"
+   ]
+  },
+  {
+   "id": "dip-india-climate",
+   "name": "India and Global Climate Diplomacy",
+   "startYear": 1992,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From the Rio Earth Summit (1992) and the Kyoto Protocol to the Paris Agreement and India's net-zero pledge (2021).",
+   "sources": [
+    "meaBilateral",
+    "pib"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "recordType": "summit",
+   "parties": [
+    "India",
+    "UNFCCC parties",
+    "G20"
+   ],
+   "background": "Climate justice and common but differentiated responsibilities shaped India's position.",
+   "terms": [
+    "UNFCCC participation (1992)",
+    "Paris Agreement commitments (2015)",
+    "Net-zero by 2070 pledge (2021)"
+   ],
+   "outcome": "India as a key voice for the developing world in climate negotiations.",
+   "consequences": [
+    "International Solar Alliance (2015)",
+    "Leadership in climate finance debates"
+   ],
+   "interpretation": "The balance between development needs and emissions cuts remains debated.",
+   "tags": [
+    "post-independence",
+    "climate",
+    "multilateral"
+   ]
+  }
+ ]
+}

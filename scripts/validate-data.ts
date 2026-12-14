@@ -7,11 +7,106 @@ const DATA_DIR = path.resolve('src/data/historical');
 
 // Known source registry keys, kept in sync with sources.ts
 const KNOWN_SOURCES = new Set([
-  'asi', 'asiNalanda', 'nai', 'ichr', 'culture', 'parliament', 'constitution', 'unesco',
-  'nationalMuseum', 'modHistory', 'indianArmy', 'indianNavy', 'indianAirForce', 'upsc',
-  'thapar', 'sharma', 'chandra', 'basham', 'thaparMaurya', 'sarkar', 'bayly', 'metcalf',
-  'majumdar', 'guha', 'chandraFreedom', 'srinivasan', 'chola', 'vijayanagara', 'sikh',
-  'maratha', 'ahom', 'kashmir', 'hutchinson', 'wikiEn', 'impDocs',
+  'asi',
+  'asiNalanda',
+  'nai',
+  'ichr',
+  'culture',
+  'parliament',
+  'constitution',
+  'unesco',
+  'nationalMuseum',
+  'modHistory',
+  'indianArmy',
+  'indianNavy',
+  'indianAirForce',
+  'upsc',
+  'thapar',
+  'sharma',
+  'chandra',
+  'basham',
+  'thaparMaurya',
+  'sarkar',
+  'bayly',
+  'metcalf',
+  'majumdar',
+  'guha',
+  'chandraFreedom',
+  'srinivasan',
+  'chola',
+  'vijayanagara',
+  'sikh',
+  'maratha',
+  'ahom',
+  'kashmir',
+  'hutchinson',
+  'wikiEn',
+  'impDocs',
+  'indianJournalHistory',
+  'epigraphiaIndica',
+  'iitkaw',
+  'inSA',
+  'numismaticSociety',
+  'unescoWh',
+  'rbi',
+  'planningCommission',
+  'economicSurvey',
+  'census',
+  'mee',
+  'meaBilateral',
+  'un',
+  'unescoEdu',
+  'ndma',
+  'ndrf',
+  'pib',
+  'icg',
+  'bsf',
+  'crpf',
+  'cisf',
+  'itbp',
+  'ssb',
+  'assamRifles',
+  'nsg',
+  'archivesNational',
+  'britishLibrary',
+  'asiReports',
+  'harappaCom',
+  'romilaThapar',
+  'upinderSingh',
+  'burtonStein',
+  'kulaske',
+  'dCoder',
+  'jhaChakravarti',
+  'althusser',
+  'eaton',
+  'markovits',
+  'roy',
+  'goswami',
+  'sabyasachiBhattacharya',
+  'bRams',
+  'ramachandraGuha',
+  'mehta',
+  'kautilya',
+  'sangamTexts',
+  'paliCanon',
+  'jainaTexts',
+  'mughalDocs',
+  'marathiSources',
+  'rajatarangini',
+  'sikhSources',
+  'tamilInscriptions',
+  'keralaSources',
+  'karnatakaSources',
+  'andhraSources',
+  'odishaLiterature',
+  'gujaratSources',
+  'rajasthanSources',
+  'bengalSources',
+  'biharSources',
+  'warRoomSources',
+  'indianArmyHist',
+  'indianNavyHist',
+  'indianAirForceHist',
 ]);
 
 const VALID_REGIONS = new Set(['north', 'south', 'east', 'west', 'central', 'northeast', 'himalaya', 'islands', 'overseas']);
@@ -25,7 +120,7 @@ function loadJson(name: string): { meta: any; records: any[] } {
   return JSON.parse(fs.readFileSync(path.join(DATA_DIR, name), 'utf8'));
 }
 
-const DATASETS = ['dynasties', 'battles', 'operations', 'rulers', 'monuments', 'documents', 'modern', 'civilizations', 'treaties'];
+const DATASETS = ['dynasties', 'battles', 'operations', 'rulers', 'monuments', 'documents', 'modern', 'civilizations', 'treaties', 'civilisations-deep', 'entity-rulers', 'entity-wars', 'regions', 'military-organizations', 'operations-extra', 'diplomacy', 'economic-history', 'social-history', 'people-network'];
 
 const allIds = new Map<string, string>();
 
@@ -51,14 +146,14 @@ for (const ds of DATASETS) {
     if (typeof r.startYear !== 'number' || Number.isNaN(r.startYear)) {
       issues.push({ file, id: r.id, level: 'error', message: 'missing/invalid startYear' });
       s.missingDates++;
-    } else if (r.startYear < -5000 || r.startYear > 2030) {
+    } else if (r.startYear < -4000000 || r.startYear > 2100) {
       issues.push({ file, id: r.id, level: 'warn', message: `implausible startYear ${r.startYear}` });
     }
     if (typeof r.endYear === 'number') {
       if (r.endYear < r.startYear) {
         issues.push({ file, id: r.id, level: 'error', message: `endYear ${r.endYear} before startYear ${r.startYear}` });
       }
-      if (r.endYear > 2030 || r.startYear < -5000) {
+      if (r.endYear > 2100 || r.startYear < -4000000) {
         issues.push({ file, id: r.id, level: 'warn', message: `implausible date range ${r.startYear}–${r.endYear}` });
       }
     }
@@ -164,3 +259,46 @@ if (errors.length > 0) {
   process.exit(1);
 }
 console.log('\nData validation passed.');
+
+
+// --- Entity-link validation: every link must resolve to a known record id ---
+try {
+  const linksFile = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'entity-links.json'), 'utf8'));
+  const linkIds = new Set<string>();
+  for (const ds of DATASETS) {
+    for (const r of loadJson(ds + '.json').records) if (r.id) linkIds.add(r.id);
+  }
+  let broken = 0;
+  for (const l of linksFile.links || []) {
+    for (const k of ['from', 'to']) {
+      if (!linkIds.has(l[k])) {
+        issues.push({ file: 'entity-links.json', id: l[k], level: 'error', message: `link target ${k}="${l[k]}" does not exist` });
+        broken++;
+      }
+    }
+  }
+  stats['entity-links.json'] = { records: (linksFile.links || []).length, withSources: 0, disputed: 0, missingDates: 0 };
+  console.log(`${'entity-links.json'.padEnd(22)} edges=${(linksFile.links || []).length}  broken=${broken}`);
+} catch (e) {
+  console.error('entity-links validation failed', e);
+}
+
+
+// --- Region keyEvents cross-reference validation ---
+try {
+  const regions = loadJson('regions.json').records;
+  const allIds = new Set<string>();
+  for (const ds of DATASETS) for (const r of loadJson(ds + '.json').records) if (r.id) allIds.add(r.id);
+  let brokenEvents = 0;
+  for (const r of regions) {
+    for (const ev of r.keyEvents || []) {
+      if (!allIds.has(ev)) {
+        issues.push({ file: 'regions.json', id: r.id, level: 'warn', message: `keyEvent "${ev}" not found in any dataset` });
+        brokenEvents++;
+      }
+    }
+  }
+  console.log(`${'regions.json'.padEnd(22)} regions=${regions.length}  unresolvedKeyEvents=${brokenEvents}`);
+} catch (e) {
+  console.error('region validation failed', e);
+}

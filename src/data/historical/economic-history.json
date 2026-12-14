@@ -1,0 +1,484 @@
+{
+ "meta": {
+  "id": "economic-history",
+  "title": "Economic history of India",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Economic history division: agriculture, trade, coinage, guilds, land revenue, colonial economic policy, industry, famines, planning, liberalisation, banking and economic thought."
+ },
+ "records": [
+  {
+   "id": "econ-ancient-agriculture",
+   "name": "Ancient Agriculture and Land Use",
+   "startYear": -7000,
+   "endYear": -600,
+   "region": "north",
+   "context": "From early domestication at Mehrgarh to the agrarian surplus of the Ganga valley: crops, tools, irrigation and land use.",
+   "sources": [
+    "sharma",
+    "jhaChakravarti",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient",
+   "developments": [
+    "Domestication of wheat, barley, rice and millets",
+    "Iron ploughshare and iron tools in the first millennium BCE",
+    "Tank and canal irrigation"
+   ],
+   "evidence": [
+    "Archaeobotanical remains at Lahuradewa, Mehrgarh, Chirand",
+    "Rigvedic and later Vedic texts",
+    "Painted Grey Ware and NBPW settlement patterns"
+   ],
+   "debates": [
+    "The earliest rice cultivation dates at Lahuradewa",
+    "The pace of iron adoption"
+   ],
+   "tags": [
+    "ancient",
+    "agriculture"
+   ]
+  },
+  {
+   "id": "econ-trade-routes",
+   "name": "Ancient and Medieval Trade Routes",
+   "startYear": -2600,
+   "endYear": 1700,
+   "region": "west",
+   "context": "Land and maritime trade routes: the Uttarapatha and Dakshinapatha, Silk Road links, and the Indian Ocean monsoon route.",
+   "sources": [
+    "jhaChakravarti",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Early Modern",
+   "developments": [
+    "Harappan maritime links to Mesopotamia",
+    "Indo-Roman sea route via Muziris",
+    "Silk Road trade from Central Asia",
+    "Medieval Indian Ocean dhow and junk trade"
+   ],
+   "evidence": [
+    "Periplus of the Erythraean Sea",
+    "Roman coin hoards",
+    "Chinese and Arabic travel accounts"
+   ],
+   "debates": [
+    "The relative volume of overland vs. maritime trade",
+    "The role of Indian merchants in Southeast Asia"
+   ],
+   "tags": [
+    "trade",
+    "routes"
+   ]
+  },
+  {
+   "id": "econ-coinage",
+   "name": "Coinage and Monetary Systems",
+   "startYear": -600,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From punch-marked coins and the Mauryan silver karshapana to Kushan gold, Gupta dinara, Mughal rupee and the colonial and modern rupee.",
+   "sources": [
+    "numismaticSociety",
+    "dCoder"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Punch-marked coins (c. 6th–5th c. BCE)",
+    "Kushan and Gupta gold coinage",
+    "Mughal silver rupee standard",
+    "1947 and 1957 Rupee reforms, decimalisation in 1957"
+   ],
+   "evidence": [
+    "Numismatic collections of the Indian Museum and ASI",
+    "Inscriptions and medieval chronicles"
+   ],
+   "debates": [
+    "The earliest datable Indian coins",
+    "The scale of coin circulation in the Gupta period"
+   ],
+   "tags": [
+    "coinage",
+    "economy"
+   ]
+  },
+  {
+   "id": "econ-guilds",
+   "name": "Guilds and Merchant Networks",
+   "startYear": -300,
+   "endYear": 1700,
+   "region": "west",
+   "context": "Shrenis (guilds) and merchant associations — the Ayyavole, Manigramam and later banias and sarafs — in trade and urban life.",
+   "sources": [
+    "jhaChakravarti",
+    "chola"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Early Modern",
+   "developments": [
+    "Guild inscriptions in western and southern India",
+    "The Ayyavole Five Hundred merchant network",
+    "Bania and saraf credit networks"
+   ],
+   "evidence": [
+    "Guild inscriptions at Aihole and elsewhere",
+    "Tamil and Sanskrit inscriptions",
+    "European company records"
+   ],
+   "debates": [
+    "The autonomy and political influence of guilds"
+   ],
+   "tags": [
+    "guilds",
+    "trade"
+   ]
+  },
+  {
+   "id": "econ-land-revenue",
+   "name": "Land Revenue Systems",
+   "startYear": -300,
+   "endYear": 1950,
+   "region": "north",
+   "context": "From the Arthashastra's land tax to the Mughal zabt and the colonial Permanent Settlement (1793), Ryotwari and Mahalwari systems.",
+   "sources": [
+    "althusser",
+    "roy",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Colonial",
+   "developments": [
+    "Arthashastra's share of produce",
+    "Mughal zabt and jagirdari",
+    "Permanent Settlement (1793)",
+    "Ryotwari (Madras/Bombay)",
+    "Mahalwari (North-Western Provinces)"
+   ],
+   "evidence": [
+    "Arthashastra, Ain-i-Akbari",
+    "Colonial settlement reports and records"
+   ],
+   "debates": [
+    "The impact of the Permanent Settlement on Bengal's rural economy",
+    "Mughal revenue extraction vs. peasant welfare"
+   ],
+   "tags": [
+    "land",
+    "revenue",
+    "colonial"
+   ]
+  },
+  {
+   "id": "econ-medieval-commerce",
+   "name": "Medieval Commerce and Urban Economy",
+   "startYear": 600,
+   "endYear": 1750,
+   "region": "west",
+   "context": "Indian Ocean trade, textiles, the Gujarat and Coromandel ports, and the growth of sultanate and early modern cities.",
+   "sources": [
+    "bayly",
+    "jhaChakravarti"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Medieval",
+   "developments": [
+    "Coromandel and Gujarat textile exports",
+    "Horses, spices and pepper trade",
+    "Urban growth under the sultanates and Mughals"
+   ],
+   "evidence": [
+    "European and Arab travel accounts",
+    "Portuguese and Dutch records",
+    "Archaeological excavations at port sites"
+   ],
+   "debates": [
+    "Whether the medieval Indian economy contracted or expanded"
+   ],
+   "tags": [
+    "medieval",
+    "commerce"
+   ]
+  },
+  {
+   "id": "econ-colonial-policy",
+   "name": "Colonial Economic Policies",
+   "startYear": 1757,
+   "endYear": 1947,
+   "region": "east",
+   "context": "Company and Crown economic policy: revenue extraction, deindustrialisation debate, railways, irrigation and the drain of wealth.",
+   "sources": [
+    "roy",
+    "metcalf",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Colonial",
+   "developments": [
+    "Permanent Settlement and revenue systems",
+    "Railways (from 1853)",
+    "Colonial agriculture and commercial crops",
+    "The 'drain of wealth' critique (Naoroji, R.C. Dutt)"
+   ],
+   "evidence": [
+    "British parliamentary papers",
+    "Indian Nationalist economic writings",
+    "Economic survey scholarship"
+   ],
+   "debates": [
+    "The deindustrialisation debate (how much did Indian handicrafts decline?)",
+    "How far colonial rule caused famine"
+   ],
+   "tags": [
+    "colonial",
+    "economy"
+   ]
+  },
+  {
+   "id": "econ-maritime-trade",
+   "name": "Maritime Trade and Ports",
+   "startYear": -2600,
+   "endYear": 2026,
+   "region": "west",
+   "context": "India's ports and sea trade: from Lothal and Arikamedu to Surat, Calicut, Masulipatnam, Bombay and Jawaharlal Nehru Port.",
+   "sources": [
+    "jhaChakravarti",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Harappan ports",
+    "Muziris and the Malabar coast",
+    "Surat and the Mughal ports",
+    "Colonial port cities (Bombay, Calcutta, Madras)",
+    "Modern container ports"
+   ],
+   "evidence": [
+    "Periplus and classical sources",
+    "European port records",
+    "ASI excavations"
+   ],
+   "debates": [
+    "Port hierarchies and their shifts"
+   ],
+   "tags": [
+    "maritime",
+    "ports",
+    "trade"
+   ]
+  },
+  {
+   "id": "econ-industries",
+   "name": "Industrial Development and Modern Manufacturing",
+   "startYear": 1850,
+   "endYear": 2026,
+   "region": "east",
+   "context": "From colonial jute and cotton mills to the public-sector industrial base, the Green Revolution and the IT-era economy.",
+   "sources": [
+    "roy",
+    "planningCommission",
+    "economicSurvey"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Modern",
+   "developments": [
+    "Jute mills in Bengal (1850s)",
+    "Tata Iron and Steel (1907)",
+    "Public-sector steel plants and the Five Year Plans",
+    "IT and services growth from the 1990s"
+   ],
+   "evidence": [
+    "Company histories and government reports",
+    "Economic Survey, Census of Manufacturing"
+   ],
+   "debates": [
+    "Import substitution vs. liberalisation"
+   ],
+   "tags": [
+    "industry",
+    "modern"
+   ]
+  },
+  {
+   "id": "econ-famines",
+   "name": "Famines and Economic Disruption",
+   "startYear": 1769,
+   "endYear": 1943,
+   "region": "east",
+   "context": "Major famines — Bengal (1770), the Deccan and Chalisa famines, 1876–78, 1896–1900 and the Bengal Famine (1943) — and their economic and political consequences.",
+   "sources": [
+    "roy",
+    "impDocs",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Colonial",
+   "developments": [
+    "Bengal Famine of 1770",
+    "Great Famine of 1876–78",
+    "Famines under the Raj, 1896–1900",
+    "Bengal Famine of 1943"
+   ],
+   "evidence": [
+    "Famine Commission reports",
+    "Colonial records",
+    "Amartya Sen's entitlement analysis (Poverty and Famines, 1981)"
+   ],
+   "debates": [
+    "Market failure, policy failure and colonial extraction in explaining the 1943 famine"
+   ],
+   "tags": [
+    "famine",
+    "colonial"
+   ]
+  },
+  {
+   "id": "econ-planning",
+   "name": "Post-Independence Economic Planning",
+   "startYear": 1947,
+   "endYear": 1991,
+   "region": "north",
+   "context": "The Planning Commission (1950), Five Year Plans, public-sector expansion and the Green Revolution.",
+   "sources": [
+    "planningCommission",
+    "economicSurvey",
+    "rbi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "developments": [
+    "Planning Commission (1950)",
+    "First Five Year Plan (1951–56)",
+    "Industrial Policy Resolutions (1948, 1956)",
+    "Green Revolution (1965–80)"
+   ],
+   "evidence": [
+    "Five Year Plan documents",
+    "Economic Survey",
+    "Reserve Bank of India publications"
+   ],
+   "debates": [
+    "The successes and shortcomings of the licence raj"
+   ],
+   "tags": [
+    "post-independence",
+    "planning"
+   ]
+  },
+  {
+   "id": "econ-liberalisation",
+   "name": "Economic Liberalisation and Modern Growth",
+   "startYear": 1991,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The 1991 balance-of-payments crisis and subsequent reforms: liberalisation, globalisation, services growth, UPI and the digital economy.",
+   "sources": [
+    "economicSurvey",
+    "rbi",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Post-Independence",
+   "developments": [
+    "1991 LPG reforms",
+    "GST (2017)",
+    "UPI and digital payments (2016 onward)",
+    "Recent growth and inequality debates"
+   ],
+   "evidence": [
+    "Economic Survey",
+    "RBI annual reports",
+    "Parliamentary debates"
+   ],
+   "debates": [
+    "Winners and losers from liberalisation; the meaning of recent GDP growth"
+   ],
+   "tags": [
+    "post-independence",
+    "reform"
+   ]
+  },
+  {
+   "id": "econ-money-banking",
+   "name": "Money, Banking and Credit in Indian History",
+   "startYear": -300,
+   "endYear": 2026,
+   "region": "west",
+   "context": "From merchant bankers (shroffs, sarafs) and hundi bills to the Imperial Bank (1921), RBI (1935), bank nationalisation and microfinance.",
+   "sources": [
+    "rbi",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Modern",
+   "developments": [
+    "Hundi and shroff credit networks",
+    "Presidency Banks (1809–1843)",
+    "Imperial Bank of India (1921)",
+    "Reserve Bank of India (1935)",
+    "Bank nationalisation (1969, 1980)"
+   ],
+   "evidence": [
+    "RBI history and annual reports",
+    "Merchant account books and colonial records"
+   ],
+   "debates": [
+    "The role of indigenous banking in colonial industrialisation"
+   ],
+   "tags": [
+    "banking",
+    "economy"
+   ]
+  },
+  {
+   "id": "econ-economic-thought",
+   "name": "Indian Economic Thought",
+   "startYear": -300,
+   "endYear": 1950,
+   "region": "north",
+   "context": "From the Arthashastra and Kautilyan state economy to the nationalist economic critique of Naoroji, R.C. Dutt and Gandhi's swadeshi.",
+   "sources": [
+    "kautilya",
+    "roy",
+    "guha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "period": "Ancient to Colonial",
+   "developments": [
+    "Kautilya's state economy",
+    "Naoroji's drain theory",
+    "R.C. Dutt's Economic History of India (1901–03)",
+    "Gandhi's swadeshi and trusteeship"
+   ],
+   "evidence": [
+    "Arthashastra",
+    "Nationalist economic writings",
+    "Indian National Congress resolutions"
+   ],
+   "debates": [
+    "How far nationalist economics was accurate history"
+   ],
+   "tags": [
+    "thought",
+    "economy"
+   ]
+  }
+ ]
+}

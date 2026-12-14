@@ -1,0 +1,856 @@
+{
+ "meta": {
+  "id": "military-organizations",
+  "title": "Indian military and security heritage archive",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Institutional histories of Indian military, paramilitary and security organisations: establishment dates, responsibilities, milestones and official references."
+ },
+ "records": [
+  {
+   "id": "morg-mauryan-army",
+   "name": "Mauryan Army and Administration",
+   "startYear": -321,
+   "endYear": -185,
+   "region": "north",
+   "orgType": "ancient-institution",
+   "context": "The Mauryan armed forces as described by Megasthenes and the Arthashastra: a standing army, a war office with thirty members in six boards, and provincial forces under kumaras.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "thaparMaurya",
+    "kautilya",
+    "upinderSingh"
+   ],
+   "tags": [
+    "ancient",
+    "maurya"
+   ],
+   "establishmentNote": "Conventional date range of the Mauryan Empire (c. 321–185 BCE).",
+   "responsibilities": [
+    "Territorial expansion and defence",
+    "Frontier and provincial security",
+    "Roads and administrative enforcement"
+   ],
+   "milestones": [
+    "Kalinga campaign (c. 261 BCE)",
+    "Seleucid treaty (c. 303 BCE)",
+    "Arthashastra military organisation"
+   ],
+   "personalities": [
+    "Chandragupta Maurya",
+    "Ashoka",
+    "Kautilya (Chanakya)"
+   ]
+  },
+  {
+   "id": "morg-chola-navy",
+   "name": "Chola Naval Power",
+   "startYear": 1014,
+   "endYear": 1044,
+   "region": "south",
+   "orgType": "ancient-institution",
+   "context": "The Chola state's maritime capability, most famously expressed in Rajendra I's expedition against Srivijaya (1025) and Chola naval engagements in Sri Lanka and the Maldives.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "chola",
+    "tamilInscriptions"
+   ],
+   "tags": [
+    "chola",
+    "maritime",
+    "medieval"
+   ],
+   "establishmentNote": "Peak naval activity under Rajaraja I and Rajendra I (c. 985–1044 CE).",
+   "responsibilities": [
+    "Bay of Bengal maritime security",
+    "Overseas expeditions and trade protection",
+    "Control of Sri Lankan and Maldivian waters"
+   ],
+   "milestones": [
+    "Naval expeditions to Sri Lanka",
+    "Srivijaya expedition (1025)",
+    "Chola overseas trade networks"
+   ],
+   "personalities": [
+    "Rajaraja Chola I",
+    "Rajendra Chola I"
+   ]
+  },
+  {
+   "id": "morg-mughal-army",
+   "name": "Mughal Military System",
+   "startYear": 1526,
+   "endYear": 1857,
+   "region": "north",
+   "orgType": "early-modern-institution",
+   "context": "The Mughal military establishment: mansabdari cavalry, artillery (topkhana), war elephants, fort garrisons and the imperial navy.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "chandra",
+    "althusser",
+    "mughalDocs"
+   ],
+   "tags": [
+    "mughal",
+    "early-modern"
+   ],
+   "establishmentNote": "From Babur's conquest (1526) to the end of Mughal military power in 1857.",
+   "responsibilities": [
+    "Imperial expansion and defence",
+    "Provincial garrisons and campaigns",
+    "Control of strategic forts and river crossings"
+   ],
+   "milestones": [
+    "Mansabdari system under Akbar",
+    "Deccan campaigns under Aurangzeb",
+    "Artillery and siege warfare"
+   ],
+   "personalities": [
+    "Babur",
+    "Akbar",
+    "Aurangzeb"
+   ]
+  },
+  {
+   "id": "morg-maratha-army",
+   "name": "Maratha Military Organisation",
+   "startYear": 1645,
+   "endYear": 1818,
+   "region": "west",
+   "orgType": "early-modern-institution",
+   "context": "Maratha forces built around light cavalry (siladars), forts, infantry and a nascent navy under Shivaji and the Peshwas.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "maratha",
+    "marathiSources",
+    "sarkar"
+   ],
+   "tags": [
+    "maratha",
+    "early-modern"
+   ],
+   "establishmentNote": "From Shivaji's Swarajya (c. 1645–1680) through the Peshwa period to 1818.",
+   "responsibilities": [
+    "Guerrilla and mobile warfare",
+    "Fort-based defence",
+    "Revenue collection (chauth/sardeshmukhi) enforcement"
+   ],
+   "milestones": [
+    "Fort capture campaigns",
+    "Palkhed campaign (1728)",
+    "Anglo-Maratha Wars"
+   ],
+   "personalities": [
+    "Shivaji",
+    "Bajirao I",
+    "Nana Phadnavis"
+   ]
+  },
+  {
+   "id": "morg-sikh-army",
+   "name": "Sikh Military Tradition and the Khalsa Army",
+   "startYear": 1699,
+   "endYear": 1849,
+   "region": "north",
+   "orgType": "early-modern-institution",
+   "context": "From the Khalsa (1699) and the Sikh misls to Maharaja Ranjit Singh's Fauj-i-Ain (regular army) with European-style drill and artillery.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "sikh",
+    "sikhSources"
+   ],
+   "tags": [
+    "sikh",
+    "early-modern"
+   ],
+   "establishmentNote": "Khalsa founded 1699; Sikh Empire army modernised under Ranjit Singh (1799–1839).",
+   "responsibilities": [
+    "Defence of Sikh territory",
+    "Expansion and consolidation of the Sikh Empire",
+    "Frontier security in the northwest"
+   ],
+   "milestones": [
+    "Khalsa founding (1699)",
+    "Misls confederation",
+    "Fauj-i-Ain modernisation",
+    "Anglo-Sikh Wars"
+   ],
+   "personalities": [
+    "Guru Gobind Singh",
+    "Maharaja Ranjit Singh",
+    "Hari Singh Nalwa"
+   ]
+  },
+  {
+   "id": "morg-mysore-army",
+   "name": "Mysore Military Modernisation",
+   "startYear": 1761,
+   "endYear": 1799,
+   "region": "south",
+   "orgType": "early-modern-institution",
+   "context": "Hyder Ali and Tipu Sultan's army: drilled infantry, rockets (the Mysorean rockets), fort design and a state-run military industry at Srirangapatna.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "karnatakaSources",
+    "metcalf"
+   ],
+   "tags": [
+    "mysore",
+    "modernisation"
+   ],
+   "establishmentNote": "From Hyder Ali's rise (1761) to Tipu Sultan's death (1799).",
+   "responsibilities": [
+    "Defence against the Marathas, Nizam and British",
+    "Modernisation of infantry and artillery"
+   ],
+   "milestones": [
+    "Mysorean rockets",
+    "Fort and artillery reforms",
+    "Anglo-Mysore Wars"
+   ],
+   "personalities": [
+    "Hyder Ali",
+    "Tipu Sultan"
+   ]
+  },
+  {
+   "id": "morg-company-army",
+   "name": "East India Company Army",
+   "startYear": 1757,
+   "endYear": 1858,
+   "region": "east",
+   "orgType": "colonial-institution",
+   "context": "The East India Company's sepoy armies (Bengal, Madras and Bombay Presidencies), the first large European-trained Indian armies, which expanded British power and later rebelled in 1857.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "bayly",
+    "metcalf"
+   ],
+   "tags": [
+    "colonial",
+    "company"
+   ],
+   "establishmentNote": "From Company military ascendancy after Plassey (1757) to the transfer of power in 1858.",
+   "responsibilities": [
+    "Territorial expansion and garrisoning",
+    "Frontier and internal security",
+    "Warfare across Asia and Africa"
+   ],
+   "milestones": [
+    "Battle of Plassey (1757)",
+    "Anglo-Mysore and Anglo-Maratha Wars",
+    "1857 Rebellion"
+   ],
+   "personalities": [
+    "Robert Clive",
+    "Warren Hastings",
+    "Lord Cornwallis"
+   ]
+  },
+  {
+   "id": "morg-british-indian-army",
+   "name": "British Indian Army",
+   "startYear": 1858,
+   "endYear": 1947,
+   "region": "north",
+   "orgType": "colonial-institution",
+   "context": "The reorganised post-1857 Indian Army under the Crown: Presidency armies merged, 'martial races' recruitment, and service in both World Wars.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "metcalf",
+    "indianArmyHist"
+   ],
+   "tags": [
+    "colonial",
+    "world-wars"
+   ],
+   "establishmentNote": "Formed after the 1858 transfer of power; the term 'Indian Army' dates from the early 20th century.",
+   "responsibilities": [
+    "Imperial defence and internal security",
+    "Overseas service in the World Wars",
+    "Frontier wars"
+   ],
+   "milestones": [
+    "World War I (1914–18)",
+    "World War II (1939–45)",
+    "Partition and the 1947 division"
+   ],
+   "personalities": [
+    "Herbert Kitchener",
+    "K.M. Cariappa"
+   ]
+  },
+  {
+   "id": "morg-ina",
+   "name": "Indian National Army (Azad Hind Fauj)",
+   "startYear": 1942,
+   "endYear": 1945,
+   "region": "east",
+   "orgType": "freedom-struggle-institution",
+   "context": "The Indian National Army formed by Subhas Chandra Bose in Southeast Asia with Indian prisoners of war and civilian volunteers, aligned with Japan during World War II.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "chandraFreedom",
+    "guha"
+   ],
+   "tags": [
+    "freedom-struggle",
+    "world-wars"
+   ],
+   "establishmentNote": "First INA under Mohan Singh (1942); reorganised by Bose in 1943; disbanded 1945.",
+   "responsibilities": [
+    "Armed support for Indian independence",
+    "Campaign in Northeast India (Imphal–Kohima)"
+   ],
+   "milestones": [
+    "Proclamation of Azad Hind (1943)",
+    "Imphal–Kohima campaign (1944)",
+    "INA trials (1945–46)"
+   ],
+   "personalities": [
+    "Subhas Chandra Bose",
+    "Mohan Singh",
+    "Shah Nawaz Khan"
+   ]
+  },
+  {
+   "id": "morg-indian-army",
+   "name": "Indian Army",
+   "startYear": 1947,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "military-service",
+   "context": "The land forces of independent India: formed from the partition of the British Indian Army, with a structure of commands, corps and regiments.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianArmyHist",
+    "modHistory"
+   ],
+   "tags": [
+    "post-independence",
+    "army"
+   ],
+   "establishmentNote": "Raised on 15 August 1947 from the partition of the British Indian Army.",
+   "responsibilities": [
+    "National defence",
+    "Border security",
+    "Counter-insurgency support",
+    "UN peacekeeping and disaster response"
+   ],
+   "milestones": [
+    "1947–48 Kashmir operations",
+    "1962 Sino-Indian War",
+    "1965 and 1971 wars",
+    "Kargil (1999)",
+    "UN peacekeeping since 1948"
+   ],
+   "personalities": [
+    "K.M. Cariappa",
+    "Sam Manekshaw",
+    "V.P. Malik"
+   ]
+  },
+  {
+   "id": "morg-indian-navy",
+   "name": "Indian Navy",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "west",
+   "orgType": "military-service",
+   "context": "The naval service of India, inheriting the Royal Indian Navy and renamed the Indian Navy on 26 January 1950.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianNavyHist",
+    "indianNavy"
+   ],
+   "tags": [
+    "post-independence",
+    "navy",
+    "maritime"
+   ],
+   "establishmentNote": "Royal Indian Navy (1934–1950); Indian Navy from 26 January 1950.",
+   "responsibilities": [
+    "Maritime defence",
+    "Anti-piracy and maritime security",
+    "Humanitarian assistance at sea"
+   ],
+   "milestones": [
+    "Operation Trident (1971)",
+    "Operation Python (1971)",
+    "Operation Cactus (1988)",
+    "Anti-piracy patrols in the Gulf of Aden"
+   ],
+   "personalities": [
+    "R.D. Katari"
+   ]
+  },
+  {
+   "id": "morg-indian-air-force",
+   "name": "Indian Air Force",
+   "startYear": 1932,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "military-service",
+   "context": "The air arm of India, established in 1932 as the Royal Indian Air Force and renamed the Indian Air Force in 1950.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianAirForceHist",
+    "indianAirForce"
+   ],
+   "tags": [
+    "post-independence",
+    "air-force"
+   ],
+   "establishmentNote": "Established 8 October 1932; became the Indian Air Force on 26 January 1950.",
+   "responsibilities": [
+    "Air defence",
+    "Close air support",
+    "Transport, HADR and strategic airlift"
+   ],
+   "milestones": [
+    "1947–48 Kashmir operations",
+    "1965 and 1971 wars",
+    "Kargil (1999)",
+    "Operation Safed Sagar (1999)"
+   ],
+   "personalities": [
+    "Subroto Mukerjee",
+    "Arjan Singh",
+    "A.P.J. Abdul Kalam (missile/space)"
+   ]
+  },
+  {
+   "id": "morg-coast-guard",
+   "name": "Indian Coast Guard",
+   "startYear": 1977,
+   "endYear": 2026,
+   "region": "west",
+   "orgType": "military-service",
+   "context": "The Indian Coast Guard, established in 1977 for maritime search and rescue, law enforcement and coastal security.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "icg"
+   ],
+   "tags": [
+    "post-independence",
+    "coast-guard",
+    "maritime"
+   ],
+   "establishmentNote": "Established on 18 August 1977.",
+   "responsibilities": [
+    "Search and rescue at sea",
+    "Maritime law enforcement and anti-smuggling",
+    "Coastal security and pollution response"
+   ],
+   "milestones": [
+    "Coastal security expansion after 2008",
+    "Anti-piracy and disaster response missions"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-bsf",
+   "name": "Border Security Force",
+   "startYear": 1965,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "central-armed-police",
+   "context": "The Border Security Force, raised in 1965, is India's primary border-guarding force under the Ministry of Home Affairs.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "bsf"
+   ],
+   "tags": [
+    "post-independence",
+    "capf",
+    "border"
+   ],
+   "establishmentNote": "Raised on 1 December 1965.",
+   "responsibilities": [
+    "Guarding the India–Pakistan and India–Bangladesh borders",
+    "Border policing and anti-infiltration",
+    "Disaster relief and election duties"
+   ],
+   "milestones": [
+    "Indo-Pak border role in 1971",
+    "Border fencing",
+    "Internal security deployments"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-crpf",
+   "name": "Central Reserve Police Force",
+   "startYear": 1939,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "central-armed-police",
+   "context": "The Central Reserve Police Force, India's largest central armed police force, with a history dating from the Crown Representative's Police (1939).",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "crpf"
+   ],
+   "tags": [
+    "post-independence",
+    "capf"
+   ],
+   "establishmentNote": "Founded 1939 as the Crown Representative's Police; renamed CRPF in 1949.",
+   "responsibilities": [
+    "Internal security and law and order",
+    "Counter-insurgency support",
+    "VIP security (SPG was carved from it)"
+   ],
+   "milestones": [
+    "Integration into national security after 1947",
+    "Counter-insurgency deployments",
+    "UN peacekeeping contributions"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-cisf",
+   "name": "Central Industrial Security Force",
+   "startYear": 1969,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "central-armed-police",
+   "context": "The Central Industrial Security Force, established in 1969 to protect public-sector industrial installations and, later, airports and critical infrastructure.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "cisf"
+   ],
+   "tags": [
+    "post-independence",
+    "capf"
+   ],
+   "establishmentNote": "Established on 10 March 1969.",
+   "responsibilities": [
+    "Security of critical infrastructure",
+    "Airport security",
+    "Industrial and government installations"
+   ],
+   "milestones": [
+    "Airport security mandate",
+    "Nuclear and aerospace installation security"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-itbp",
+   "name": "Indo-Tibetan Border Police",
+   "startYear": 1962,
+   "endYear": 2026,
+   "region": "himalaya",
+   "orgType": "central-armed-police",
+   "context": "The Indo-Tibetan Border Police, raised in 1962 after the Sino-Indian War to guard the Himalayan frontier.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "itbp"
+   ],
+   "tags": [
+    "post-independence",
+    "capf",
+    "himalaya"
+   ],
+   "establishmentNote": "Raised on 22 October 1962.",
+   "responsibilities": [
+    "Guarding the India–China border",
+    "High-altitude operations",
+    "Disaster response in the Himalayas"
+   ],
+   "milestones": [
+    "Raised after 1962",
+    "High-altitude border posts",
+    "Mountaineering and expedition roles"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-ssb",
+   "name": "Sashastra Seema Bal",
+   "startYear": 1963,
+   "endYear": 2026,
+   "region": "northeast",
+   "orgType": "central-armed-police",
+   "context": "The Sashastra Seema Bal, raised in 1963 (as the Special Service Bureau) to strengthen the India–Nepal and India–Bhutan borders.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "ssb"
+   ],
+   "tags": [
+    "post-independence",
+    "capf",
+    "northeast"
+   ],
+   "establishmentNote": "Founded 1963 as SSB; designated a border-guarding force in 2001.",
+   "responsibilities": [
+    "Guarding the India–Nepal and India–Bhutan borders",
+    "Border intelligence and community contact"
+   ],
+   "milestones": [
+    "Reorganisation as a border force (2001)",
+    "Northeast border deployments"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-assam-rifles",
+   "name": "Assam Rifles",
+   "startYear": 1835,
+   "endYear": 2026,
+   "region": "northeast",
+   "orgType": "paramilitary",
+   "context": "The Assam Rifles, the oldest paramilitary force in India, tracing its origins to the Cachar Levy (1835) and historically associated with the Northeast frontier.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "assamRifles",
+    "goswami"
+   ],
+   "tags": [
+    "post-independence",
+    "northeast",
+    "paramilitary"
+   ],
+   "establishmentNote": "Cachar Levy 1835; Assam Rifles name from 1917.",
+   "responsibilities": [
+    "Northeast frontier and counter-insurgency",
+    "Indo-Myanmar border management",
+    "Relief operations"
+   ],
+   "milestones": [
+    "Cachar Levy (1835)",
+    "World War service",
+    "Counter-insurgency in the Northeast"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-nsg",
+   "name": "National Security Guard",
+   "startYear": 1984,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "specialised-unit",
+   "context": "The National Security Guard, raised in 1984, is India's federal contingency counter-terrorism force under the Ministry of Home Affairs.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "nsg"
+   ],
+   "tags": [
+    "post-independence",
+    "special-force"
+   ],
+   "establishmentNote": "Raised in 1984 following Operation Blue Star.",
+   "responsibilities": [
+    "Counter-terrorism response",
+    "Hostage rescue",
+    "VIP protection support (until 2019 SPG bifurcation)"
+   ],
+   "milestones": [
+    "Operation Black Thunder (1988)",
+    "Counter-terrorism response deployments"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-marcos",
+   "name": "MARCOS (Marine Commandos)",
+   "startYear": 1987,
+   "endYear": 2026,
+   "region": "west",
+   "orgType": "specialised-unit",
+   "context": "The Indian Navy's Marine Commando Force (MARCOS), raised in 1987 for maritime special operations.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianNavyHist"
+   ],
+   "tags": [
+    "post-independence",
+    "special-force",
+    "navy"
+   ],
+   "establishmentNote": "Raised in 1987 (originally Indian Marine Special Force).",
+   "responsibilities": [
+    "Maritime special operations",
+    "Counter-terrorism in maritime environments",
+    "Amphibious operations"
+   ],
+   "milestones": [
+    "Kargil-era operations",
+    "Operation Rahat support",
+    "Anti-piracy operations"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-garud",
+   "name": "Garud Commando Force",
+   "startYear": 2003,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "specialised-unit",
+   "context": "The Indian Air Force's Garud Commando Force, raised in 2003 for airbase protection and special operations.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianAirForceHist"
+   ],
+   "tags": [
+    "post-independence",
+    "special-force",
+    "air-force"
+   ],
+   "establishmentNote": "Raised in 2003.",
+   "responsibilities": [
+    "Airbase force protection",
+    "Search and rescue and special operations"
+   ],
+   "milestones": [
+    "Counter-insurgency support",
+    "Airbase security"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-para-sf",
+   "name": "Para Special Forces (Para SF)",
+   "startYear": 1945,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "specialised-unit",
+   "context": "The Indian Army's parachute special forces battalions, tracing lineage to World War II airborne formations and special units.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "indianArmyHist"
+   ],
+   "tags": [
+    "post-independence",
+    "special-force",
+    "army"
+   ],
+   "establishmentNote": "Post-1947 continuation of the British Indian Army's parachute units; expanded after 1962.",
+   "responsibilities": [
+    "Special reconnaissance and raids",
+    "Counter-insurgency and hostage rescue support"
+   ],
+   "milestones": [
+    "1962 and 1965 operations",
+    "Counter-insurgency roles",
+    "1999 Kargil operations"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-un-peacekeeping",
+   "name": "India and UN Peacekeeping",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "overseas",
+   "orgType": "international-institution",
+   "context": "India's long participation in United Nations peacekeeping, from the 1950 Korean War medical mission to modern missions in Africa and elsewhere.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "un",
+    "pib",
+    "indianArmyHist"
+   ],
+   "tags": [
+    "post-independence",
+    "peacekeeping",
+    "overseas"
+   ],
+   "establishmentNote": "First contribution: 60th Parachute Field Ambulance, Korean War (1950).",
+   "responsibilities": [
+    "Peacekeeping contingents and staff officers",
+    "Medical and engineering support"
+   ],
+   "milestones": [
+    "Korean War (1950–53)",
+    "UNEF (1956)",
+    "ONUC Congo (1960–64)",
+    "UNTAG Namibia (1989–90)",
+    "UNOSOM II Somalia (1993–94)",
+    "UNMISS/MONUSCO"
+   ],
+   "personalities": []
+  },
+  {
+   "id": "morg-ndrf",
+   "name": "National Disaster Response Force",
+   "startYear": 2006,
+   "endYear": 2026,
+   "region": "north",
+   "orgType": "disaster-response-institution",
+   "context": "The National Disaster Response Force, constituted in 2006 under the Disaster Management Act 2005, for specialised disaster response.",
+   "services": [],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "sources": [
+    "ndrf",
+    "ndma"
+   ],
+   "tags": [
+    "post-independence",
+    "disaster-response"
+   ],
+   "establishmentNote": "Constituted in 2006 under the Disaster Management Act (2005).",
+   "responsibilities": [
+    "Specialised disaster search and rescue",
+    "Flood, earthquake and landslide response",
+    "Hazmat and collapsed-structure rescue"
+   ],
+   "milestones": [
+    "Floods, earthquakes and cyclone response",
+    "COVID-19 support operations"
+   ],
+   "personalities": []
+  }
+ ]
+}

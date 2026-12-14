@@ -1,945 +1,1539 @@
 {
- "meta": {
-  "id": "documents",
-  "title": "Historical documents and archives",
-  "version": "1.0",
-  "lastReviewed": "2026-12-14",
-  "description": "Constitutional documents, inscriptions, treaties, correspondence and archival records with repository information and digital access links where available."
- },
- "records": [
-  {
-   "id": "doc-constitution",
-   "name": "Constitution of India",
-   "startYear": 1949,
-   "endYear": 1950,
-   "region": "north",
-   "docType": "constitution",
-   "context": "The supreme law of India, adopted by the Constituent Assembly on 26 November 1949 and in force from 26 January 1950.",
-   "sources": [
-    "constitution",
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "excerpt": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC...",
-   "repository": "Legislative Department, Ministry of Law and Justice",
-   "accessUrl": "https://legislative.gov.in/constitution-of-india/",
-   "signatories": [
-    "B.R. Ambedkar (Chairman, Drafting Committee)",
-    "Rajendra Prasad (President, Constituent Assembly)"
-   ],
-   "significance": "Establishes the Republic's institutions, fundamental rights and directive principles; the longest written national constitution.",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
+  "meta": {
+    "id": "documents",
+    "title": "Historical documents and archives",
+    "version": "1.0",
+    "lastReviewed": "2026-12-14",
+    "description": "Constitutional documents, inscriptions, treaties, correspondence and archival records with repository information and digital access links where available."
   },
-  {
-   "id": "doc-preamble",
-   "name": "Preamble to the Constitution of India",
-   "startYear": 1949,
-   "endYear": 1950,
-   "region": "north",
-   "docType": "constitution",
-   "context": "The introductory statement of the Constitution's objectives: justice, liberty, equality and fraternity.",
-   "sources": [
-    "constitution"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "excerpt": "JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY...",
-   "repository": "Legislative Department",
-   "accessUrl": "https://legislative.gov.in/constitution-of-india/",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
-  },
-  {
-   "id": "doc-fundamental-rights",
-   "name": "Fundamental Rights (Part III)",
-   "startYear": 1950,
-   "endYear": 1950,
-   "region": "north",
-   "docType": "constitution",
-   "context": "The justiciable rights guaranteed to citizens and persons, including equality, freedom of speech, and constitutional remedies.",
-   "sources": [
-    "constitution",
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Legislative Department",
-   "tags": [
-    "modern",
-    "constitution",
-    "rights"
-   ]
-  },
-  {
-   "id": "doc-dpsp",
-   "name": "Directive Principles of State Policy (Part IV)",
-   "startYear": 1950,
-   "endYear": 1950,
-   "region": "north",
-   "docType": "constitution",
-   "context": "Non-justiciable guidelines for governance aimed at social and economic democracy.",
-   "sources": [
-    "constitution"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Legislative Department",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
-  },
-  {
-   "id": "doc-fc-1951",
-   "name": "First Amendment to the Constitution (1951)",
-   "startYear": 1951,
-   "endYear": 1951,
-   "region": "north",
-   "docType": "constitution",
-   "context": "Added Ninth Schedule laws and restrictions on free speech; the first of many constitutional amendments.",
-   "sources": [
-    "constitution",
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Legislative Department",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
-  },
-  {
-   "id": "doc-amendment-42",
-   "name": "42nd Amendment (1976)",
-   "startYear": 1976,
-   "endYear": 1976,
-   "region": "north",
-   "docType": "constitution",
-   "context": "Known as the 'Mini Constitution', it added the words socialist, secular and integrity to the Preamble.",
-   "sources": [
-    "constitution",
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Legislative Department",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
-  },
-  {
-   "id": "doc-ashokan-rock-edicts",
-   "name": "Ashokan Rock and Pillar Edicts",
-   "startYear": -261,
-   "endYear": -232,
-   "region": "north",
-   "docType": "inscription",
-   "context": "Ashoka's inscriptions across the subcontinent, the earliest dated royal inscriptions of India, written in Prakrit (Brahmi/Kharoshthi), Greek and Aramaic.",
-   "sources": [
-    "asi",
-    "thaparMaurya"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "excerpt": "Devanampiya Piyadasi... (conventional opening of the edicts)",
-   "repository": "Archaeological Survey of India; various sites",
-   "accessUrl": "https://asi.nic.in/",
-   "tags": [
-    "ancient",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-allahabad-pillar",
-   "name": "Allahabad Pillar Inscription of Samudragupta",
-   "startYear": 335,
-   "endYear": 375,
-   "region": "north",
-   "docType": "inscription",
-   "context": "Harishena's panegyric recording Samudragupta's conquests; a key source for Gupta history.",
-   "sources": [
-    "asi",
-    "thapar"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Allahabad (Prayagraj), Uttar Pradesh",
-   "tags": [
-    "ancient",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-aihole-inscription",
-   "name": "Aihole Inscription of Pulakeshin II",
-   "startYear": 634,
-   "endYear": 634,
-   "region": "south",
-   "docType": "inscription",
-   "context": "An inscription by Ravikirti recording the victories of the Chalukya king Pulakeshin II, including over Harshavardhana.",
-   "sources": [
-    "asi",
-    "thapar"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Aihole, Karnataka",
-   "tags": [
-    "early-medieval",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-uttaramerur",
-   "name": "Uttaramerur Inscription of Parantaka Chola I",
-   "startYear": 920,
-   "endYear": 920,
-   "region": "south",
-   "docType": "inscription",
-   "context": "A Chola inscription describing village assemblies and committee elections, a key source for local self-government.",
-   "sources": [
-    "asi",
-    "chola"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Uttaramerur, Tamil Nadu",
-   "tags": [
-    "early-medieval",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-mandsaur",
-   "name": "Mandsaur Pillar Inscription of Yasodharman",
-   "startYear": 532,
-   "endYear": 532,
-   "region": "central",
-   "docType": "inscription",
-   "context": "A pillar inscription of the Malwa king Yasodharman, commemorating his victories including over the Hunas.",
-   "sources": [
-    "asi",
-    "thapar"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Mandsaur, Madhya Pradesh",
-   "tags": [
-    "ancient",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-iron-pillar",
-   "name": "Iron Pillar of Delhi",
-   "startYear": 400,
-   "endYear": 450,
-   "region": "north",
-   "docType": "inscription",
-   "context": "A Gupta-era iron pillar with a Sanskrit inscription, famous for its corrosion resistance.",
-   "sources": [
-    "asi",
-    "nationalMuseum"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Qutb complex, Delhi",
-   "tags": [
-    "ancient",
-    "epigraphy",
-    "metallurgy"
-   ]
-  },
-  {
-   "id": "doc-baburnama",
-   "name": "Baburnama",
-   "startYear": 1530,
-   "endYear": 1530,
-   "region": "north",
-   "docType": "manuscript",
-   "context": "Babur's memoir in Chaghatai Turkish, translated into Persian during Akbar's reign.",
-   "sources": [
-    "chandra",
-    "nationalMuseum"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various collections; translated editions",
-   "tags": [
-    "early-modern",
-    "mughal",
-    "manuscript"
-   ]
-  },
-  {
-   "id": "doc-ain-i-akbari",
-   "name": "Ain-i-Akbari of Abul Fazl",
-   "startYear": 1590,
-   "endYear": 1590,
-   "region": "north",
-   "docType": "manuscript",
-   "context": "The administrative and statistical account of Akbar's empire, part of the Akbarnama.",
-   "sources": [
-    "chandra"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various collections; translated editions",
-   "tags": [
-    "early-modern",
-    "mughal",
-    "manuscript"
-   ]
-  },
-  {
-   "id": "doc-rajatarangini",
-   "name": "Rajatarangini of Kalhana",
-   "startYear": 1148,
-   "endYear": 1150,
-   "region": "himalaya",
-   "docType": "manuscript",
-   "context": "Kalhana's chronicle of Kashmir's kings, one of the earliest historiographical texts from India.",
-   "sources": [
-    "kashmir"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various collections; translated editions",
-   "tags": [
-    "early-medieval",
-    "himalaya",
-    "manuscript"
-   ]
-  },
-  {
-   "id": "doc-arthashastra",
-   "name": "Arthashastra (Kautilya)",
-   "startYear": -300,
-   "endYear": -200,
-   "region": "north",
-   "docType": "manuscript",
-   "context": "A Sanskrit treatise on statecraft, economy and military strategy, traditionally attributed to Chanakya.",
-   "sources": [
-    "sharma",
-    "thapar"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various collections; critical editions",
-   "tags": [
-    "ancient",
-    "statecraft",
-    "manuscript"
-   ]
-  },
-  {
-   "id": "doc-edict-13",
-   "name": "Major Rock Edict XIII (Ashoka)",
-   "startYear": -261,
-   "endYear": -256,
-   "region": "east",
-   "docType": "inscription",
-   "context": "Ashoka's edict describing the Kalinga War and his remorse, a key document for Mauryan policy.",
-   "sources": [
-    "asi",
-    "thaparMaurya"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various sites",
-   "tags": [
-    "ancient",
-    "epigraphy"
-   ]
-  },
-  {
-   "id": "doc-constituent-assembly-debates",
-   "name": "Constituent Assembly Debates",
-   "startYear": 1946,
-   "endYear": 1950,
-   "region": "north",
-   "docType": "parliamentary",
-   "context": "The recorded debates of the Constituent Assembly that framed the Constitution (1946–1950).",
-   "sources": [
-    "parliament",
-    "constitution"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Parliament of India / Lok Sabha Secretariat",
-   "accessUrl": "https://sansad.in/",
-   "tags": [
-    "modern",
-    "parliamentary"
-   ]
-  },
-  {
-   "id": "doc-objectives-resolution",
-   "name": "Objectives Resolution (1946)",
-   "startYear": 1946,
-   "endYear": 1946,
-   "region": "north",
-   "docType": "parliamentary",
-   "context": "Jawaharlal Nehru's resolution setting out the aims of the Constituent Assembly, moved on 13 December 1946.",
-   "sources": [
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Constituent Assembly Debates",
-   "tags": [
-    "modern",
-    "constitution"
-   ]
-  },
-  {
-   "id": "doc-lahore-resolution",
-   "name": "Lahore Resolution (Pakistan Resolution)",
-   "startYear": 1940,
-   "endYear": 1940,
-   "region": "north",
-   "docType": "other",
-   "context": "The All-India Muslim League's resolution of 23 March 1940 demanding autonomous Muslim-majority regions in the north-west and east.",
-   "sources": [
-    "metcalf",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Muslim League records; National Archives",
-   "tags": [
-    "colonial",
-    "partition"
-   ]
-  },
-  {
-   "id": "doc-poona-pact",
-   "name": "Poona Pact",
-   "startYear": 1932,
-   "endYear": 1932,
-   "region": "west",
-   "docType": "other",
-   "context": "The agreement between Gandhi and Ambedkar on reserved seats for the Depressed Classes, following the Yerwada jail fast.",
-   "sources": [
-    "metcalf",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India",
-   "tags": [
-    "colonial",
-    "social-reform"
-   ]
-  },
-  {
-   "id": "doc-simon-commission",
-   "name": "Simon Commission Report",
-   "startYear": 1930,
-   "endYear": 1930,
-   "region": "north",
-   "docType": "gazette",
-   "context": "The report of the Indian Statutory Commission on constitutional reform; met with the 'Simon Go Back' protests.",
-   "sources": [
-    "metcalf",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-regulating-act",
-   "name": "Regulating Act 1773",
-   "startYear": 1773,
-   "endYear": 1773,
-   "region": "east",
-   "docType": "gazette",
-   "context": "The first British parliamentary Act to regulate the East India Company's Indian administration.",
-   "sources": [
-    "bayly",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers; National Archives",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-pitts-india-act",
-   "name": "Pitt's India Act 1784",
-   "startYear": 1784,
-   "endYear": 1784,
-   "region": "east",
-   "docType": "gazette",
-   "context": "Established a Board of Control over the East India Company's political activities.",
-   "sources": [
-    "bayly"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-charter-act-1813",
-   "name": "Charter Act 1813",
-   "startYear": 1813,
-   "endYear": 1813,
-   "region": "east",
-   "docType": "gazette",
-   "context": "Renewed the Company's charter and asserted British sovereignty over Indian territories.",
-   "sources": [
-    "bayly",
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-charter-act-1833",
-   "name": "Charter Act 1833",
-   "startYear": 1833,
-   "endYear": 1833,
-   "region": "east",
-   "docType": "gazette",
-   "context": "Made the Company a purely administrative body and began the centralisation of law in India.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-government-of-india-act-1858",
-   "name": "Government of India Act 1858",
-   "startYear": 1858,
-   "endYear": 1858,
-   "region": "north",
-   "docType": "gazette",
-   "context": "Transferred power from the East India Company to the British Crown after the 1857 Revolt.",
-   "sources": [
-    "nai",
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers; National Archives",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-indian-councils-act",
-   "name": "Indian Councils Act 1861",
-   "startYear": 1861,
-   "endYear": 1861,
-   "region": "north",
-   "docType": "gazette",
-   "context": "Expanded legislative councils and restored limited legislative powers to Indian provinces.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-indian-councils-act-1909",
-   "name": "Indian Councils Act 1909 (Morley-Minto Reforms)",
-   "startYear": 1909,
-   "endYear": 1909,
-   "region": "north",
-   "docType": "gazette",
-   "context": "Introduced separate electorates and expanded legislative councils.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-gov-india-act-1919",
-   "name": "Government of India Act 1919 (Montagu-Chelmsford)",
-   "startYear": 1919,
-   "endYear": 1919,
-   "region": "north",
-   "docType": "gazette",
-   "context": "Introduced dyarchy in the provinces and expanded Indian participation in governance.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-gov-india-act-1935",
-   "name": "Government of India Act 1935",
-   "startYear": 1935,
-   "endYear": 1935,
-   "region": "north",
-   "docType": "gazette",
-   "context": "Provided for a federation and provincial autonomy; a basis for the later Constitution.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-indian-independence-act",
-   "name": "Indian Independence Act 1947",
-   "startYear": 1947,
-   "endYear": 1947,
-   "region": "north",
-   "docType": "gazette",
-   "context": "The UK Act creating the independent dominions of India and Pakistan from 15 August 1947.",
-   "sources": [
-    "metcalf",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "UK Parliamentary Archives",
-   "tags": [
-    "colonial",
-    "partition"
-   ]
-  },
-  {
-   "id": "doc-treaty-allahabad",
-   "name": "Treaty of Allahabad (1765)",
-   "startYear": 1765,
-   "endYear": 1765,
-   "region": "north",
-   "docType": "treaty",
-   "context": "The treaty by which the East India Company obtained the Diwani (revenue rights) of Bengal, Bihar and Orissa.",
-   "sources": [
-    "bayly",
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Library India Office Records",
-   "tags": [
-    "colonial",
-    "treaty"
-   ]
-  },
-  {
-   "id": "doc-treaty-lahore",
-   "name": "Treaty of Lahore (1846)",
-   "startYear": 1846,
-   "endYear": 1846,
-   "region": "north",
-   "docType": "treaty",
-   "context": "Ended the First Anglo-Sikh War; the Sikh state ceded territory and accepted British influence.",
-   "sources": [
-    "sikh",
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Library India Office Records",
-   "tags": [
-    "colonial",
-    "treaty"
-   ]
-  },
-  {
-   "id": "doc-treaty-yandabo",
-   "name": "Treaty of Yandabo (1826)",
-   "startYear": 1826,
-   "endYear": 1826,
-   "region": "northeast",
-   "docType": "treaty",
-   "context": "Ended the First Anglo-Burmese War; the Burmese ceded Assam, Manipur, Arakan and Tenasserim to the British.",
-   "sources": [
-    "ahom",
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Library India Office Records",
-   "tags": [
-    "colonial",
-    "treaty",
-    "northeast"
-   ]
-  },
-  {
-   "id": "doc-treaty-purandar",
-   "name": "Treaty of Purandar (1665)",
-   "startYear": 1665,
-   "endYear": 1665,
-   "region": "west",
-   "docType": "treaty",
-   "context": "Shivaji's treaty with the Mughal commander Jai Singh I, ceding some forts and accepting Mughal service.",
-   "sources": [
-    "maratha"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Various collections; standard Maratha histories",
-   "tags": [
-    "early-modern",
-    "treaty"
-   ]
-  },
-  {
-   "id": "doc-treaty-sugauli",
-   "name": "Treaty of Sugauli (1816)",
-   "startYear": 1816,
-   "endYear": 1816,
-   "region": "himalaya",
-   "docType": "treaty",
-   "context": "Ended the Anglo-Nepalese War; Nepal ceded territories including Kumaon and Garhwal to the British.",
-   "sources": [
-    "metcalf",
-    "upsc"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Library India Office Records",
-   "tags": [
-    "colonial",
-    "treaty",
-    "himalaya"
-   ]
-  },
-  {
-   "id": "doc-treaty-salem",
-   "name": "Treaty of Salem (1792)",
-   "startYear": 1792,
-   "endYear": 1792,
-   "region": "south",
-   "docType": "treaty",
-   "context": "Ended the Third Anglo-Mysore War; Tipu Sultan ceded territory to the British and their allies.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Library India Office Records",
-   "tags": [
-    "colonial",
-    "treaty",
-    "mysore"
-   ]
-  },
-  {
-   "id": "doc-bengal-famine-report",
-   "name": "Report of the Indian Famine Commission (1880)",
-   "startYear": 1880,
-   "endYear": 1880,
-   "region": "north",
-   "docType": "gazette",
-   "context": "The colonial commission report on the Great Famine of 1876–78 and famine policy.",
-   "sources": [
-    "nai",
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India",
-   "tags": [
-    "colonial",
-    "famine"
-   ]
-  },
-  {
-   "id": "doc-census-1872",
-   "name": "First All-India Census (1872)",
-   "startYear": 1872,
-   "endYear": 1872,
-   "region": "north",
-   "docType": "gazette",
-   "context": "The first systematic census of British India, beginning the colonial statistical apparatus.",
-   "sources": [
-    "nai"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India",
-   "tags": [
-    "colonial"
-   ]
-  },
-  {
-   "id": "doc-census-2011",
-   "name": "Census of India 2011",
-   "startYear": 2011,
-   "endYear": 2011,
-   "region": "north",
-   "docType": "gazette",
-   "context": "The 15th national census; the most recent completed decennial census of India.",
-   "sources": [
-    "culture",
-    "parliament"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Office of the Registrar General & Census Commissioner",
-   "accessUrl": "https://censusindia.gov.in/",
-   "tags": [
-    "modern"
-   ]
-  },
-  {
-   "id": "doc-dandi-salt-injunction",
-   "name": "Dandi March — salt law arrest records",
-   "startYear": 1930,
-   "endYear": 1930,
-   "region": "west",
-   "docType": "archival-photo",
-   "context": "Records and photographs from the Salt Satyagraha (1930), a key civil disobedience campaign.",
-   "sources": [
-    "nai",
-    "guha"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India; Gandhi Heritage Portal",
-   "tags": [
-    "colonial",
-    "freedom-struggle"
-   ]
-  },
-  {
-   "id": "doc-azad-hind-proclamation",
-   "name": "Azad Hind Proclamation (1943)",
-   "startYear": 1943,
-   "endYear": 1943,
-   "region": "east",
-   "docType": "other",
-   "context": "The proclamation of the Provisional Government of Free India by Subhas Chandra Bose in Singapore, 21 October 1943.",
-   "sources": [
-    "chandraFreedom"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "Historical records; Indian National Army archives",
-   "tags": [
-    "colonial",
-    "freedom-struggle",
-    "ina"
-   ]
-  },
-  {
-   "id": "doc-quit-india-resolution",
-   "name": "Quit India Resolution (1942)",
-   "startYear": 1942,
-   "endYear": 1942,
-   "region": "west",
-   "docType": "other",
-   "context": "The All-India Congress Committee resolution of 8 August 1942 launching the Quit India Movement.",
-   "sources": [
-    "chandraFreedom",
-    "guha"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India",
-   "tags": [
-    "colonial",
-    "freedom-struggle"
-   ]
-  },
-  {
-   "id": "doc-purna-swaraj",
-   "name": "Purna Swaraj Resolution (1929)",
-   "startYear": 1929,
-   "endYear": 1929,
-   "region": "north",
-   "docType": "other",
-   "context": "The Indian National Congress's Lahore session resolution declaring complete independence as its goal.",
-   "sources": [
-    "chandraFreedom"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "National Archives of India; Congress records",
-   "tags": [
-    "colonial",
-    "freedom-struggle"
-   ]
-  },
-  {
-   "id": "doc-cripps-mission",
-   "name": "Cripps Mission proposals (1942)",
-   "startYear": 1942,
-   "endYear": 1942,
-   "region": "north",
-   "docType": "other",
-   "context": "The British government's 1942 proposals on India's post-war constitutional status, rejected by the Congress.",
-   "sources": [
-    "metcalf",
-    "chandraFreedom"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers; National Archives",
-   "tags": [
-    "colonial",
-    "partition"
-   ]
-  },
-  {
-   "id": "doc-cabinet-mission",
-   "name": "Cabinet Mission Plan (1946)",
-   "startYear": 1946,
-   "endYear": 1946,
-   "region": "north",
-   "docType": "other",
-   "context": "The British Cabinet Mission's proposals for a federal India, a key stage toward independence and partition.",
-   "sources": [
-    "metcalf"
-   ],
-   "lastReviewed": "2026-12-14",
-   "status": "documented",
-   "repository": "British Parliamentary Papers; National Archives",
-   "tags": [
-    "colonial",
-    "partition"
-   ]
-  }
- ]
+  "records": [
+    {
+      "id": "doc-constitution",
+      "name": "Constitution of India",
+      "startYear": 1949,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "constitution",
+      "context": "The supreme law of India, adopted by the Constituent Assembly on 26 November 1949 and in force from 26 January 1950.",
+      "sources": [
+        "constitution",
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "excerpt": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC...",
+      "repository": "Legislative Department, Ministry of Law and Justice",
+      "accessUrl": "https://legislative.gov.in/constitution-of-india/",
+      "signatories": [
+        "B.R. Ambedkar (Chairman, Drafting Committee)",
+        "Rajendra Prasad (President, Constituent Assembly)"
+      ],
+      "significance": "Establishes the Republic's institutions, fundamental rights and directive principles; the longest written national constitution.",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-preamble",
+      "name": "Preamble to the Constitution of India",
+      "startYear": 1949,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "constitution",
+      "context": "The introductory statement of the Constitution's objectives: justice, liberty, equality and fraternity.",
+      "sources": [
+        "constitution"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "excerpt": "JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY...",
+      "repository": "Legislative Department",
+      "accessUrl": "https://legislative.gov.in/constitution-of-india/",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-fundamental-rights",
+      "name": "Fundamental Rights (Part III)",
+      "startYear": 1950,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "constitution",
+      "context": "The justiciable rights guaranteed to citizens and persons, including equality, freedom of speech, and constitutional remedies.",
+      "sources": [
+        "constitution",
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Legislative Department",
+      "tags": [
+        "modern",
+        "constitution",
+        "rights"
+      ]
+    },
+    {
+      "id": "doc-dpsp",
+      "name": "Directive Principles of State Policy (Part IV)",
+      "startYear": 1950,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "constitution",
+      "context": "Non-justiciable guidelines for governance aimed at social and economic democracy.",
+      "sources": [
+        "constitution"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Legislative Department",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-fc-1951",
+      "name": "First Amendment to the Constitution (1951)",
+      "startYear": 1951,
+      "endYear": 1951,
+      "region": "north",
+      "docType": "constitution",
+      "context": "Added Ninth Schedule laws and restrictions on free speech; the first of many constitutional amendments.",
+      "sources": [
+        "constitution",
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Legislative Department",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-amendment-42",
+      "name": "42nd Amendment (1976)",
+      "startYear": 1976,
+      "endYear": 1976,
+      "region": "north",
+      "docType": "constitution",
+      "context": "Known as the 'Mini Constitution', it added the words socialist, secular and integrity to the Preamble.",
+      "sources": [
+        "constitution",
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Legislative Department",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-ashokan-rock-edicts",
+      "name": "Ashokan Rock and Pillar Edicts",
+      "startYear": -261,
+      "endYear": -232,
+      "region": "north",
+      "docType": "inscription",
+      "context": "Ashoka's inscriptions across the subcontinent, the earliest dated royal inscriptions of India, written in Prakrit (Brahmi/Kharoshthi), Greek and Aramaic.",
+      "sources": [
+        "asi",
+        "thaparMaurya"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "excerpt": "Devanampiya Piyadasi... (conventional opening of the edicts)",
+      "repository": "Archaeological Survey of India; various sites",
+      "accessUrl": "https://asi.nic.in/",
+      "tags": [
+        "ancient",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-allahabad-pillar",
+      "name": "Allahabad Pillar Inscription of Samudragupta",
+      "startYear": 335,
+      "endYear": 375,
+      "region": "north",
+      "docType": "inscription",
+      "context": "Harishena's panegyric recording Samudragupta's conquests; a key source for Gupta history.",
+      "sources": [
+        "asi",
+        "thapar"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Allahabad (Prayagraj), Uttar Pradesh",
+      "tags": [
+        "ancient",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-aihole-inscription",
+      "name": "Aihole Inscription of Pulakeshin II",
+      "startYear": 634,
+      "endYear": 634,
+      "region": "south",
+      "docType": "inscription",
+      "context": "An inscription by Ravikirti recording the victories of the Chalukya king Pulakeshin II, including over Harshavardhana.",
+      "sources": [
+        "asi",
+        "thapar"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Aihole, Karnataka",
+      "tags": [
+        "early-medieval",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-uttaramerur",
+      "name": "Uttaramerur Inscription of Parantaka Chola I",
+      "startYear": 920,
+      "endYear": 920,
+      "region": "south",
+      "docType": "inscription",
+      "context": "A Chola inscription describing village assemblies and committee elections, a key source for local self-government.",
+      "sources": [
+        "asi",
+        "chola"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Uttaramerur, Tamil Nadu",
+      "tags": [
+        "early-medieval",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-mandsaur",
+      "name": "Mandsaur Pillar Inscription of Yasodharman",
+      "startYear": 532,
+      "endYear": 532,
+      "region": "central",
+      "docType": "inscription",
+      "context": "A pillar inscription of the Malwa king Yasodharman, commemorating his victories including over the Hunas.",
+      "sources": [
+        "asi",
+        "thapar"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Mandsaur, Madhya Pradesh",
+      "tags": [
+        "ancient",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-iron-pillar",
+      "name": "Iron Pillar of Delhi",
+      "startYear": 400,
+      "endYear": 450,
+      "region": "north",
+      "docType": "inscription",
+      "context": "A Gupta-era iron pillar with a Sanskrit inscription, famous for its corrosion resistance.",
+      "sources": [
+        "asi",
+        "nationalMuseum"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Qutb complex, Delhi",
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "metallurgy"
+      ]
+    },
+    {
+      "id": "doc-baburnama",
+      "name": "Baburnama",
+      "startYear": 1530,
+      "endYear": 1530,
+      "region": "north",
+      "docType": "manuscript",
+      "context": "Babur's memoir in Chaghatai Turkish, translated into Persian during Akbar's reign.",
+      "sources": [
+        "chandra",
+        "nationalMuseum"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various collections; translated editions",
+      "tags": [
+        "early-modern",
+        "mughal",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "doc-ain-i-akbari",
+      "name": "Ain-i-Akbari of Abul Fazl",
+      "startYear": 1590,
+      "endYear": 1590,
+      "region": "north",
+      "docType": "manuscript",
+      "context": "The administrative and statistical account of Akbar's empire, part of the Akbarnama.",
+      "sources": [
+        "chandra"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various collections; translated editions",
+      "tags": [
+        "early-modern",
+        "mughal",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "doc-rajatarangini",
+      "name": "Rajatarangini of Kalhana",
+      "startYear": 1148,
+      "endYear": 1150,
+      "region": "himalaya",
+      "docType": "manuscript",
+      "context": "Kalhana's chronicle of Kashmir's kings, one of the earliest historiographical texts from India.",
+      "sources": [
+        "kashmir"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various collections; translated editions",
+      "tags": [
+        "early-medieval",
+        "himalaya",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "doc-arthashastra",
+      "name": "Arthashastra (Kautilya)",
+      "startYear": -300,
+      "endYear": -200,
+      "region": "north",
+      "docType": "manuscript",
+      "context": "A Sanskrit treatise on statecraft, economy and military strategy, traditionally attributed to Chanakya.",
+      "sources": [
+        "sharma",
+        "thapar"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various collections; critical editions",
+      "tags": [
+        "ancient",
+        "statecraft",
+        "manuscript"
+      ]
+    },
+    {
+      "id": "doc-edict-13",
+      "name": "Major Rock Edict XIII (Ashoka)",
+      "startYear": -261,
+      "endYear": -256,
+      "region": "east",
+      "docType": "inscription",
+      "context": "Ashoka's edict describing the Kalinga War and his remorse, a key document for Mauryan policy.",
+      "sources": [
+        "asi",
+        "thaparMaurya"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various sites",
+      "tags": [
+        "ancient",
+        "epigraphy"
+      ]
+    },
+    {
+      "id": "doc-constituent-assembly-debates",
+      "name": "Constituent Assembly Debates",
+      "startYear": 1946,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "parliamentary",
+      "context": "The recorded debates of the Constituent Assembly that framed the Constitution (1946–1950).",
+      "sources": [
+        "parliament",
+        "constitution"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Parliament of India / Lok Sabha Secretariat",
+      "accessUrl": "https://sansad.in/",
+      "tags": [
+        "modern",
+        "parliamentary"
+      ]
+    },
+    {
+      "id": "doc-objectives-resolution",
+      "name": "Objectives Resolution (1946)",
+      "startYear": 1946,
+      "endYear": 1946,
+      "region": "north",
+      "docType": "parliamentary",
+      "context": "Jawaharlal Nehru's resolution setting out the aims of the Constituent Assembly, moved on 13 December 1946.",
+      "sources": [
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Constituent Assembly Debates",
+      "tags": [
+        "modern",
+        "constitution"
+      ]
+    },
+    {
+      "id": "doc-lahore-resolution",
+      "name": "Lahore Resolution (Pakistan Resolution)",
+      "startYear": 1940,
+      "endYear": 1940,
+      "region": "north",
+      "docType": "other",
+      "context": "The All-India Muslim League's resolution of 23 March 1940 demanding autonomous Muslim-majority regions in the north-west and east.",
+      "sources": [
+        "metcalf",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Muslim League records; National Archives",
+      "tags": [
+        "colonial",
+        "partition"
+      ]
+    },
+    {
+      "id": "doc-poona-pact",
+      "name": "Poona Pact",
+      "startYear": 1932,
+      "endYear": 1932,
+      "region": "west",
+      "docType": "other",
+      "context": "The agreement between Gandhi and Ambedkar on reserved seats for the Depressed Classes, following the Yerwada jail fast.",
+      "sources": [
+        "metcalf",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India",
+      "tags": [
+        "colonial",
+        "social-reform"
+      ]
+    },
+    {
+      "id": "doc-simon-commission",
+      "name": "Simon Commission Report",
+      "startYear": 1930,
+      "endYear": 1930,
+      "region": "north",
+      "docType": "gazette",
+      "context": "The report of the Indian Statutory Commission on constitutional reform; met with the 'Simon Go Back' protests.",
+      "sources": [
+        "metcalf",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-regulating-act",
+      "name": "Regulating Act 1773",
+      "startYear": 1773,
+      "endYear": 1773,
+      "region": "east",
+      "docType": "gazette",
+      "context": "The first British parliamentary Act to regulate the East India Company's Indian administration.",
+      "sources": [
+        "bayly",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers; National Archives",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-pitts-india-act",
+      "name": "Pitt's India Act 1784",
+      "startYear": 1784,
+      "endYear": 1784,
+      "region": "east",
+      "docType": "gazette",
+      "context": "Established a Board of Control over the East India Company's political activities.",
+      "sources": [
+        "bayly"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-charter-act-1813",
+      "name": "Charter Act 1813",
+      "startYear": 1813,
+      "endYear": 1813,
+      "region": "east",
+      "docType": "gazette",
+      "context": "Renewed the Company's charter and asserted British sovereignty over Indian territories.",
+      "sources": [
+        "bayly",
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-charter-act-1833",
+      "name": "Charter Act 1833",
+      "startYear": 1833,
+      "endYear": 1833,
+      "region": "east",
+      "docType": "gazette",
+      "context": "Made the Company a purely administrative body and began the centralisation of law in India.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-government-of-india-act-1858",
+      "name": "Government of India Act 1858",
+      "startYear": 1858,
+      "endYear": 1858,
+      "region": "north",
+      "docType": "gazette",
+      "context": "Transferred power from the East India Company to the British Crown after the 1857 Revolt.",
+      "sources": [
+        "nai",
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers; National Archives",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-indian-councils-act",
+      "name": "Indian Councils Act 1861",
+      "startYear": 1861,
+      "endYear": 1861,
+      "region": "north",
+      "docType": "gazette",
+      "context": "Expanded legislative councils and restored limited legislative powers to Indian provinces.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-indian-councils-act-1909",
+      "name": "Indian Councils Act 1909 (Morley-Minto Reforms)",
+      "startYear": 1909,
+      "endYear": 1909,
+      "region": "north",
+      "docType": "gazette",
+      "context": "Introduced separate electorates and expanded legislative councils.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-gov-india-act-1919",
+      "name": "Government of India Act 1919 (Montagu-Chelmsford)",
+      "startYear": 1919,
+      "endYear": 1919,
+      "region": "north",
+      "docType": "gazette",
+      "context": "Introduced dyarchy in the provinces and expanded Indian participation in governance.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-gov-india-act-1935",
+      "name": "Government of India Act 1935",
+      "startYear": 1935,
+      "endYear": 1935,
+      "region": "north",
+      "docType": "gazette",
+      "context": "Provided for a federation and provincial autonomy; a basis for the later Constitution.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-indian-independence-act",
+      "name": "Indian Independence Act 1947",
+      "startYear": 1947,
+      "endYear": 1947,
+      "region": "north",
+      "docType": "gazette",
+      "context": "The UK Act creating the independent dominions of India and Pakistan from 15 August 1947.",
+      "sources": [
+        "metcalf",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "UK Parliamentary Archives",
+      "tags": [
+        "colonial",
+        "partition"
+      ]
+    },
+    {
+      "id": "doc-treaty-allahabad",
+      "name": "Treaty of Allahabad (1765)",
+      "startYear": 1765,
+      "endYear": 1765,
+      "region": "north",
+      "docType": "treaty",
+      "context": "The treaty by which the East India Company obtained the Diwani (revenue rights) of Bengal, Bihar and Orissa.",
+      "sources": [
+        "bayly",
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Library India Office Records",
+      "tags": [
+        "colonial",
+        "treaty"
+      ]
+    },
+    {
+      "id": "doc-treaty-lahore",
+      "name": "Treaty of Lahore (1846)",
+      "startYear": 1846,
+      "endYear": 1846,
+      "region": "north",
+      "docType": "treaty",
+      "context": "Ended the First Anglo-Sikh War; the Sikh state ceded territory and accepted British influence.",
+      "sources": [
+        "sikh",
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Library India Office Records",
+      "tags": [
+        "colonial",
+        "treaty"
+      ]
+    },
+    {
+      "id": "doc-treaty-yandabo",
+      "name": "Treaty of Yandabo (1826)",
+      "startYear": 1826,
+      "endYear": 1826,
+      "region": "northeast",
+      "docType": "treaty",
+      "context": "Ended the First Anglo-Burmese War; the Burmese ceded Assam, Manipur, Arakan and Tenasserim to the British.",
+      "sources": [
+        "ahom",
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Library India Office Records",
+      "tags": [
+        "colonial",
+        "treaty",
+        "northeast"
+      ]
+    },
+    {
+      "id": "doc-treaty-purandar",
+      "name": "Treaty of Purandar (1665)",
+      "startYear": 1665,
+      "endYear": 1665,
+      "region": "west",
+      "docType": "treaty",
+      "context": "Shivaji's treaty with the Mughal commander Jai Singh I, ceding some forts and accepting Mughal service.",
+      "sources": [
+        "maratha"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Various collections; standard Maratha histories",
+      "tags": [
+        "early-modern",
+        "treaty"
+      ]
+    },
+    {
+      "id": "doc-treaty-sugauli",
+      "name": "Treaty of Sugauli (1816)",
+      "startYear": 1816,
+      "endYear": 1816,
+      "region": "himalaya",
+      "docType": "treaty",
+      "context": "Ended the Anglo-Nepalese War; Nepal ceded territories including Kumaon and Garhwal to the British.",
+      "sources": [
+        "metcalf",
+        "upsc"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Library India Office Records",
+      "tags": [
+        "colonial",
+        "treaty",
+        "himalaya"
+      ]
+    },
+    {
+      "id": "doc-treaty-salem",
+      "name": "Treaty of Salem (1792)",
+      "startYear": 1792,
+      "endYear": 1792,
+      "region": "south",
+      "docType": "treaty",
+      "context": "Ended the Third Anglo-Mysore War; Tipu Sultan ceded territory to the British and their allies.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Library India Office Records",
+      "tags": [
+        "colonial",
+        "treaty",
+        "mysore"
+      ]
+    },
+    {
+      "id": "doc-bengal-famine-report",
+      "name": "Report of the Indian Famine Commission (1880)",
+      "startYear": 1880,
+      "endYear": 1880,
+      "region": "north",
+      "docType": "gazette",
+      "context": "The colonial commission report on the Great Famine of 1876–78 and famine policy.",
+      "sources": [
+        "nai",
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India",
+      "tags": [
+        "colonial",
+        "famine"
+      ]
+    },
+    {
+      "id": "doc-census-1872",
+      "name": "First All-India Census (1872)",
+      "startYear": 1872,
+      "endYear": 1872,
+      "region": "north",
+      "docType": "gazette",
+      "context": "The first systematic census of British India, beginning the colonial statistical apparatus.",
+      "sources": [
+        "nai"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India",
+      "tags": [
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-census-2011",
+      "name": "Census of India 2011",
+      "startYear": 2011,
+      "endYear": 2011,
+      "region": "north",
+      "docType": "gazette",
+      "context": "The 15th national census; the most recent completed decennial census of India.",
+      "sources": [
+        "culture",
+        "parliament"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Office of the Registrar General & Census Commissioner",
+      "accessUrl": "https://censusindia.gov.in/",
+      "tags": [
+        "modern"
+      ]
+    },
+    {
+      "id": "doc-dandi-salt-injunction",
+      "name": "Dandi March — salt law arrest records",
+      "startYear": 1930,
+      "endYear": 1930,
+      "region": "west",
+      "docType": "archival-photo",
+      "context": "Records and photographs from the Salt Satyagraha (1930), a key civil disobedience campaign.",
+      "sources": [
+        "nai",
+        "guha"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India; Gandhi Heritage Portal",
+      "tags": [
+        "colonial",
+        "freedom-struggle"
+      ]
+    },
+    {
+      "id": "doc-azad-hind-proclamation",
+      "name": "Azad Hind Proclamation (1943)",
+      "startYear": 1943,
+      "endYear": 1943,
+      "region": "east",
+      "docType": "other",
+      "context": "The proclamation of the Provisional Government of Free India by Subhas Chandra Bose in Singapore, 21 October 1943.",
+      "sources": [
+        "chandraFreedom"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "Historical records; Indian National Army archives",
+      "tags": [
+        "colonial",
+        "freedom-struggle",
+        "ina"
+      ]
+    },
+    {
+      "id": "doc-quit-india-resolution",
+      "name": "Quit India Resolution (1942)",
+      "startYear": 1942,
+      "endYear": 1942,
+      "region": "west",
+      "docType": "other",
+      "context": "The All-India Congress Committee resolution of 8 August 1942 launching the Quit India Movement.",
+      "sources": [
+        "chandraFreedom",
+        "guha"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India",
+      "tags": [
+        "colonial",
+        "freedom-struggle"
+      ]
+    },
+    {
+      "id": "doc-purna-swaraj",
+      "name": "Purna Swaraj Resolution (1929)",
+      "startYear": 1929,
+      "endYear": 1929,
+      "region": "north",
+      "docType": "other",
+      "context": "The Indian National Congress's Lahore session resolution declaring complete independence as its goal.",
+      "sources": [
+        "chandraFreedom"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "National Archives of India; Congress records",
+      "tags": [
+        "colonial",
+        "freedom-struggle"
+      ]
+    },
+    {
+      "id": "doc-cripps-mission",
+      "name": "Cripps Mission proposals (1942)",
+      "startYear": 1942,
+      "endYear": 1942,
+      "region": "north",
+      "docType": "other",
+      "context": "The British government's 1942 proposals on India's post-war constitutional status, rejected by the Congress.",
+      "sources": [
+        "metcalf",
+        "chandraFreedom"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers; National Archives",
+      "tags": [
+        "colonial",
+        "partition"
+      ]
+    },
+    {
+      "id": "doc-cabinet-mission",
+      "name": "Cabinet Mission Plan (1946)",
+      "startYear": 1946,
+      "endYear": 1946,
+      "region": "north",
+      "docType": "other",
+      "context": "The British Cabinet Mission's proposals for a federal India, a key stage toward independence and partition.",
+      "sources": [
+        "metcalf"
+      ],
+      "lastReviewed": "2026-12-14",
+      "status": "documented",
+      "repository": "British Parliamentary Papers; National Archives",
+      "tags": [
+        "colonial",
+        "partition"
+      ]
+    },
+    {
+      "id": "doc-kharosthi-edicts",
+      "name": "Kharoshthi Ashokan Edicts (Shahbazgarhi, Mansehra)",
+      "startYear": -258,
+      "endYear": -250,
+      "region": "north",
+      "docType": "inscription",
+      "context": "Ashokan rock edicts written in Kharoshthi script in the northwest, showing the empire's multilingual epigraphy.",
+      "repository": "Shahbazgarhi and Mansehra, Khyber Pakhtunkhwa (historical Gandhara); Archaeological Survey of India records",
+      "sources": [
+        "epigraphiaIndica",
+        "asi"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "maurya"
+      ]
+    },
+    {
+      "id": "doc-hathigumpha",
+      "name": "Hathigumpha Inscription of Kharavela",
+      "startYear": -50,
+      "endYear": -50,
+      "region": "east",
+      "docType": "inscription",
+      "context": "The Hathigumpha inscription at Udayagiri (near Bhubaneswar) records the career and campaigns of the Kalinga king Kharavela, a key source for post-Mauryan eastern India.",
+      "repository": "Udayagiri caves, Odisha; Archaeological Survey of India",
+      "sources": [
+        "epigraphiaIndica",
+        "asi",
+        "odishaLiterature"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "kalinga"
+      ]
+    },
+    {
+      "id": "doc-copper-plates",
+      "name": "Indian Copper-Plate Grants (Tamra-patra)",
+      "startYear": 300,
+      "endYear": 1300,
+      "region": "north",
+      "docType": "copper-plate",
+      "context": "Copper-plate charters recording land grants to brahmins, temples and monasteries, a major source for early medieval economy, society and administration.",
+      "repository": "Various museum and ASI collections; Epigraphia Indica",
+      "sources": [
+        "epigraphiaIndica",
+        "dCoder"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "epigraphy",
+        "land-grants",
+        "economy"
+      ]
+    },
+    {
+      "id": "doc-punch-marked-coins",
+      "name": "Punch-Marked Coins (Silver Karshapana)",
+      "startYear": -600,
+      "endYear": -200,
+      "region": "north",
+      "docType": "coin",
+      "context": "India's earliest widely circulating coins, punched with symbols, marking the monetisation of the Ganga-valley economy.",
+      "repository": "Indian Museum, Kolkata; National Museum, New Delhi; ASI collections",
+      "sources": [
+        "numismaticSociety",
+        "dCoder"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "numismatics",
+        "ancient"
+      ]
+    },
+    {
+      "id": "doc-kushan-coins",
+      "name": "Kushan Gold Coinage (Kanishka and successors)",
+      "startYear": 127,
+      "endYear": 230,
+      "region": "north",
+      "docType": "coin",
+      "context": "Gold dinars bearing Greek and Brahmi legends and deities, evidence of Kushan trade, religious pluralism and the Silk Road economy.",
+      "repository": "National Museum; British Museum; private collections",
+      "sources": [
+        "numismaticSociety",
+        "thapar"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "numismatics",
+        "kushan"
+      ]
+    },
+    {
+      "id": "doc-gupta-coins",
+      "name": "Gupta Gold Coinage (Dinaras)",
+      "startYear": 320,
+      "endYear": 550,
+      "region": "north",
+      "docType": "coin",
+      "context": "Gold coins with Sanskrit legends and kingly imagery — archer, horseman, tiger-slayer — a key source for Gupta chronology and ideology.",
+      "repository": "National Museum; ASI collections",
+      "sources": [
+        "numismaticSociety",
+        "thapar"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "numismatics",
+        "gupta"
+      ]
+    },
+    {
+      "id": "doc-mughal-farmans",
+      "name": "Mughal Farmans, Nishans and Insha Collections",
+      "startYear": 1500,
+      "endYear": 1750,
+      "region": "north",
+      "docType": "archival-letter",
+      "context": "Mughal imperial orders, diplomatic letters and manuals of correspondence (insha) recording administration and diplomacy.",
+      "repository": "National Archives of India; British Library India Office Records; Rajasthan State Archives, Bikaner",
+      "sources": [
+        "archivesNational",
+        "britishLibrary",
+        "mughalDocs"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "mughal",
+        "archival"
+      ]
+    },
+    {
+      "id": "doc-1717-farman",
+      "name": "Mughal Farman of 1717 (English Company privileges)",
+      "startYear": 1717,
+      "endYear": 1717,
+      "region": "east",
+      "docType": "archival-letter",
+      "context": "A farman granting the English East India Company trade privileges in Bengal, often cited in the lead-up to Plassey (1757).",
+      "repository": "British Library India Office Records",
+      "sources": [
+        "britishLibrary",
+        "bayly"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "colonial",
+        "mughal",
+        "company"
+      ]
+    },
+    {
+      "id": "doc-permanent-settlement",
+      "name": "Permanent Settlement Proclamations (1793)",
+      "startYear": 1793,
+      "endYear": 1793,
+      "region": "east",
+      "docType": "gazette",
+      "context": "Cornwallis's land-revenue settlement in Bengal fixing zamindari rights in perpetuity.",
+      "repository": "British Library India Office Records; National Archives of India",
+      "sources": [
+        "britishLibrary",
+        "roy"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "colonial",
+        "land-revenue"
+      ]
+    },
+    {
+      "id": "doc-asi-reports",
+      "name": "Archaeological Survey of India Annual Reports",
+      "startYear": 1862,
+      "endYear": 2026,
+      "region": "north",
+      "docType": "archaeological-report",
+      "context": "Reports of the Archaeological Survey of India from Alexander Cunningham onwards, documenting excavations and conservation.",
+      "repository": "Archaeological Survey of India",
+      "accessUrl": "https://asi.nic.in/",
+      "sources": [
+        "asiReports",
+        "asi"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "archaeology",
+        "colonial",
+        "modern"
+      ]
+    },
+    {
+      "id": "doc-harappa-maps",
+      "name": "Historical Maps and Surveys of India",
+      "startYear": 1767,
+      "endYear": 1947,
+      "region": "north",
+      "docType": "map",
+      "context": "Colonial surveys and maps — the Survey of India (1767), Trigonometrical Survey, and district gazetteers — documenting changing political geography.",
+      "repository": "Survey of India; British Library Map Room; National Archives of India",
+      "sources": [
+        "impDocs",
+        "britishLibrary"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "maps",
+        "colonial",
+        "geography"
+      ]
+    },
+    {
+      "id": "doc-historical-photographs",
+      "name": "Historical Photograph Collections (19th–20th century)",
+      "startYear": 1850,
+      "endYear": 1950,
+      "region": "north",
+      "docType": "archival-photo",
+      "context": "Photographic archives documenting monuments, people, cities and events of the colonial and early modern period.",
+      "repository": "British Library; Alkazi Collection; National Archives of India; Cambridge and other collections",
+      "sources": [
+        "britishLibrary",
+        "archivesNational",
+        "asiReports"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "photography",
+        "colonial"
+      ]
+    },
+    {
+      "id": "doc-parliamentary-debates",
+      "name": "Parliamentary Debates and Lok Sabha/ Rajya Sabha Records",
+      "startYear": 1950,
+      "endYear": 2026,
+      "region": "north",
+      "docType": "parliamentary",
+      "context": "Debates and papers of the Indian Parliament, a primary source for post-independence politics and policy.",
+      "repository": "Parliament of India — Lok Sabha and Rajya Sabha Secretariat",
+      "accessUrl": "https://sansad.in/",
+      "sources": [
+        "parliament"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "post-independence",
+        "parliamentary"
+      ]
+    },
+    {
+      "id": "doc-rbi-publications",
+      "name": "Reserve Bank of India Publications and Annual Reports",
+      "startYear": 1935,
+      "endYear": 2026,
+      "region": "west",
+      "docType": "government-publication",
+      "context": "Annual reports, monetary policy documents and the History of the Reserve Bank of India.",
+      "repository": "Reserve Bank of India",
+      "accessUrl": "https://www.rbi.org.in/",
+      "sources": [
+        "rbi"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "economy",
+        "modern"
+      ]
+    },
+    {
+      "id": "doc-economic-survey",
+      "name": "Economic Survey of India",
+      "startYear": 1950,
+      "endYear": 2026,
+      "region": "north",
+      "docType": "government-publication",
+      "context": "Annual government economic report presented before the Union Budget, a key modern economic source.",
+      "repository": "Ministry of Finance",
+      "accessUrl": "https://www.indiabudget.gov.in/",
+      "sources": [
+        "economicSurvey"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "economy",
+        "modern"
+      ]
+    },
+    {
+      "id": "doc-five-year-plans",
+      "name": "Five Year Plan Documents",
+      "startYear": 1951,
+      "endYear": 2017,
+      "region": "north",
+      "docType": "government-publication",
+      "context": "Planning Commission documents outlining India's development strategy from the First to the Twelfth Plan.",
+      "repository": "Planning Commission / NITI Aayog",
+      "sources": [
+        "planningCommission"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "planning",
+        "modern"
+      ]
+    },
+    {
+      "id": "doc-turner-coin-catalogue",
+      "name": "Numismatic Catalogues of Indian Coins",
+      "startYear": 1889,
+      "endYear": 1900,
+      "region": "north",
+      "docType": "catalogue",
+      "context": "Standard catalogues of Ancient Indian Coins and the Mughal and colonial coin series, key reference works for numismatics.",
+      "repository": "British Museum / National Museum reference collections",
+      "sources": [
+        "numismaticSociety"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "numismatics",
+        "reference"
+      ]
+    },
+    {
+      "id": "doc-unsc-resolutions",
+      "name": "UN Security Council Resolutions on South Asia",
+      "startYear": 1948,
+      "endYear": 2026,
+      "region": "overseas",
+      "docType": "diplomatic-document",
+      "context": "UNSCR resolutions on Kashmir, India–Pakistan and related South Asian questions, documenting international diplomacy.",
+      "repository": "United Nations Digital Library",
+      "accessUrl": "https://digitallibrary.un.org/",
+      "sources": [
+        "un"
+      ],
+      "status": "documented",
+      "lastReviewed": "2026-12-14",
+      "tags": [
+        "diplomacy",
+        "un"
+      ]
+    },
+    {
+      "id": "doc-santhara-1909",
+      "name": "Santhara / Sallekhana Inscription of Chandragupta Basadi (Shravanabelagola)",
+      "docType": "inscription",
+      "startYear": 983,
+      "endYear": 983,
+      "region": "south",
+      "context": "Kannada inscription of 983 CE commemorating the Jain saint Chandraprabha's fast unto death at Shravanabelagola — a key epigraphic source for Jain practice and Western Ganga chronology.",
+      "repository": "Epigraphia Carnatica / Archaeological Survey of India",
+      "significance": "Documents the Jain practice of sallekhana and the patronage of the Western Ganga dynasty.",
+      "sources": [
+        "asiReports",
+        "epigraphiaIndica"
+      ],
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "jain",
+        "karnataka"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-naneghat-inscription",
+      "name": "Naneghat Inscription of Naganika",
+      "docType": "inscription",
+      "startYear": -100,
+      "endYear": -100,
+      "region": "west",
+      "context": "Early Brahmi cave inscription of Queen Naganika, recording Vedic sacrifices and gifts made by the Satavahana rulers — among the earliest royal genealogical records in the Deccan.",
+      "repository": "Archaeological Survey of India; Epigraphia Indica",
+      "significance": "Earliest known Sanskrit/Brahmi royal inscription of the Satavahanas, naming several rulers and rituals.",
+      "sources": [
+        "asiReports",
+        "epigraphiaIndica"
+      ],
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "satavahana",
+        "deccan"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-junagadh-rock-inscription",
+      "name": "Junagadh Rock Inscription of Rudradaman I",
+      "docType": "inscription",
+      "startYear": 150,
+      "endYear": 150,
+      "region": "west",
+      "context": "Sanskrit inscription of the Western Kshatrapa ruler Rudradaman I on a rock in Girnar, Junagadh, recording repairs to the Sudarshana lake and describing the ruler's military successes.",
+      "repository": "Archaeological Survey of India; Epigraphia Indica",
+      "significance": "One of the earliest long Sanskrit prose inscriptions; an important source for the Western Kshatrapas and early Gupta-era chronology.",
+      "sources": [
+        "asiReports",
+        "epigraphiaIndica"
+      ],
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "western-kshatrapa",
+        "gujarat"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-brahmi-edicts-sarnath",
+      "name": "Sarnath Pillar Edict of Ashoka",
+      "docType": "inscription",
+      "startYear": -250,
+      "endYear": -250,
+      "region": "north",
+      "context": "One of Ashoka's pillar edicts, at Sarnath near Varanasi, carrying Buddhist upasaka declarations and admonitions for monks in Brahmi script and Prakrit.",
+      "repository": "Archaeological Survey of India",
+      "significance": "A principal inscription for Ashoka's dhamma and the development of monumental Mauryan art.",
+      "sources": [
+        "asiReports",
+        "epigraphiaIndica"
+      ],
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "maurya",
+        "buddhism"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-tamil-brahmi-cave-inscriptions",
+      "name": "Tamil-Brahmi Cave Inscriptions (Madurai region)",
+      "docType": "inscription",
+      "startYear": -300,
+      "endYear": -100,
+      "region": "south",
+      "context": "Short cave inscriptions in Tamil-Brahmi (e.g., at Mangulam, Pugalur and Madurai), mainly recording donors to Jaina and other ascetics — among the earliest surviving Tamil written records.",
+      "repository": "Archaeological Survey of India; Tamil Nadu State Department of Archaeology",
+      "significance": "Evidence of early writing, trade and religious patronage in the Tamil south.",
+      "sources": [
+        "asiReports",
+        "epigraphiaIndica"
+      ],
+      "tags": [
+        "ancient",
+        "epigraphy",
+        "tamil",
+        "jain"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-persian-farman-set",
+      "name": "Mughal Farmans and Insha Collections (17th–18th c.)",
+      "docType": "archival-letter",
+      "startYear": 1600,
+      "endYear": 1750,
+      "region": "north",
+      "context": "Persian-language royal orders (farmans, nishans, parwanas) and epistolary manuals documenting Mughal administration, revenue grants, and relations with companies and regional rulers.",
+      "repository": "National Archives of India; British Library India Office Records",
+      "significance": "Primary sources for Mughal administration, land grants and Indo-European commercial diplomacy.",
+      "sources": [
+        "nai",
+        "britishLibrary"
+      ],
+      "tags": [
+        "early-modern",
+        "mughal",
+        "archival"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-akbar-nama-translation",
+      "name": "Akbarnama and Ain-i-Akbari (Abul Fazl, trans. Beveridge/Blochmann)",
+      "docType": "manuscript",
+      "startYear": 1590,
+      "endYear": 1602,
+      "region": "north",
+      "context": "Abul Fazl's official chronicle of Akbar's reign (Akbarnama) and his administrative-statistical survey of the Mughal empire (Ain-i-Akbari), surviving in many illustrated and textual manuscripts and in modern translations.",
+      "repository": "Various manuscript collections; translated editions widely available",
+      "significance": "Central source for Mughal political, administrative and cultural history under Akbar.",
+      "sources": [
+        "chandra",
+        "thapar"
+      ],
+      "tags": [
+        "early-modern",
+        "mughal",
+        "manuscript",
+        "source"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-ain-i-akbari-translation",
+      "name": "Ain-i-Akbari — Administrative Tables and Regulations",
+      "docType": "manuscript",
+      "startYear": 1590,
+      "endYear": 1590,
+      "region": "north",
+      "context": "The third volume of the Akbarnama, summarising the Mughal empire's provinces, revenue systems, ranks, and court regulations. Frequently studied through Henry Blochmann's and H.S. Jarrett's translations.",
+      "repository": "Various manuscript collections; modern translations",
+      "significance": "Essential for the study of Mughal fiscal and provincial administration.",
+      "sources": [
+        "chandra",
+        "thapar"
+      ],
+      "tags": [
+        "early-modern",
+        "mughal",
+        "administration"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-census-1881",
+      "name": "Census of India 1881 (first synchronous decennial census)",
+      "docType": "government-publication",
+      "startYear": 1881,
+      "endYear": 1881,
+      "region": "north",
+      "context": "The first synchronous all-India census under British administration, following earlier provincial censuses from 1872. Published reports provide demographic and occupational tables with colonial categories.",
+      "repository": "Office of the Registrar General & Census Commissioner; British Library",
+      "significance": "A foundational statistical source for modern Indian demographic history, with recognised methodological limitations.",
+      "sources": [
+        "census",
+        "britishLibrary"
+      ],
+      "tags": [
+        "colonial",
+        "statistics",
+        "census"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    },
+    {
+      "id": "doc-hastings-minute-1772",
+      "name": "Warren Hastings' Minute on Revenue Administration (1772)",
+      "docType": "archival-letter",
+      "startYear": 1772,
+      "endYear": 1772,
+      "region": "east",
+      "context": "Governor-General Warren Hastings' minute arguing for the 'farming' of land revenue and describing the Company's fiscal situation in Bengal. A key document for colonial revenue policy.",
+      "repository": "British Library India Office Records",
+      "significance": "Central source for the evolution of Company revenue administration before the Permanent Settlement.",
+      "sources": [
+        "britishLibrary",
+        "thapar"
+      ],
+      "tags": [
+        "colonial",
+        "revenue",
+        "bengal"
+      ],
+      "status": "verified",
+      "lastReviewed": "2026-12-14"
+    }
+  ]
 }

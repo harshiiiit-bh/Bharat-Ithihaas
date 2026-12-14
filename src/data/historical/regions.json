@@ -1,0 +1,1048 @@
+{
+ "meta": {
+  "id": "regions",
+  "title": "Regional history tracks",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Independent regional research tracks covering every major Indian region, with periods, polities, landmarks and historical notes. Historical geography is distinguished from present-day political boundaries."
+ },
+ "records": [
+  {
+   "id": "region-kashmir",
+   "name": "Kashmir and the Himalayan Kingdoms",
+   "region": "north",
+   "context": "The Kashmir valley and neighbouring Himalayan states: Karkotas, Utpalas, Loharas and the later Dogra state, with Nepal, Ladakh and the hill kingdoms.",
+   "sources": [
+    "rajatarangini",
+    "kashmir",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -300,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Early Kashmir",
+     "range": "3rd c. BCE–9th c. CE",
+     "summary": "Mauryan and Kushan influence; Buddhism; the Karkota dynasty (c. 625–855) under Lalitaditya Muktapida expands Kashmir's reach."
+    },
+    {
+     "name": "Utpala and later dynasties",
+     "range": "855–1339",
+     "summary": "Kalhana writes the Rajatarangini (c. 1148–50); a succession of Hindu dynasties and the Lohara dynasty."
+    },
+    {
+     "name": "Sultanate and Mughal Kashmir",
+     "range": "1339–1757",
+     "summary": "Shah Mir dynasty, Kashmiri Sultanate and Mughal annexation under Akbar (1586)."
+    },
+    {
+     "name": "Dogra rule and the modern state",
+     "range": "1846–1947",
+     "summary": "Gulab Singh acquires Kashmir under the Treaty of Amritsar (1846); the Dogra princely state until 1947."
+    },
+    {
+     "name": "Jammu and Kashmir after 1947",
+     "range": "1947–present",
+     "summary": "Accession to India, the 1947–48 war, the Line of Control and the reorganisation into the Union Territories of Jammu & Kashmir and Ladakh (2019)."
+    }
+   ],
+   "keyPolities": [
+    "Karkota dynasty",
+    "Utpala dynasty",
+    "Lohara dynasty",
+    "Shah Mir Sultanate",
+    "Dogra state (1846–1947)"
+   ],
+   "landmarks": [
+    "Srinagar",
+    "Martand Sun Temple",
+    "Shankaracharya Temple",
+    "Lalitaditya's temples",
+    "Pari Mahal"
+   ],
+   "keyEvents": [
+    "battle-1857-delhi",
+    "mod-kashmir-accession",
+    "war-indo-pak-1947"
+   ],
+   "notes": "Kashmir's historical geography spans the wider Himalayan region; modern boundaries are political and are shown separately in the atlas.",
+   "tags": [
+    "kashmir",
+    "himalaya"
+   ]
+  },
+  {
+   "id": "region-punjab",
+   "name": "Punjab and Sikh Political History",
+   "region": "north",
+   "context": "From the Vedic Punjab and the Ghaznavid invasions to the Sikh Gurus, the Sikh Empire and colonial Punjab.",
+   "sources": [
+    "sikhSources",
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -1500,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Vedic and epic Punjab",
+     "range": "c. 1500–500 BCE",
+     "summary": "The Rigvedic heartland of the five rivers; later the Gandhara and the northwest kingdoms."
+    },
+    {
+     "name": "Invasions and the Delhi Sultanate",
+     "range": "11th–15th c. CE",
+     "summary": "Mahmud of Ghazni, the Ghurids and the Delhi Sultanate's Punjab."
+    },
+    {
+     "name": "The Sikh Gurus",
+     "range": "1469–1708",
+     "summary": "Guru Nanak to Guru Gobind Singh; the founding of the Khalsa (1699)."
+    },
+    {
+     "name": "Sikh Empire",
+     "range": "1799–1849",
+     "summary": "Maharaja Ranjit Singh unifies the misls; the empire falls after the Anglo-Sikh Wars."
+    },
+    {
+     "name": "Colonial Punjab",
+     "range": "1849–1947",
+     "summary": "Annexation, canal colonies, recruitment into the British Indian Army, Jallianwala Bagh (1919) and the partition of 1947."
+    }
+   ],
+   "keyPolities": [
+    "Sikh misls",
+    "Sikh Empire (1799–1849)",
+    "British Punjab"
+   ],
+   "landmarks": [
+    "Amritsar (Harmandir Sahib)",
+    "Lahore (historical)",
+    "Anandpur Sahib",
+    "Jallianwala Bagh"
+   ],
+   "keyEvents": [
+    "battle-sobraon",
+    "battle-aliwal",
+    "treaty-amritsar-1846",
+    "treaty-1849-punjab"
+   ],
+   "tags": [
+    "punjab",
+    "sikh"
+   ]
+  },
+  {
+   "id": "region-rajasthan",
+   "name": "Rajasthan and the Rajput States",
+   "region": "west",
+   "context": "The Rajput kingdoms of Mewar, Marwar, Amber-Jaipur, Bikaner, Bundi and Kota, from the Gurjara-Pratiharas to the Rajputana Agency.",
+   "sources": [
+    "rajasthanSources",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Early Rajput polities",
+     "range": "7th–12th c. CE",
+     "summary": "Gurjara-Pratiharas and early Rajput clans; Chittorgarh and Mandore."
+    },
+    {
+     "name": "Rajput–Sultanate conflicts",
+     "range": "13th–16th c. CE",
+     "summary": "Chittor's sieges (1303, 1567–68); Mewar's resistance under Rana Sanga and Maharana Pratap."
+    },
+    {
+     "name": "Mughal and Maratha overlordship",
+     "range": "16th–18th c. CE",
+     "summary": "Mansabdar alliances, Mughal service, then Maratha incursions from the 1730s."
+    },
+    {
+     "name": "Rajputana Agency",
+     "range": "1818–1947",
+     "summary": "Princely states under British paramountcy after the Anglo-Maratha wars."
+    },
+    {
+     "name": "Rajasthan after 1947",
+     "range": "1947–present",
+     "summary": "Formation of the state of Rajasthan by 1949; integration of the princely states."
+    }
+   ],
+   "keyPolities": [
+    "Sisodia Rajputs (Mewar)",
+    "Rathores (Marwar)",
+    "Kachwahas (Amber-Jaipur)",
+    "Chauhans"
+   ],
+   "landmarks": [
+    "Chittorgarh Fort",
+    "Amber Fort",
+    "Mehrangarh",
+    "Jaisalmer Fort",
+    "Kumbhalgarh"
+   ],
+   "keyEvents": [
+    "battle-chittorgarh-1303",
+    "battle-chittorgarh-1568",
+    "battle-khanwa"
+   ],
+   "tags": [
+    "rajput",
+    "west"
+   ]
+  },
+  {
+   "id": "region-gujarat",
+   "name": "Gujarat and Western Indian Kingdoms",
+   "region": "west",
+   "context": "From the Harappan ports of Saurashtra to the Maitrakas, Chaulukyas, the Sultanate of Gujarat and the princely states of Kathiawar.",
+   "sources": [
+    "gujaratSources",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -2600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Harappan Saurashtra",
+     "range": "c. 2600–1300 BCE",
+     "summary": "Dholavira, Lothal and Rojdi; water management and maritime trade."
+    },
+    {
+     "name": "Maitrakas and Chaulukyas",
+     "range": "6th–13th c. CE",
+     "summary": "Valabhi as a Buddhist learning centre; Somnath temple and the Chaulukya (Solanki) dynasty."
+    },
+    {
+     "name": "Gujarat Sultanate",
+     "range": "1407–1573",
+     "summary": "Founded by Zafar Khan; Ahmedabad established in 1411."
+    },
+    {
+     "name": "Mughal and Maratha Gujarat",
+     "range": "1573–1818",
+     "summary": "Mughal annexation under Akbar; Maratha gaekwad ascendancy."
+    },
+    {
+     "name": "Colonial and post-independence",
+     "range": "1818–present",
+     "summary": "Bombay Presidency, the princely states of Kathiawar, and the state of Gujarat from 1960."
+    }
+   ],
+   "keyPolities": [
+    "Maitrakas",
+    "Chaulukyas (Solanki)",
+    "Gujarat Sultanate",
+    "Gaekwad dynasty",
+    "British Bombay Presidency"
+   ],
+   "landmarks": [
+    "Dholavira",
+    "Lothal",
+    "Somnath",
+    "Rani ki Vav, Patan",
+    "Champaner-Pavagadh"
+   ],
+   "keyEvents": [
+    "battle-deccan-mughal"
+   ],
+   "tags": [
+    "gujarat",
+    "west"
+   ]
+  },
+  {
+   "id": "region-maharashtra",
+   "name": "Maharashtra and Maratha History",
+   "region": "west",
+   "context": "From the Satavahanas and Rashtrakutas to the Deccan Sultanates, the Maratha state and the Konkan.",
+   "sources": [
+    "maratha",
+    "marathiSources",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -200,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Satavahana and Rashtrakuta Deccan",
+     "range": "c. 1st c. BCE–10th c. CE",
+     "summary": "Pratishthana, cave temples at Ajanta and Ellora, and the Malkhed Rashtrakutas."
+    },
+    {
+     "name": "Yadava and Bahmani period",
+     "range": "12th–15th c. CE",
+     "summary": "Devagiri Yadavas; then Bahmani and Deccan sultanates after 1347."
+    },
+    {
+     "name": "Maratha Swarajya",
+     "range": "1645–1680",
+     "summary": "Shivaji's state, Raigad (1674) and the Ashta Pradhan."
+    },
+    {
+     "name": "Maratha confederacy and Peshwas",
+     "range": "1713–1818",
+     "summary": "Peshwa rule from Pune; expansion to Malwa and north India; the Anglo-Maratha wars."
+    },
+    {
+     "name": "Colonial and modern Maharashtra",
+     "range": "1818–present",
+     "summary": "Bombay Presidency; the freedom movement; the state of Maharashtra from 1960."
+    }
+   ],
+   "keyPolities": [
+    "Satavahanas",
+    "Rashtrakutas",
+    "Yadava dynasty",
+    "Maratha Confederacy",
+    "Peshwas"
+   ],
+   "landmarks": [
+    "Raigad",
+    "Sinhagad",
+    "Ajanta",
+    "Ellora",
+    "Shaniwar Wada"
+   ],
+   "keyEvents": [
+    "battle-sinhagad",
+    "battle-palkhed",
+    "battle-koregaon",
+    "war-anglo-maratha"
+   ],
+   "tags": [
+    "maratha",
+    "west"
+   ]
+  },
+  {
+   "id": "region-central",
+   "name": "Madhya Pradesh, Bundelkhand and Central India",
+   "region": "central",
+   "context": "The heart of India: Nagas, Guptas of Malwa, Kalachuris, Bundelas, Gond kingdoms and the princely states of Central India.",
+   "sources": [
+    "dCoder",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Malwa and the Guptas",
+     "range": "c. 4th–6th c. CE",
+     "summary": "Ujjain as a cultural and astronomical centre; the Gupta heartland after Samudragupta."
+    },
+    {
+     "name": "Kalachuris and Chandellas",
+     "range": "9th–13th c. CE",
+     "summary": "Tripuri Kalachuris; Chandella temples at Khajuraho."
+    },
+    {
+     "name": "Bundela and Gond states",
+     "range": "14th–17th c. CE",
+     "summary": "Orchha, Panna and Gondwana; Mughal interactions."
+    },
+    {
+     "name": "Maratha and colonial Central India",
+     "range": "18th–20th c. CE",
+     "summary": "Holkar and Sindhia states; the Central Provinces and princely agencies."
+    },
+    {
+     "name": "Modern Madhya Pradesh",
+     "range": "1950–present",
+     "summary": "Formation of Madhya Pradesh in 1956 from Central Provinces, Madhya Bharat, Vindhya Pradesh and Bhopal."
+    }
+   ],
+   "keyPolities": [
+    "Guptas",
+    "Kalachuris",
+    "Chandellas",
+    "Bundelas",
+    "Gond kingdoms",
+    "Holkar/Sindhia"
+   ],
+   "landmarks": [
+    "Sanchi",
+    "Khajuraho",
+    "Ujjain",
+    "Bhimbetka",
+    "Orchha"
+   ],
+   "keyEvents": [
+    "battle-bhopal-1738",
+    "doc-mandsaur"
+   ],
+   "tags": [
+    "central",
+    "malwa"
+   ]
+  },
+  {
+   "id": "region-bengal",
+   "name": "Bengal and Eastern India",
+   "region": "east",
+   "context": "From the Pala and Sena kingdoms to the Bengal Sultanate, the Nadia and Murshidabad nawabs, Company Bengal and the freedom movement.",
+   "sources": [
+    "bengalSources",
+    "metcalf",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Pala and Sena Bengal",
+     "range": "c. 750–1200 CE",
+     "summary": "Pala Buddhist patronage (Nalanda, Vikramashila) and the Sena revival; Bengali language and literature."
+    },
+    {
+     "name": "Bengal Sultanate",
+     "range": "1342–1576",
+     "summary": "Independent sultanate under the Iliyas Shahi, the Husain Shahi and the Siri dynasty; Gaur (Lakhnauti)."
+    },
+    {
+     "name": "Mughal Bengal and the nawabs",
+     "range": "1576–1757",
+     "summary": "Dhaka and Murshidabad; Alivardi Khan and Siraj-ud-Daulah."
+    },
+    {
+     "name": "Company Bengal",
+     "range": "1757–1858",
+     "summary": "Plassey (1757) and Buxar (1764); the Permanent Settlement (1793); the Bengal Renaissance and 1857-era revolts."
+    },
+    {
+     "name": "Colonial and modern Bengal",
+     "range": "1858–present",
+     "summary": "The Bengal Presidency, partition of Bengal (1905), the 1947 partition, and the state of West Bengal; Bangladesh's independence in 1971."
+    }
+   ],
+   "keyPolities": [
+    "Palas",
+    "Senas",
+    "Bengal Sultanate",
+    "Nawabs of Bengal",
+    "British East India Company"
+   ],
+   "landmarks": [
+    "Gour (Gauda)",
+    "Nalanda (Magadha/Bihar)",
+    "Murshidabad",
+    "Kolkata (Calcutta)"
+   ],
+   "keyEvents": [
+    "battle-plassey",
+    "battle-buxar",
+    "war-1857-rebellion"
+   ],
+   "tags": [
+    "bengal",
+    "east"
+   ]
+  },
+  {
+   "id": "region-bihar",
+   "name": "Bihar and Magadha",
+   "region": "east",
+   "context": "The cradle of early Indian state formation: Videha, Magadha, the Mauryas, the Magadhan epigraphy and the Buddhist heartland.",
+   "sources": [
+    "thaparMaurya",
+    "biharSources",
+    "upinderSingh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Mahajanapadas and Magadha",
+     "range": "c. 600–321 BCE",
+     "summary": "Bimbisara and Ajatashatru; the Buddha and Mahavira active in the region."
+    },
+    {
+     "name": "Mauryan and Gupta Magadha",
+     "range": "321 BCE–6th c. CE",
+     "summary": "Pataliputra as imperial capital; Ashokan edicts; later the Guptas."
+    },
+    {
+     "name": "Medieval Bihar",
+     "range": "6th–16th c. CE",
+     "summary": "Pala patronage; Turkish conquest; the Sharqi and Jaunpur influence."
+    },
+    {
+     "name": "Mughal and colonial Bihar",
+     "range": "16th–20th c. CE",
+     "summary": "Subah of Bihar; the 1857 revolts; the Champaran satyagraha (1917) and the Bihar movement."
+    },
+    {
+     "name": "Modern Bihar",
+     "range": "1950–present",
+     "summary": "The state of Bihar; the separation of Jharkhand in 2000."
+    }
+   ],
+   "keyPolities": [
+    "Haryanka dynasty",
+    "Nanda dynasty",
+    "Maurya Empire",
+    "Palas",
+    "Sur Empire (Sher Shah)"
+   ],
+   "landmarks": [
+    "Pataliputra (Patna)",
+    "Nalanda",
+    "Bodh Gaya",
+    "Rajgir",
+    "Vaishali",
+    "Sasaram"
+   ],
+   "keyEvents": [
+    "battle-kalinga",
+    "battle-khanwa",
+    "doc-edict-13"
+   ],
+   "tags": [
+    "magadha",
+    "east"
+   ]
+  },
+  {
+   "id": "region-odisha",
+   "name": "Odisha and Kalinga",
+   "region": "east",
+   "context": "Kalinga's ancient war and the Kalingan empire, the Somavamsis, the Gajapatis and the Odia cultural region.",
+   "sources": [
+    "odishaLiterature",
+    "thapar",
+    "dCoder"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -600,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Kalinga and the Mauryas",
+     "range": "c. 600–185 BCE",
+     "summary": "The Kalinga War (c. 261 BCE) and Ashoka's edicts at Dhauli and Jaugada."
+    },
+    {
+     "name": "Kharavela and the Mahameghavahanas",
+     "range": "c. 1st c. BCE",
+     "summary": "Kharavela's Hathigumpha inscription records military campaigns and Jain patronage."
+    },
+    {
+     "name": "Somavamsis and Gajapatis",
+     "range": "9th–16th c. CE",
+     "summary": "Kalingan temple building; the Gajapati empire and the Ganga dynasty."
+    },
+    {
+     "name": "Mughal, Maratha and colonial Odisha",
+     "range": "1576–1947",
+     "summary": "Qutb Shahi and Mughal rule; the Maratha Bhonsles; British Orissa."
+    },
+    {
+     "name": "Modern Odisha",
+     "range": "1936–present",
+     "summary": "Formation of Orissa province on a linguistic basis in 1936 (renamed Odisha in 2011)."
+    }
+   ],
+   "keyPolities": [
+    "Kalinga",
+    "Mahameghavahanas (Kharavela)",
+    "Somavamsis",
+    "Ganga dynasty",
+    "Gajapati empire"
+   ],
+   "landmarks": [
+    "Dhauli",
+    "Jaugada",
+    "Konark Sun Temple",
+    "Jagannath Temple, Puri",
+    "Udayagiri-Khandagiri caves"
+   ],
+   "keyEvents": [
+    "battle-kalinga",
+    "battle-tughlaq-deccan"
+   ],
+   "tags": [
+    "odisha",
+    "kalinga",
+    "east"
+   ]
+  },
+  {
+   "id": "region-assam",
+   "name": "Assam and the Northeast",
+   "region": "northeast",
+   "context": "The Ahom kingdom, the Kachari, Chutia and Manipur polities, and the colonial and post-independence Northeast.",
+   "sources": [
+    "ahom",
+    "goswami",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 1228,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Ahom kingdom",
+     "range": "1228–1826",
+     "summary": "Founded by Sukaphaa; the Ahom state resisted Mughal expansion and defeats Dara Shukoh's expedition (1671)."
+    },
+    {
+     "name": "Kachari, Chutia and Manipur",
+     "range": "13th–19th c. CE",
+     "summary": "Dimasa Kacharis, Chutias, the Meitei kingdom of Manipur, Khasi and Garo polities."
+    },
+    {
+     "name": "British Assam",
+     "range": "1826–1947",
+     "summary": "Treaty of Yandabo (1826); tea plantations and colonial administration; the hill districts."
+    },
+    {
+     "name": "Modern Northeast",
+     "range": "1947–present",
+     "summary": "Assam and the creation of Nagaland (1963), Meghalaya (1972), Mizoram, Arunachal Pradesh and Manipur as states."
+    }
+   ],
+   "keyPolities": [
+    "Ahom dynasty",
+    "Kachari kingdoms",
+    "Chutia kingdom",
+    "Manipur (Meitei) kingdom",
+    "Khasi and Garo polities"
+   ],
+   "landmarks": [
+    "Rang Ghar",
+    "Talatal Ghar",
+    "Kamakhya Temple",
+    "Majuli"
+   ],
+   "keyEvents": [
+    "doc-treaty-yandabo"
+   ],
+   "notes": "The Northeast is historically connected to Burma, Tibet and Southeast Asia; present-day international boundaries are political.",
+   "tags": [
+    "northeast",
+    "assam"
+   ]
+  },
+  {
+   "id": "region-tamilnadu",
+   "name": "Tamil Nadu and the Tamil Kingdoms",
+   "region": "south",
+   "context": "From Sangam-era Tamilakam and the Pallavas to the Cholas, Pandyas, Madurai Sultanate, Vijayanagara Nayakas and colonial Madras.",
+   "sources": [
+    "chola",
+    "tamilInscriptions",
+    "sangamTexts"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -300,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Sangam-age Tamilakam",
+     "range": "c. 300 BCE–300 CE",
+     "summary": "Chera, Chola, Pandya; Sangam poetry; Roman trade through Arikamedu and Muziris."
+    },
+    {
+     "name": "Pallavas and early Cholas",
+     "range": "3rd–9th c. CE",
+     "summary": "Kanchipuram Pallavas; rock-cut temples at Mahabalipuram; Bhakti literature."
+    },
+    {
+     "name": "Imperial Cholas",
+     "range": "9th–13th c. CE",
+     "summary": "Rajaraja I and Rajendra I; Thanjavur and Gangaikondacholapuram; naval reach to Srivijaya."
+    },
+    {
+     "name": "Pandya, Sultanate and Vijayanagara",
+     "range": "13th–16th c. CE",
+     "summary": "Madurai Sultanate; Vijayanagara and the Nayaka states (Madurai, Thanjavur)."
+    },
+    {
+     "name": "Colonial and modern Tamil Nadu",
+     "range": "17th–present",
+     "summary": "Madras Presidency; the Dravidian movement; the state of Tamil Nadu from 1969."
+    }
+   ],
+   "keyPolities": [
+    "Cholas",
+    "Pandyas",
+    "Pallavas",
+    "Nayakas of Madurai",
+    "Madras Presidency"
+   ],
+   "landmarks": [
+    "Thanjavur Brihadeeswarar Temple",
+    "Mahabalipuram",
+    "Madurai Meenakshi Temple",
+    "Kanchipuram"
+   ],
+   "keyEvents": [
+    "battle-vatapi",
+    "battle-rajaraja-srilanka",
+    "battle-srivijaya"
+   ],
+   "tags": [
+    "tamil",
+    "south"
+   ]
+  },
+  {
+   "id": "region-kerala",
+   "name": "Kerala and Malabar",
+   "region": "south",
+   "context": "From the Chera and Sangam-era ports to the Zamorins of Calicut, Venad/Travancore, Cochin and colonial Malabar.",
+   "sources": [
+    "keralaSources",
+    "sangamTexts",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -300,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Chera and Sangam Malabar",
+     "range": "c. 3rd c. BCE–12th c. CE",
+     "summary": "Muziris and the pepper trade; the Chera kingdom of Vanchi/Karur."
+    },
+    {
+     "name": "Zamorins and Venad",
+     "range": "12th–18th c. CE",
+     "summary": "Calicut under the Zamorins; the arrival of the Portuguese (1498); Venad and Travancore."
+    },
+    {
+     "name": "Travancore and Cochin",
+     "range": "18th–19th c. CE",
+     "summary": "Marthanda Varma's expansion; subsidiary alliance with the British; the princely states."
+    },
+    {
+     "name": "Colonial Malabar and modern Kerala",
+     "range": "1792–present",
+     "summary": "Malabar district in Madras Presidency; the 1946 Punnapra-Vayalar uprising; Kerala state formed in 1956."
+    }
+   ],
+   "keyPolities": [
+    "Cheras",
+    "Zamorins of Calicut",
+    "Venad/Travancore",
+    "Kingdom of Cochin"
+   ],
+   "landmarks": [
+    "Muziris (Pattanam)",
+    "Padmanabhapuram Palace",
+    "Jewish synagogues of Kochi",
+    "Bekal Fort"
+   ],
+   "keyEvents": [
+    "battle-pollilur"
+   ],
+   "notes": "Muziris-Pattanam and the early Chera chronology remain debated by archaeologists and historians.",
+   "tags": [
+    "kerala",
+    "south"
+   ]
+  },
+  {
+   "id": "region-karnataka",
+   "name": "Karnataka and the Deccan Kingdoms",
+   "region": "south",
+   "context": "From the Satavahanas and Kadambas to the Chalukyas, Hoysalas, Vijayanagara and the Wodeyars of Mysore.",
+   "sources": [
+    "karnatakaSources",
+    "vijayanagara",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -200,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Satavahanas and Kadambas",
+     "range": "c. 1st c. BCE–6th c. CE",
+     "summary": "Banavasi Kadambas; early Kannada inscriptions."
+    },
+    {
+     "name": "Chalukyas and Rashtrakutas",
+     "range": "6th–10th c. CE",
+     "summary": "Badami Chalukyas, Aihole and Pattadakal; Manyakheta Rashtrakutas."
+    },
+    {
+     "name": "Hoysalas and Vijayanagara",
+     "range": "11th–16th c. CE",
+     "summary": "Belur and Halebidu; Vijayanagara at Hampi from 1336."
+    },
+    {
+     "name": "Mysore and colonial Karnataka",
+     "range": "17th–20th c. CE",
+     "summary": "Hyder Ali and Tipu Sultan; the Wodeyar princely state; Mysore Residency."
+    },
+    {
+     "name": "Modern Karnataka",
+     "range": "1950–present",
+     "summary": "Mysore State reorganised and renamed Karnataka in 1973."
+    }
+   ],
+   "keyPolities": [
+    "Kadambas",
+    "Chalukyas of Badami",
+    "Rashtrakutas",
+    "Hoysalas",
+    "Vijayanagara",
+    "Wodeyars of Mysore"
+   ],
+   "landmarks": [
+    "Badami caves",
+    "Aihole",
+    "Pattadakal",
+    "Hampi",
+    "Belur",
+    "Halebidu"
+   ],
+   "keyEvents": [
+    "battle-vatapi",
+    "battle-talikota",
+    "battle-raichur-1520"
+   ],
+   "tags": [
+    "karnataka",
+    "deccan"
+   ]
+  },
+  {
+   "id": "region-andhra",
+   "name": "Andhra Pradesh and Telangana",
+   "region": "south",
+   "context": "From the Satavahanas and Ikshvakus to the Kakatiyas, Reddis, Velamas, Golconda Qutb Shahis and the Nizam's Hyderabad.",
+   "sources": [
+    "andhraSources",
+    "eaton",
+    "dCoder"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": -200,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Satavahanas and Ikshvakus",
+     "range": "c. 1st c. BCE–4th c. CE",
+     "summary": "Amaravati stupa and the Krishna valley; Prakrit and early Telugu."
+    },
+    {
+     "name": "Eastern Chalukyas and Kakatiyas",
+     "range": "7th–14th c. CE",
+     "summary": "Vengi Chalukyas; Warangal Kakatiyas under Rudrama Devi and Prataparudra."
+    },
+    {
+     "name": "Bahmani, Qutb Shahi and Mughal Deccan",
+     "range": "14th–17th c. CE",
+     "summary": "Golconda, the diamond trade and Qutb Shahi patronage."
+    },
+    {
+     "name": "Asaf Jahi Hyderabad",
+     "range": "1724–1948",
+     "summary": "The Nizam's state; the 1948 Operation Polo integration."
+    },
+    {
+     "name": "Modern Andhra and Telangana",
+     "range": "1956–present",
+     "summary": "Andhra Pradesh formed in 1956; Telangana created in 2014."
+    }
+   ],
+   "keyPolities": [
+    "Satavahanas",
+    "Ikshvakus",
+    "Kakatiyas",
+    "Qutb Shahis of Golconda",
+    "Asaf Jahi Nizams"
+   ],
+   "landmarks": [
+    "Amaravati",
+    "Warangal Fort",
+    "Golconda Fort",
+    "Charminar",
+    "Ramappa Temple"
+   ],
+   "keyEvents": [
+    "battle-warangal",
+    "battle-tughlaq-deccan"
+   ],
+   "tags": [
+    "telangana",
+    "andhra",
+    "south"
+   ]
+  },
+  {
+   "id": "region-goa",
+   "name": "Goa and the Konkan Coast",
+   "region": "west",
+   "context": "The Konkan coast from the Kadamba and Shilahara ports to the Portuguese Estado da Índia and the modern state of Goa.",
+   "sources": [
+    "keralaSources",
+    "metcalf",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 900,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Kadamba and Shilahara Konkan",
+     "range": "10th–14th c. CE",
+     "summary": "Goa Kadambas; Konkan trade ports and temple-based administration."
+    },
+    {
+     "name": "Bahmani and Adil Shahi",
+     "range": "14th–16th c. CE",
+     "summary": "Goa under the Bahmani and Bijapur sultanates."
+    },
+    {
+     "name": "Portuguese Goa",
+     "range": "1510–1961",
+     "summary": "Afonso de Albuquerque captures Goa (1510); the Estado da Índia; the Inquisition; Goan Catholic and Hindu cultures."
+    },
+    {
+     "name": "Modern Goa",
+     "range": "1961–present",
+     "summary": "Operation Vijay (1961) integrates Goa into India; statehood in 1987."
+    }
+   ],
+   "keyPolities": [
+    "Kadambas of Goa",
+    "Bahmani Sultanate",
+    "Adil Shahi",
+    "Portuguese Estado da Índia"
+   ],
+   "landmarks": [
+    "Basilica of Bom Jesus",
+    "Se Cathedral",
+    "Old Goa",
+    "Dudhsagar"
+   ],
+   "keyEvents": [
+    "mod-integration-princely"
+   ],
+   "tags": [
+    "goa",
+    "konkan",
+    "maritime"
+   ]
+  },
+  {
+   "id": "region-andaman",
+   "name": "Andaman and Nicobar Islands",
+   "region": "islands",
+   "context": "The islands' indigenous communities, colonial penal settlement at Port Blair and strategic position in the Bay of Bengal.",
+   "sources": [
+    "metcalf",
+    "impDocs"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 1789,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Indigenous island communities",
+     "range": "pre-colonial",
+     "summary": "Andamanese, Onge, Jarawa, Sentinelese and Nicobarese societies; long isolation from mainland states."
+    },
+    {
+     "name": "Colonial penal settlement",
+     "range": "1858–1947",
+     "summary": "Cellular Jail at Port Blair for convicts and political prisoners; the Indian Independence League (1943–45)."
+    },
+    {
+     "name": "Modern union territory",
+     "range": "1956–present",
+     "summary": "Andaman and Nicobar Islands union territory; naval and maritime importance."
+    }
+   ],
+   "keyPolities": [
+    "Colonial Andaman administration"
+   ],
+   "landmarks": [
+    "Cellular Jail",
+    "Ross Island",
+    "Nicobar Islands"
+   ],
+   "keyEvents": [],
+   "notes": "The islands are only partly documented in historical sources; indigenous histories are not fully recoverable from colonial archives.",
+   "tags": [
+    "islands",
+    "maritime"
+   ]
+  },
+  {
+   "id": "region-lakshadweep",
+   "name": "Lakshadweep and India's Maritime History",
+   "region": "islands",
+   "context": "The coral islands' maritime history: Arab, Portuguese, Maldivian and Malabari connections, and India's wider Indian Ocean maritime tradition.",
+   "sources": [
+    "impDocs",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "startYear": 1000,
+   "endYear": 2026,
+   "periods": [
+    {
+     "name": "Lakshadweep in the maritime world",
+     "range": "medieval–modern",
+     "summary": "Amindivi and Cannanore islands; Malayali/Arab maritime trading and religious connections."
+    },
+    {
+     "name": "Colonial Lakshadweep",
+     "range": "18th–20th c. CE",
+     "summary": "Tipu Sultan, the Arakkal kingdom and British overland administration."
+    },
+    {
+     "name": "Modern union territory",
+     "range": "1956–present",
+     "summary": "Lakshadweep union territory; the Andrott, Kavaratti and Minicoy traditions."
+    }
+   ],
+   "keyPolities": [
+    "Arakkal kingdom",
+    "Kingdom of Mysore"
+   ],
+   "landmarks": [
+    "Kavaratti",
+    "Minicoy",
+    "Andrott"
+   ],
+   "keyEvents": [],
+   "tags": [
+    "islands",
+    "maritime"
+   ]
+  }
+ ]
+}
