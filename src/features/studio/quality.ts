@@ -2,7 +2,7 @@
 // script against the in-memory datasets, shows real counts (never inflated),
 // and lists any issues transparently.
 import {
-  dynasties, battles, operations, rulers, monuments, documents, modern, civilizations,
+  dynasties, battles, operations, rulers, monuments, documents, modern, civilizations, treaties,
   resolveSources,
 } from '../../services/registry';
 import { esc } from './shared';
@@ -19,6 +19,7 @@ export function computeQuality() {
     { key: 'documents', title: 'Documents', records: documents.records },
     { key: 'modern', title: 'Modern milestones', records: modern.records },
     { key: 'civilizations', title: 'Civilisation comparisons', records: civilizations.records },
+    { key: 'treaties', title: 'Treaties & agreements', records: treaties.records },
   ];
   const issues: QualityIssue[] = [];
   const seen = new Set<string>();

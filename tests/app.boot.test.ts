@@ -72,7 +72,7 @@ describe('application boot', () => {
   it('mounts the Bharat Studio with all knowledge-system tabs', () => {
     expect(document.getElementById('studio-sec')).toBeTruthy();
     const tabs = Array.from(document.querySelectorAll('.studio-tab')).map((t) => t.textContent);
-    for (const expected of ['Dynasties', 'Rulers', 'Conflicts', 'Operations', 'Monuments', 'Documents', 'Civilisations', 'Relations', 'Timeline studio', 'Search', 'What-if lab', 'Learning lab', 'Data quality']) {
+    for (const expected of ['Dynasties', 'Rulers', 'Conflicts', 'Operations', 'Monuments', 'Documents', 'Treaties', 'Civilisations', 'Relations', 'Timeline studio', 'Search', 'What-if lab', 'Learning lab', 'Data quality']) {
       expect(tabs, expected).toContain(expected);
     }
   });

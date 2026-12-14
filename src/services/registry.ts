@@ -20,6 +20,7 @@ import monumentsRaw from '../data/historical/monuments.json';
 import documentsRaw from '../data/historical/documents.json';
 import modernRaw from '../data/historical/modern.json';
 import civilizationsRaw from '../data/historical/civilizations.json';
+import treatiesRaw from '../data/historical/treaties.json';
 
 export interface Dataset<T = HistoryRecordBase> {
   meta: { id: string; title: string; description: string; version: string; lastReviewed: string };
@@ -34,6 +35,7 @@ export const monuments = monumentsRaw as unknown as Dataset<MonumentRecord>;
 export const documents = documentsRaw as unknown as Dataset<DocumentRecord>;
 export const modern = modernRaw as unknown as Dataset<any>;
 export const civilizations = civilizationsRaw as unknown as Dataset<any>;
+export const treaties = treatiesRaw as unknown as Dataset<any>;
 
 export interface UnifiedRecord extends HistoryRecordBase {
   /** Which dataset this record came from */
@@ -50,6 +52,7 @@ const DATASETS: Array<{ key: string; title: string; records: any[] }> = [
   { key: 'monuments', title: 'Monument', records: monuments.records },
   { key: 'documents', title: 'Document', records: documents.records },
   { key: 'modern', title: 'Milestone', records: modern.records },
+  { key: 'treaties', title: 'Treaty', records: treaties.records },
 ];
 
 let _index: UnifiedRecord[] | null = null;
@@ -80,6 +83,7 @@ export function getDataset(key: string): Dataset<any> | undefined {
     documents,
     modern,
     civilizations,
+    treaties,
   };
   return map[key];
 }
@@ -213,6 +217,7 @@ export function registryStats() {
     { key: 'documents', title: 'Documents', count: documents.records.length },
     { key: 'modern', title: 'Modern milestones', count: modern.records.length },
     { key: 'civilizations', title: 'Civilisation comparisons', count: civilizations.records.length },
+    { key: 'treaties', title: 'Treaties & agreements', count: treaties.records.length },
   ];
   return { datasets: ds, total: ds.reduce((a, d) => a + d.count, 0) };
 }

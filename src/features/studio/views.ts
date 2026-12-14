@@ -1,7 +1,7 @@
 // Archive views for the Bharat Systems studio: dynasties, rulers, conflicts,
 // operations, monuments, documents, comparative civilisations, relations.
 import {
-  dynasties, rulers, battles, operations, monuments, documents, civilizations,
+  dynasties, rulers, battles, operations, monuments, documents, civilizations, treaties,
   resolveSources, getRecordById, getAllRecords,
 } from '../../services/registry';
 import { esc, yearLabel, rangeLabel, statusBadge, sourceList } from './shared';
@@ -606,4 +606,44 @@ export function renderRelations(container: HTMLElement) {
   }
   step();
   window.addEventListener('beforeunload', () => cancelAnimationFrame(raf));
+}
+
+
+/* ────────────── Treaties & political agreements ────────────── */
+export function renderTreaties(container: HTMLElement) {
+  const recs = [...treaties.records].sort((a: any, b: any) => a.startYear - b.startYear);
+  container.innerHTML = `
+    <p class="studio-note">Structured records of treaties and political agreements involving Indian polities and colonial powers — parties, signatories, terms and consequences.</p>
+    <div class="studio-toolbar">
+      <input class="studio-search" id="trSearch" type="search" placeholder="Search treaties, parties, terms…" aria-label="Search treaties" />
+      <span class="studio-count" id="trCount"></span>
+    </div>
+    <div class="conflict-grid" id="trGrid"></div>`;
+  const grid = container.querySelector('#trGrid') as HTMLElement;
+  const search = container.querySelector('#trSearch') as HTMLInputElement;
+  const count = container.querySelector('#trCount') as HTMLElement;
+  function draw() {
+    const q = search.value.trim().toLowerCase();
+    const filtered = recs.filter((r: any) => {
+      if (!q) return true;
+      return (r.name + ' ' + (r.parties || []).join(' ') + ' ' + (r.terms || []).join(' ') + ' ' + (r.context || '')).toLowerCase().includes(q);
+    });
+    count.textContent = `${filtered.length} of ${recs.length} treaties`;
+    grid.innerHTML = filtered
+      .map(
+        (r: any) => `<article class="conflict-card">
+          <div class="rec-card-top"><span class="rec-range">${esc(yearLabel(r.startYear))}</span>${statusBadge(r.status)}</div>
+          <h4 class="rec-title">${esc(r.name)}</h4>
+          ${r.parties?.length ? `<div class="belligerents">${r.parties.map((x: string) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
+          <p class="rec-context">${esc(r.context)}</p>
+          ${r.signatories?.length ? `<div class="outcome-line"><strong>Signatories:</strong> ${esc(r.signatories.join(', '))}</div>` : ''}
+          ${r.terms?.length ? `<div class="dossier-block"><h5>Key terms</h5><ul>${r.terms.map((x: string) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+          ${r.consequences?.length ? `<div class="dossier-block"><h5>Consequences</h5><ul>${r.consequences.map((x: string) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+          ${sourceList(resolveSources(r.sources))}
+        </article>`
+      )
+      .join('');
+  }
+  search.addEventListener('input', draw);
+  draw();
 }

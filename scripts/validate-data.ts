@@ -25,7 +25,7 @@ function loadJson(name: string): { meta: any; records: any[] } {
   return JSON.parse(fs.readFileSync(path.join(DATA_DIR, name), 'utf8'));
 }
 
-const DATASETS = ['dynasties', 'battles', 'operations', 'rulers', 'monuments', 'documents', 'modern', 'civilizations'];
+const DATASETS = ['dynasties', 'battles', 'operations', 'rulers', 'monuments', 'documents', 'modern', 'civilizations', 'treaties'];
 
 const allIds = new Map<string, string>();
 

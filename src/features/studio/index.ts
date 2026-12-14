@@ -5,7 +5,7 @@
 import { esc } from './shared';
 import {
   renderDynasties, renderRulers, renderConflicts, renderOperations, renderMonuments,
-  renderDocuments, renderCivilizations, renderRelations,
+  renderDocuments, renderCivilizations, renderRelations, renderTreaties,
 } from './views';
 import { renderTimelineStudio } from './timelineStudio';
 import { renderSearch } from './search';
@@ -22,6 +22,7 @@ const TABS: Tab[] = [
   { id: 'operations', label: 'Operations', render: renderOperations },
   { id: 'monuments', label: 'Monuments', render: renderMonuments },
   { id: 'documents', label: 'Documents', render: renderDocuments },
+  { id: 'treaties', label: 'Treaties', render: renderTreaties },
   { id: 'civilizations', label: 'Civilisations', render: renderCivilizations },
   { id: 'relations', label: 'Relations', render: renderRelations },
   { id: 'timeline', label: 'Timeline studio', render: renderTimelineStudio },

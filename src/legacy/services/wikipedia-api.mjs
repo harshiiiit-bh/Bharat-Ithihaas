@@ -7,9 +7,18 @@ import { BLOCK, HIST_BOOST, WAPI } from './wikipedia.mjs';
 function wU(p){return WAPI+'?'+new URLSearchParams({format:'json',origin:'*',...p});}
 
 async function wF(p,signal){
-  const r=await fetch(wU(p),signal?{signal}:undefined);
-  if(!r.ok)throw new Error('Wikipedia error '+r.status);
-  return r.json();
+  // Add a timeout and an offline-aware error so callers can fall back cleanly.
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),12000);
+  if(signal){ if(signal.aborted) ctrl.abort(); else signal.addEventListener('abort',()=>ctrl.abort(),{once:true}); }
+  try{
+    const r=await fetch(wU(p),{signal:ctrl.signal});
+    if(!r.ok)throw new Error('Wikipedia error '+r.status);
+    return await r.json();
+  }catch(err){
+    if(typeof navigator!=='undefined'&&navigator.onLine===false) throw new Error('offline');
+    throw err;
+  }finally{ clearTimeout(timer); }
 }
 
 async function smartSearch(q,signal){

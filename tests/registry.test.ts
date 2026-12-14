@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   getAllRecords, getRecordById, resolveSources, searchRegistry, getRelatedRecords,
-  registryStats, dynasties, battles, operations, rulers, monuments, documents, modern, civilizations,
+  registryStats, dynasties, battles, operations, rulers, monuments, documents, modern, civilizations, treaties,
 } from '../src/services/registry';
 
 describe('historical registry', () => {
@@ -14,6 +14,7 @@ describe('historical registry', () => {
     expect(documents.records.length).toBeGreaterThan(30);
     expect(modern.records.length).toBeGreaterThan(20);
     expect(civilizations.records.length).toBeGreaterThan(5);
+    expect(treaties.records.length).toBeGreaterThan(10);
   });
 
   it('assigns unique ids across the unified registry', () => {
