@@ -30,6 +30,7 @@ export function initHistorian(): void {
     }
     Promise.all([
       import('../studio/index').then((m) => m.initStudio()).catch((err) => console.error('[historian] studio init failed', err)),
+      import('../command-palette').then((m) => m.initCommandPalette()).catch((err) => console.error('[historian] command palette init failed', err)),
     ]).then(() => {
       // Deep-link support: #studio-<tab> and #warroom-sec / #warroom-<tab>
       if (location.hash.startsWith('#studio-')) {

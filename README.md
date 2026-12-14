@@ -72,6 +72,7 @@ An expansion of the v4 Bharat Systems layer (no existing system was removed):
   claims complete coverage. *Studio → Research coverage.*
 
 ### v4 — "Bharat Systems"
+- **Global Quick Search** — open the local historical archive from anywhere with `Ctrl/⌘+K`, `/`, or the header button; navigate ranked matches with arrow keys and open them directly in Studio Search. Works entirely against the curated offline registry.
 - **Interactive Historical Atlas** (Leaflet): accurate base geography from
   local GeoJSON (states + full subcontinent outline incl. Northeast, Himalaya
   and islands), a period selector, a timeline slider, layer controls for

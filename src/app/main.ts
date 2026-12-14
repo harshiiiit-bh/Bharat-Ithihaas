@@ -5,6 +5,7 @@
 // 2. Loads the new Bharat Systems layer (historical atlas, archives, quality
 //    dashboard, etc.) once the legacy runtime has initialized.
 import '../styles/studio.css';
+import '../features/studio/commandPalette.css';
 import '../legacy/index.mjs';
 import { initHistorian } from '../features/historian/index';
 
