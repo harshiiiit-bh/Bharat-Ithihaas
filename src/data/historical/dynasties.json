@@ -1,0 +1,1387 @@
+{
+ "meta": {
+  "id": "dynasties",
+  "title": "Dynasty and polity records",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Historical dynasties, kingdoms and polities with dates, regions, context, development notes and sources."
+ },
+ "records": [
+  {
+   "id": "dyn-harappan",
+   "name": "Indus Valley Civilisation (Harappan)",
+   "startYear": -3300,
+   "endYear": -1300,
+   "region": "north",
+   "context": "Mature phase c. 2600–1900 BCE across present-day Pakistan and north-west India; regional cultures from c. 3300 BCE.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "asi",
+    "sharma",
+    "thapar"
+   ],
+   "altNames": [
+    "Harappan Civilisation",
+    "Indus-Sarasvati Civilisation"
+   ],
+   "approximate": true,
+   "capital": [
+    "Harappa",
+    "Mohenjo-daro",
+    "Dholavira",
+    "Rakhigarhi",
+    "Lothal"
+   ],
+   "background": "Farming villages of the Hakra and Indus plains grew into walled, grid-planned cities with drainage, granaries and craft workshops.",
+   "developments": [
+    "Grid-planned cities with covered drains",
+    "Standardised weights and seals",
+    "Long-distance trade with Mesopotamia and the Gulf",
+    "Decline and de-urbanisation c. 1900 BCE"
+   ],
+   "consequences": [
+    "First large-scale urban tradition in South Asia",
+    "Script remains undeciphered; chronology debated"
+   ],
+   "certainty": "fact",
+   "territoryNote": "Distribution maps show core and peripheral zones; boundaries are cultural, not political.",
+   "tags": [
+    "ancient",
+    "urban",
+    "archaeology"
+   ]
+  },
+  {
+   "id": "dyn-vedic",
+   "name": "Vedic Period Polities",
+   "startYear": -1500,
+   "endYear": -600,
+   "region": "north",
+   "context": "Composition of the Vedas; early tribal polities (jana) give way to territorial kingdoms (janapada).",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma",
+    "upsc"
+   ],
+   "approximate": true,
+   "developments": [
+    "Rigveda composed c. 1500–1200 BCE",
+    "Kuru-Panchala kingdoms",
+    "Later Vedic ritual and the Upanishads",
+    "Rise of Magadha and the mahajanapadas"
+   ],
+   "tags": [
+    "ancient",
+    "vedic"
+   ]
+  },
+  {
+   "id": "dyn-mahajanapadas",
+   "name": "Mahajanapadas",
+   "startYear": -600,
+   "endYear": -321,
+   "region": "north",
+   "context": "Sixteen great states of northern India; Magadha emerges dominant while Buddhism and Jainism arise.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma",
+    "upsc"
+   ],
+   "altNames": [
+    "Maha Janapadas"
+   ],
+   "developments": [
+    "Sixteen mahajanapadas listed in Buddhist and Jaina texts",
+    "Magadha under Haryanka, Shishunaga and Nanda dynasties",
+    "Buddha and Mahavira",
+    "Achaemenid contact in the north-west"
+   ],
+   "tags": [
+    "ancient",
+    "polity"
+   ]
+  },
+  {
+   "id": "dyn-haryanka",
+   "name": "Haryanka Dynasty (Magadha)",
+   "startYear": -544,
+   "endYear": -413,
+   "region": "east",
+   "context": "Early Magadhan dynasty associated with Bimbisara and Ajatashatru; laid the foundations of Magadha's dominance.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "approximate": true,
+   "rulers": [
+    {
+     "name": "Bimbisara",
+     "reign": "c. 544–492 BCE"
+    },
+    {
+     "name": "Ajatashatru",
+     "reign": "c. 492–460 BCE"
+    }
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-nanda",
+   "name": "Nanda Dynasty",
+   "startYear": -344,
+   "endYear": -321,
+   "region": "east",
+   "context": "Mahapadma Nanda's dynasty, the first to build a large standing army and a centralised revenue system in the Gangetic plain.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "approximate": true,
+   "capitals": [
+    "Pataliputra",
+    "Girivraja"
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-maurya",
+   "name": "Maurya Empire",
+   "startYear": -321,
+   "endYear": -185,
+   "region": "north",
+   "context": "First pan-Indian empire, founded by Chandragupta Maurya; its greatest extent and edicts came under Ashoka.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thaparMaurya",
+    "sharma",
+    "thapar"
+   ],
+   "capital": [
+    "Pataliputra"
+   ],
+   "rulers": [
+    {
+     "name": "Chandragupta Maurya",
+     "reign": "c. 321–297 BCE"
+    },
+    {
+     "name": "Bindusara",
+     "reign": "c. 297–273 BCE"
+    },
+    {
+     "name": "Ashoka",
+     "reign": "c. 268–232 BCE"
+    }
+   ],
+   "administration": "Centralised bureaucracy described in the Arthashastra and Megasthenes' Indica; provincial governors (kumaras/aryaputras); Ashokan edicts in Prakrit (Brahmi/Kharoshthi), Greek and Aramaic.",
+   "expansion": "Extent from Afghanistan and Baluchistan to Karnataka and the eastern coast, excluding the far south and Kalinga until 261 BCE.",
+   "decline": "Weak successors after Ashoka, fiscal strain, and the Shunga coup c. 185 BCE.",
+   "contemporaries": [
+    "Seleucid Empire",
+    "Ptolemaic Egypt",
+    "Indo-Greek kingdoms"
+   ],
+   "tags": [
+    "ancient",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-shunga",
+   "name": "Shunga Empire",
+   "startYear": -185,
+   "endYear": -73,
+   "region": "east",
+   "context": "Brahmanical successor state in Magadha; patron of Sanchi's railings and of Sanskrit scholarship.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "approximate": true,
+   "capital": [
+    "Pataliputra",
+    "Vidisha"
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-indo-greek",
+   "name": "Indo-Greek Kingdoms",
+   "startYear": -180,
+   "endYear": 10,
+   "region": "north",
+   "context": "Hellenistic kingdoms of Bactria and the north-west; Menander (Milinda) and the Milindapanha; Gandhara art.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "altNames": [
+    "Yavana kingdoms",
+    "Bactrian Greeks"
+   ],
+   "approximate": true,
+   "territoryNote": "Fluid frontiers; many small kingdoms rather than one state.",
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-shaka",
+   "name": "Western Kshatrapas (Shakas)",
+   "startYear": 35,
+   "endYear": 415,
+   "region": "west",
+   "context": "Saka satraps of Ujjain and Gujarat; rivals of the Satavahanas, issuing dated coinage and inscriptions.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "altNames": [
+    "Western Satraps"
+   ],
+   "capital": [
+    "Ujjain",
+    "Barygaza"
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-kushan",
+   "name": "Kushan Empire",
+   "startYear": 30,
+   "endYear": 375,
+   "region": "north",
+   "context": "Central Asian empire spanning Afghanistan, Gandhara and the Gangetic plain; Kanishka's reign and Buddhist art.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "approximate": true,
+   "capital": [
+    "Purushapura",
+    "Mathura",
+    "Kapisa"
+   ],
+   "rulers": [
+    {
+     "name": "Kujula Kadphises",
+     "reign": "c. 30–80 CE"
+    },
+    {
+     "name": "Kanishka I",
+     "reign": "c. 127–150 CE"
+    }
+   ],
+   "tags": [
+    "ancient",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-satavahana",
+   "name": "Satavahana Empire",
+   "startYear": -230,
+   "endYear": 220,
+   "region": "south",
+   "context": "Deccan dynasty of Pratishthana; patrons of Buddhist sites and of Prakrit literature; long rivalry with the Shakas.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "altNames": [
+    "Andhra dynasty"
+   ],
+   "approximate": true,
+   "capital": [
+    "Pratishthana",
+    "Amaravati"
+   ],
+   "rulers": [
+    {
+     "name": "Simuka",
+     "reign": "c. 230–207 BCE"
+    },
+    {
+     "name": "Gautamiputra Satakarni",
+     "reign": "c. 106–130 CE"
+    }
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-sangam",
+   "name": "Sangam Age Kingdoms (Chera, Chola, Pandya)",
+   "startYear": -300,
+   "endYear": 300,
+   "region": "south",
+   "context": "Early Tamil polities described in Sangam literature and Greco-Roman accounts; Indian Ocean trade with Rome.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chola",
+    "upsc"
+   ],
+   "approximate": true,
+   "tags": [
+    "ancient",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-gupta",
+   "name": "Gupta Empire",
+   "startYear": 320,
+   "endYear": 550,
+   "region": "north",
+   "context": "Classical 'golden age' of Sanskrit literature, mathematics and temple-building; Samudragupta's conquests and Chandragupta II.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "sharma",
+    "upsc"
+   ],
+   "capital": [
+    "Pataliputra",
+    "Ujjain"
+   ],
+   "rulers": [
+    {
+     "name": "Chandragupta I",
+     "reign": "c. 320–335 CE"
+    },
+    {
+     "name": "Samudragupta",
+     "reign": "c. 335–375 CE"
+    },
+    {
+     "name": "Chandragupta II",
+     "reign": "c. 375–415 CE"
+    },
+    {
+     "name": "Kumaragupta I",
+     "reign": "c. 415–455 CE"
+    }
+   ],
+   "administration": "Gold coinage, land grants recorded on copper plates, provincial administration; Allahabad pillar inscription.",
+   "decline": "Huna invasions, land-grant decentralisation and rise of regional powers after c. 550 CE.",
+   "tags": [
+    "ancient",
+    "empire",
+    "classical"
+   ]
+  },
+  {
+   "id": "dyn-vakataka",
+   "name": "Vakataka Dynasty",
+   "startYear": 250,
+   "endYear": 500,
+   "region": "central",
+   "context": "Deccan neighbours of the Guptas; patrons of the Ajanta caves and Vakataka Sanskrit inscriptions.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "majumdar"
+   ],
+   "approximate": true,
+   "capital": [
+    "Vatsagulma",
+    "Nandivardhana"
+   ],
+   "tags": [
+    "ancient",
+    "dynasty"
+   ]
+  },
+  {
+   "id": "dyn-pallava",
+   "name": "Pallava Dynasty",
+   "startYear": 275,
+   "endYear": 897,
+   "region": "south",
+   "context": "South Indian dynasty of Kanchipuram, builders of Mahabalipuram and Kanchi temple architecture; rivals of the Chalukyas.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chola",
+    "upsc"
+   ],
+   "capital": [
+    "Kanchipuram"
+   ],
+   "rulers": [
+    {
+     "name": "Mahendravarman I",
+     "reign": "c. 600–630 CE"
+    },
+    {
+     "name": "Narasimhavarman I",
+     "reign": "c. 630–668 CE"
+    }
+   ],
+   "developments": [
+    "Mahabalipuram rock-cut monuments (UNESCO World Heritage)",
+    "Kanchipuram as a centre of Sanskrit, Buddhist and Jain learning",
+    "Dravidian temple architecture prototypes"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-chalukya-badami",
+   "name": "Chalukyas of Badami",
+   "startYear": 543,
+   "endYear": 753,
+   "region": "south",
+   "context": "Deccan dynasty of Vatapi (Badami), patrons of rock-cut temples and rivals of the Pallavas.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "upsc"
+   ],
+   "altNames": [
+    "Early Western Chalukyas"
+   ],
+   "capital": [
+    "Vatapi (Badami)"
+   ],
+   "rulers": [
+    {
+     "name": "Pulakeshin II",
+     "reign": "c. 610–642 CE"
+    }
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-vardhana",
+   "name": "Vardhana (Pushyabhuti) Dynasty",
+   "startYear": 606,
+   "endYear": 647,
+   "region": "north",
+   "context": "Harshavardhana's north Indian empire centred on Kannauj; described by the Chinese pilgrim Xuanzang.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chandra"
+   ],
+   "capital": [
+    "Kannauj",
+    "Thanesar"
+   ],
+   "rulers": [
+    {
+     "name": "Harshavardhana",
+     "reign": "606–647 CE"
+    }
+   ],
+   "tags": [
+    "early-medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-rashtrakuta",
+   "name": "Rashtrakuta Dynasty",
+   "startYear": 753,
+   "endYear": 982,
+   "region": "south",
+   "context": "Deccan power that ruled from Manyakheta; builders of the Kailasa temple at Ellora and patrons of Kannada and Sanskrit letters.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "upsc"
+   ],
+   "capital": [
+    "Manyakheta"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-gurjara-pratihara",
+   "name": "Gurjara-Pratihara Dynasty",
+   "startYear": 730,
+   "endYear": 1036,
+   "region": "north",
+   "context": "Rajput dynasty controlling Kanauj and northern India; resisted Arab incursions and built temples at Khajuraho's region.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chandra"
+   ],
+   "capital": [
+    "Kannauj"
+   ],
+   "tags": [
+    "early-medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-pala",
+   "name": "Pala Dynasty (Bengal)",
+   "startYear": 750,
+   "endYear": 1161,
+   "region": "east",
+   "context": "Buddhist dynasty of Bengal and Bihar; patrons of Nalanda and Vikramashila, and of the Senas' later rivals.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chandra"
+   ],
+   "capital": [
+    "Pataliputra",
+    "Monghyr",
+    "Ramavati"
+   ],
+   "tags": [
+    "early-medieval",
+    "east"
+   ]
+  },
+  {
+   "id": "dyn-sena",
+   "name": "Sena Dynasty (Bengal)",
+   "startYear": 1070,
+   "endYear": 1230,
+   "region": "east",
+   "context": "Hindu dynasty of Bengal; patrons of Sanskrit literature and temple-building until the Turkish conquests.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "majumdar"
+   ],
+   "capital": [
+    "Gauda",
+    "Lakhnauti"
+   ],
+   "tags": [
+    "early-medieval",
+    "east"
+   ]
+  },
+  {
+   "id": "dyn-chola",
+   "name": "Chola Dynasty",
+   "startYear": 850,
+   "endYear": 1279,
+   "region": "south",
+   "context": "South Indian dynasty of Thanjavur; naval power in the Indian Ocean, temple-building (Brihadeeswarar) and village self-government.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "capital": [
+    "Thanjavur",
+    "Gangaikonda Cholapuram"
+   ],
+   "rulers": [
+    {
+     "name": "Rajaraja Chola I",
+     "reign": "985–1014 CE"
+    },
+    {
+     "name": "Rajendra Chola I",
+     "reign": "1014–1044 CE"
+    },
+    {
+     "name": "Kulothunga Chola I",
+     "reign": "1070–1120 CE"
+    }
+   ],
+   "expansion": "Chola campaigns in Sri Lanka, the Maldives and Srivijaya (the 1025 expedition); mainland supremacy over the Kaveri delta.",
+   "administration": "Uttaramerur inscriptions describe village assemblies (ur, sabha) and committees.",
+   "decline": "Rise of the Hoysalas, Pandyas and Kakatiyas; collapse by c. 1279.",
+   "tags": [
+    "early-medieval",
+    "south",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-pandya",
+   "name": "Pandya Dynasty",
+   "startYear": 300,
+   "endYear": 1345,
+   "region": "south",
+   "context": "Ancient southern dynasty of Madurai; prominent again in the 13th century before the Delhi Sultanate raids.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "chola"
+   ],
+   "approximate": true,
+   "capital": [
+    "Madurai"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-chera",
+   "name": "Chera / Perumal Dynasty",
+   "startYear": 300,
+   "endYear": 1102,
+   "region": "south",
+   "context": "Early Kerala dynasty; later the Perumals whose successors included the Zamorins and Travancore.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "upsc"
+   ],
+   "approximate": true,
+   "capital": [
+    "Karur",
+    "Kodungallur"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-kakatiya",
+   "name": "Kakatiya Dynasty",
+   "startYear": 1163,
+   "endYear": 1323,
+   "region": "south",
+   "context": "Telugu dynasty of Orugallu (Warangal); builders of the Ramappa temple and patrons of Telugu literature.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "capital": [
+    "Orugallu (Warangal)"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-hoysala",
+   "name": "Hoysala Dynasty",
+   "startYear": 1026,
+   "endYear": 1343,
+   "region": "south",
+   "context": "Karnataka dynasty of Belur, Halebidu and Somanathapura; distinctive soapstone temple architecture.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "upsc",
+    "chandra"
+   ],
+   "capital": [
+    "Dvarasamudra (Halebidu)"
+   ],
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-kashmir-utpala",
+   "name": "Kashmir (Utpala and Lohara dynasties)",
+   "startYear": 855,
+   "endYear": 1320,
+   "region": "himalaya",
+   "context": "Himalayan kingdom described in Kalhana's Rajatarangini; Avantivarman and Lalitaditya's earlier Karkota rule.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "kashmir",
+    "chandra"
+   ],
+   "approximate": true,
+   "capital": [
+    "Parihasapura",
+    "Srinagara"
+   ],
+   "tags": [
+    "early-medieval",
+    "himalaya"
+   ]
+  },
+  {
+   "id": "dyn-ahom",
+   "name": "Ahom Kingdom",
+   "startYear": 1228,
+   "endYear": 1826,
+   "region": "northeast",
+   "context": "Tai-origin dynasty of the Brahmaputra valley; resisted Mughal expansion and shaped Assamese culture.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "ahom",
+    "upsc"
+   ],
+   "capital": [
+    "Charaideo",
+    "Garhgaon",
+    "Rangpur"
+   ],
+   "developments": [
+    "Sukapha's arrival in 1228",
+    "Battle of Saraighat 1671",
+    "Burmese invasions and the Treaty of Yandabo 1826"
+   ],
+   "tags": [
+    "medieval",
+    "northeast"
+   ]
+  },
+  {
+   "id": "dyn-sikh-misls",
+   "name": "Sikh Misls and Sikh Empire",
+   "startYear": 1707,
+   "endYear": 1849,
+   "region": "north",
+   "context": "Confederacy of Sikh misls after Guru Gobind Singh; Ranjit Singh's empire in Punjab (1799–1849).",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "approximate": true,
+   "capital": [
+    "Lahore"
+   ],
+   "rulers": [
+    {
+     "name": "Maharaja Ranjit Singh",
+     "reign": "1799–1839"
+    }
+   ],
+   "tags": [
+    "early-modern",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-maratha",
+   "name": "Maratha Kingdom and Confederacy",
+   "startYear": 1674,
+   "endYear": 1818,
+   "region": "west",
+   "context": "Shivaji's kingdom of the Deccan and the later Peshwa-led confederacy that dominated much of India in the 18th century.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "maratha",
+    "chandra"
+   ],
+   "capital": [
+    "Raigad",
+    "Pune",
+    "Satara"
+   ],
+   "rulers": [
+    {
+     "name": "Shivaji Maharaj",
+     "reign": "1674–1680"
+    },
+    {
+     "name": "Bajirao I (Peshwa)",
+     "reign": "1720–1740"
+    },
+    {
+     "name": "Balaji Baji Rao (Peshwa)",
+     "reign": "1740–1761"
+    }
+   ],
+   "administration": "Ashta Pradhan council; chauth and sardeshmukhi revenue claims across provinces; fort-based administration.",
+   "decline": "Third Battle of Panipat (1761), internal rivalry among the houses (Scindia, Holkar, Gaekwad, Bhonsle), and the Anglo-Maratha Wars.",
+   "tags": [
+    "early-modern",
+    "west",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-mysore",
+   "name": "Kingdom of Mysore (Wadiyars and Haidar Ali–Tipu Sultan)",
+   "startYear": 1399,
+   "endYear": 1950,
+   "region": "south",
+   "context": "South Indian kingdom; under Haidar Ali and Tipu Sultan it became the principal southern challenge to the British.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "approximate": true,
+   "capital": [
+    "Mysore",
+    "Srirangapatna"
+   ],
+   "rulers": [
+    {
+     "name": "Haidar Ali",
+     "reign": "1761–1782"
+    },
+    {
+     "name": "Tipu Sultan",
+     "reign": "1782–1799"
+    },
+    {
+     "name": "Krishnaraja Wadiyar IV",
+     "reign": "1894–1940"
+    }
+   ],
+   "tags": [
+    "early-modern",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-travancore",
+   "name": "Travancore",
+   "startYear": 1729,
+   "endYear": 1949,
+   "region": "south",
+   "context": "Kerala kingdom of Marthanda Varma; reorganised administration and resisted Dutch expansion; later a princely state.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "approximate": true,
+   "capital": [
+    "Padmanabhapuram",
+    "Trivandrum"
+   ],
+   "tags": [
+    "early-modern",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-deccan-sultanates",
+   "name": "Deccan Sultanates (Bahmani successor states)",
+   "startYear": 1490,
+   "endYear": 1687,
+   "region": "south",
+   "context": "Five successor states of the Bahmani Sultanate: Ahmadnagar, Bijapur, Golconda, Bidar and Berar.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "vijayanagara"
+   ],
+   "altNames": [
+    "Adil Shahi",
+    "Qutb Shahi",
+    "Nizam Shahi"
+   ],
+   "territories": [
+    "Ahmadnagar",
+    "Bijapur",
+    "Golconda",
+    "Bidar",
+    "Berar"
+   ],
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-bahmani",
+   "name": "Bahmani Sultanate",
+   "startYear": 1347,
+   "endYear": 1527,
+   "region": "south",
+   "context": "Deccan sultanate founded by Hasan Gangu; capital at Gulbarga and Bidar; long conflict with Vijayanagara.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "vijayanagara"
+   ],
+   "capital": [
+    "Gulbarga",
+    "Bidar"
+   ],
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-vijayanagara",
+   "name": "Vijayanagara Empire",
+   "startYear": 1336,
+   "endYear": 1646,
+   "region": "south",
+   "context": "South Indian empire centred on Hampi; peak under Krishnadevaraya; declined after Talikota (1565).",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "vijayanagara",
+    "chandra"
+   ],
+   "capital": [
+    "Vijayanagara (Hampi)"
+   ],
+   "rulers": [
+    {
+     "name": "Harihara I",
+     "reign": "1336–1356"
+    },
+    {
+     "name": "Krishnadevaraya",
+     "reign": "1509–1529"
+    }
+   ],
+   "decline": "Battle of Talikota (1565) and the sack of Hampi; successor nayaka states.",
+   "tags": [
+    "medieval",
+    "south",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-delhi-sultanate",
+   "name": "Delhi Sultanate",
+   "startYear": 1206,
+   "endYear": 1526,
+   "region": "north",
+   "context": "Five successive dynasties (Mamluk, Khalji, Tughlaq, Sayyid, Lodi) ruling from Delhi; introduced Indo-Islamic architecture and administration.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "capital": [
+    "Delhi",
+    "Daulatabad (briefly)"
+   ],
+   "rulers": [
+    {
+     "name": "Iltutmish",
+     "reign": "1211–1236"
+    },
+    {
+     "name": "Alauddin Khalji",
+     "reign": "1296–1316"
+    },
+    {
+     "name": "Muhammad bin Tughlaq",
+     "reign": "1325–1351"
+    },
+    {
+     "name": "Firuz Shah Tughlaq",
+     "reign": "1351–1388"
+    },
+    {
+     "name": "Sikandar Lodi",
+     "reign": "1489–1517"
+    }
+   ],
+   "developments": [
+    "Turkic conquests of north India",
+    "Market reforms of Alauddin Khalji",
+    "Tughlaq experiments and famine",
+    "Breakup into regional sultanates"
+   ],
+   "tags": [
+    "medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-slave",
+   "name": "Mamluk (Slave) Dynasty",
+   "startYear": 1206,
+   "endYear": 1290,
+   "region": "north",
+   "context": "First Delhi Sultanate dynasty founded by Qutb-ud-din Aibak; Qutb Minar begun and Iltutmish consolidated the sultanate.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "altNames": [
+    "Ghulam dynasty"
+   ],
+   "capital": [
+    "Delhi",
+    "Lahore"
+   ],
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "dyn-khalji",
+   "name": "Khalji Dynasty",
+   "startYear": 1290,
+   "endYear": 1320,
+   "region": "north",
+   "context": "Dynasty of Jalaluddin and Alauddin Khalji; repelled Mongol invasions and expanded into the Deccan.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra"
+   ],
+   "capital": [
+    "Delhi"
+   ],
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "dyn-tughlaq",
+   "name": "Tughlaq Dynasty",
+   "startYear": 1320,
+   "endYear": 1414,
+   "region": "north",
+   "context": "Dynasty of Ghiyasuddin, Muhammad bin Tughlaq and Firuz Shah; experiments in capital transfer and token currency.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "majumdar"
+   ],
+   "capital": [
+    "Delhi"
+   ],
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "dyn-lodi",
+   "name": "Lodi Dynasty",
+   "startYear": 1451,
+   "endYear": 1526,
+   "region": "north",
+   "context": "Afghan dynasty of Bahlul, Sikandar and Ibrahim Lodi; ended at the First Battle of Panipat.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra"
+   ],
+   "capital": [
+    "Delhi",
+    "Agra"
+   ],
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "dyn-mughal",
+   "name": "Mughal Empire",
+   "startYear": 1526,
+   "endYear": 1857,
+   "region": "north",
+   "context": "Empire founded by Babur; reached its height under Akbar, Shah Jahan and Aurangzeb before 18th-century fragmentation.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "sarkar",
+    "upsc"
+   ],
+   "capital": [
+    "Agra",
+    "Delhi",
+    "Fatehpur Sikri",
+    "Lahore"
+   ],
+   "rulers": [
+    {
+     "name": "Babur",
+     "reign": "1526–1530"
+    },
+    {
+     "name": "Akbar",
+     "reign": "1556–1605"
+    },
+    {
+     "name": "Shah Jahan",
+     "reign": "1628–1658"
+    },
+    {
+     "name": "Aurangzeb",
+     "reign": "1658–1707"
+    }
+   ],
+   "administration": "Mansabdari ranking, jagir assignments, zabt and dahsala revenue systems, and a Persianate court culture.",
+   "expansion": "From Kabul and Kashmir to the Deccan; largest extent under Aurangzeb.",
+   "decline": "Succession wars, Maratha resistance, regional successor states and British ascendancy after 1757.",
+   "tags": [
+    "early-modern",
+    "north",
+    "empire"
+   ]
+  },
+  {
+   "id": "dyn-sur",
+   "name": "Sur Dynasty",
+   "startYear": 1540,
+   "endYear": 1555,
+   "region": "north",
+   "context": "Sher Shah Suri's dynasty; administrative reforms (rupiya, sarais, land revenue) later adopted by the Mughals.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra"
+   ],
+   "capital": [
+    "Sasaram",
+    "Delhi"
+   ],
+   "tags": [
+    "early-modern"
+   ]
+  },
+  {
+   "id": "dyn-rajput",
+   "name": "Rajput Kingdoms (Mewar, Marwar, Amber, Bundi, etc.)",
+   "startYear": 700,
+   "endYear": 1949,
+   "region": "north",
+   "context": "Regional Rajput houses of Rajasthan and central India; major players in medieval and early-modern politics.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "approximate": true,
+   "tags": [
+    "medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-nayaka",
+   "name": "Nayaka States (Madurai, Tanjore, Ikkeri, Gingee)",
+   "startYear": 1550,
+   "endYear": 1736,
+   "region": "south",
+   "context": "Successor polities of Vijayanagara in Tamil Nadu and Karnataka; patrons of temple art and Telugu letters.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "vijayanagara",
+    "chola"
+   ],
+   "approximate": true,
+   "tags": [
+    "early-modern",
+    "south"
+   ]
+  },
+  {
+   "id": "dyn-company",
+   "name": "British East India Company Rule",
+   "startYear": 1757,
+   "endYear": 1858,
+   "region": "east",
+   "context": "Company administration of Bengal, Madras and Bombay; expansion through treaties, subsidiary alliances and war.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "bayly",
+    "metcalf",
+    "nai"
+   ],
+   "capital": [
+    "Calcutta",
+    "Fort William"
+   ],
+   "developments": [
+    "Battle of Plassey 1757",
+    "Permanent Settlement 1793",
+    "Anglo-Maratha and Anglo-Sikh Wars",
+    "Charter Acts and Company reform"
+   ],
+   "tags": [
+    "colonial",
+    "east"
+   ]
+  },
+  {
+   "id": "dyn-british-raj",
+   "name": "British Raj",
+   "startYear": 1858,
+   "endYear": 1947,
+   "region": "north",
+   "context": "Crown rule after the 1857 Revolt; imperial administration, railways, famines, reform movements and the freedom struggle.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "metcalf",
+    "bayly",
+    "nai"
+   ],
+   "capital": [
+    "Calcutta",
+    "New Delhi (from 1911/1931)"
+   ],
+   "developments": [
+    "Government of India Act 1858",
+    "Partition of Bengal 1905",
+    "Montagu-Chelmsford reforms 1919",
+    "Government of India Act 1935"
+   ],
+   "tags": [
+    "colonial",
+    "north"
+   ]
+  },
+  {
+   "id": "dyn-princely-states",
+   "name": "Princely States",
+   "startYear": 1858,
+   "endYear": 1947,
+   "region": "central",
+   "context": "Several hundred semi-autonomous states under British paramountcy; integrated into India and Pakistan after 1947.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "approximate": true,
+   "tags": [
+    "colonial"
+   ]
+  },
+  {
+   "id": "dyn-republic",
+   "name": "Republic of India",
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "north",
+   "context": "Constitutional republic established by the Constitution of 26 January 1950.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "constitution",
+    "parliament"
+   ],
+   "capital": [
+    "New Delhi"
+   ],
+   "developments": [
+    "Integration of princely states",
+    "Five-Year Plans",
+    "Green Revolution",
+    "1991 liberalisation",
+    "Space and nuclear programmes"
+   ],
+   "tags": [
+    "modern"
+   ]
+  },
+  {
+   "id": "dyn-nepal-shah",
+   "name": "Himalayan Kingdoms (Shah-era Nepal, Bhutia, etc.)",
+   "startYear": 1559,
+   "endYear": 2008,
+   "region": "himalaya",
+   "context": "Prithvi Narayan Shah's unification of Nepal and neighbouring Himalayan polities.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "thapar",
+    "upsc"
+   ],
+   "approximate": true,
+   "tags": [
+    "early-modern",
+    "himalaya"
+   ]
+  },
+  {
+   "id": "dyn-sri-lanka",
+   "name": "Sri Lanka (Sinhalese and Tamil kingdoms)",
+   "startYear": -500,
+   "endYear": 1815,
+   "region": "overseas",
+   "context": "Polities of the island across the Palk Strait, closely linked to South Indian dynasties.",
+   "lastReviewed": "2026-12-14",
+   "status": "documented",
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "approximate": true,
+   "tags": [
+    "south",
+    "overseas"
+   ]
+  }
+ ]
+}

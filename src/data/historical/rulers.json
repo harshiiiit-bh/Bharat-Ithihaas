@@ -1,0 +1,547 @@
+{
+ "meta": {
+  "id": "rulers",
+  "title": "Ruler intelligence profiles",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Biographical profiles of rulers with reign dates, military and administrative notes, cultural contributions and historical debates."
+ },
+ "records": [
+  {
+   "id": "ruler-chandragupta-maurya",
+   "name": "Chandragupta Maurya",
+   "startYear": -321,
+   "endYear": -297,
+   "region": "north",
+   "dynasty": "Maurya Empire",
+   "reign": "c. 321–297 BCE",
+   "context": "Founder of the Maurya Empire, who overthrew the Nanda dynasty with the aid of Chanakya and forged the first pan-Indian state.",
+   "sources": [
+    "thaparMaurya",
+    "sharma",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "reignStart": -321,
+   "reignEnd": -297,
+   "military": "Campaigns in the northwest and against the Nandas; treaty with Seleucus I (c. 305 BCE).",
+   "administration": "Centralised administration, a standing army and a network of provincial governors; credited with the earliest imperial bureaucracy of India.",
+   "diplomacy": "Matrimonial and diplomatic ties with Hellenistic rulers; Megasthenes' embassy at Pataliputra.",
+   "culture": "Jain tradition holds that he embraced Jainism in later life and retired to Shravanabelagola.",
+   "achievements": [
+    "Founded the Maurya Empire",
+    "Unified much of the subcontinent",
+    "Established the Mauryan administrative system"
+   ],
+   "debates": [
+    "The exact circumstances of his abdication and death are uncertain; Jain and Brahmanical traditions differ."
+   ],
+   "tags": [
+    "ancient",
+    "maurya"
+   ]
+  },
+  {
+   "id": "ruler-bindusara",
+   "name": "Bindusara",
+   "startYear": -297,
+   "endYear": -273,
+   "region": "north",
+   "dynasty": "Maurya Empire",
+   "reign": "c. 297–273 BCE",
+   "context": "Second Mauryan emperor, consolidating the empire and extending it into the Deccan.",
+   "sources": [
+    "thaparMaurya",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "administration": "Continued the Mauryan administrative system; known to Greek sources as Amitrochates.",
+   "military": "Campaigns in the Deccan; the extent of his southern conquests is debated.",
+   "diplomacy": "Maintained contact with the Seleucid and Ptolemaic courts.",
+   "achievements": [
+    "Consolidated Mauryan power",
+    "Extended Mauryan influence into central India"
+   ],
+   "tags": [
+    "ancient",
+    "maurya"
+   ]
+  },
+  {
+   "id": "ruler-ashoka",
+   "name": "Ashoka the Great",
+   "startYear": -268,
+   "endYear": -232,
+   "region": "north",
+   "dynasty": "Maurya Empire",
+   "reign": "c. 268–232 BCE",
+   "context": "Mauryan emperor whose conquest of Kalinga led to his turn toward dhamma, and whose edicts are the earliest dated royal inscriptions of India.",
+   "sources": [
+    "thaparMaurya",
+    "sharma",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "reignStart": -268,
+   "reignEnd": -232,
+   "military": "Kalinga War (c. 261 BCE); thereafter a policy of dhamma rather than conquest.",
+   "administration": "Provincial administration, edicts on rock and pillar across the empire, and missions to neighbouring states.",
+   "diplomacy": "Buddhist missions to Sri Lanka, Southeast Asia and the Hellenistic world (as recorded in edicts and tradition).",
+   "culture": "Patron of Buddhism; the Lion Capital of Sarnath is India's national emblem.",
+   "achievements": [
+    "United most of the subcontinent",
+    "Promulgated dhamma through edicts",
+    "Patronised Buddhism across Asia"
+   ],
+   "debates": [
+    "The relationship between Ashoka's dhamma and Buddhism is debated; the 'Ashoka' of Buddhist texts and the 'Devanampiya Piyadasi' of the edicts were identified by modern scholarship."
+   ],
+   "tags": [
+    "ancient",
+    "maurya"
+   ]
+  },
+  {
+   "id": "ruler-samudragupta",
+   "name": "Samudragupta",
+   "startYear": 335,
+   "endYear": 375,
+   "region": "north",
+   "dynasty": "Gupta Empire",
+   "reign": "c. 335–375 CE",
+   "context": "Gupta emperor whose conquests are recorded in the Allahabad pillar inscription by Harishena.",
+   "sources": [
+    "thapar",
+    "sharma",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Digvijaya campaigns across northern and southern India; campaign against the Kushanas and the northwest.",
+   "administration": "Gupta administrative system; issued gold coinage commemorating his conquests.",
+   "culture": "Patron of Sanskrit literature and the arts; known in tradition as a veena player.",
+   "achievements": [
+    "Expanded the Gupta Empire",
+    "Recorded in the Allahabad pillar inscription",
+    "Patronised poetry and music"
+   ],
+   "tags": [
+    "ancient",
+    "gupta"
+   ]
+  },
+  {
+   "id": "ruler-chandragupta-2",
+   "name": "Chandragupta II (Vikramaditya)",
+   "startYear": 375,
+   "endYear": 415,
+   "region": "north",
+   "dynasty": "Gupta Empire",
+   "reign": "c. 375–415 CE",
+   "context": "Gupta emperor associated with the classical age, the Navaratna poets and the conquest of the Sakas of Ujjain.",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns against the Western Kshatrapas (Shakas) and annexation of western India.",
+   "culture": "Patron of Kalidasa and the arts; the Udayagiri cave inscriptions and the standard Vijaya coin types.",
+   "achievements": [
+    "Annexed the Saka territories",
+    "Presided over a cultural golden age"
+   ],
+   "tags": [
+    "ancient",
+    "gupta"
+   ]
+  },
+  {
+   "id": "ruler-rajaraja-chola",
+   "name": "Rajaraja Chola I",
+   "startYear": 985,
+   "endYear": 1014,
+   "region": "south",
+   "dynasty": "Chola Dynasty",
+   "reign": "985–1014 CE",
+   "context": "Chola emperor who built the Brihadeeswarar temple at Thanjavur and established Chola naval and temple administration.",
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns in Kerala, Sri Lanka and the Maldives; consolidation of the Kaveri delta.",
+   "administration": "Land survey and revenue assessment; temple-centred administration recorded in inscriptions.",
+   "culture": "Built the Brihadeeswarar temple (UNESCO 'Great Living Chola Temples'); patron of Tamil literature.",
+   "achievements": [
+    "Built the Brihadeeswarar temple",
+    "Established Chola naval power",
+    "Expanded the Chola empire"
+   ],
+   "tags": [
+    "early-medieval",
+    "chola"
+   ]
+  },
+  {
+   "id": "ruler-rajendra-chola",
+   "name": "Rajendra Chola I",
+   "startYear": 1014,
+   "endYear": 1044,
+   "region": "south",
+   "dynasty": "Chola Dynasty",
+   "reign": "1014–1044 CE",
+   "context": "Chola emperor who took the Gangaikonda Cholapuram title and led the naval expedition against Srivijaya.",
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns to the Ganga, Sri Lanka and the Srivijaya expedition (c. 1025).",
+   "administration": "Continued Chola administration; built the Gangaikonda Cholapuram capital and temple.",
+   "achievements": [
+    "Extended Chola power overseas",
+    "Built Gangaikonda Cholapuram"
+   ],
+   "tags": [
+    "early-medieval",
+    "chola"
+   ]
+  },
+  {
+   "id": "ruler-krishnadevaraya",
+   "name": "Krishnadevaraya",
+   "startYear": 1509,
+   "endYear": 1529,
+   "region": "south",
+   "dynasty": "Vijayanagara Empire",
+   "reign": "1509–1529",
+   "context": "Vijayanagara emperor under whom Hampi flourished; patron of Telugu and Sanskrit literature and author of Amuktamalyada.",
+   "sources": [
+    "vijayanagara",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Victories against the Adil Shahi and Gajapati kingdoms; the Battle of Raichur (1520).",
+   "administration": "Centralised administration and patronage of temples; described by foreign travellers.",
+   "culture": "Patron of the Ashtadiggajas poets; wrote Amuktamalyada.",
+   "achievements": [
+    "Peak of Vijayanagara power",
+    "Patron of Telugu literature"
+   ],
+   "tags": [
+    "medieval",
+    "vijayanagara"
+   ]
+  },
+  {
+   "id": "ruler-babur",
+   "name": "Babur",
+   "startYear": 1526,
+   "endYear": 1530,
+   "region": "north",
+   "dynasty": "Mughal Empire",
+   "reign": "1526–1530",
+   "context": "Founder of the Mughal Empire, a Timurid prince from Ferghana who won the First Battle of Panipat and wrote the Baburnama.",
+   "sources": [
+    "chandra",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Victories at Panipat (1526), Khanwa (1527) and Ghaghra (1529).",
+   "administration": "Introduced gunpowder tactics and the tulughma flanking system; laid the foundations of Mughal rule.",
+   "culture": "Author of the Baburnama, a memoir in Chaghatai Turkish.",
+   "achievements": [
+    "Founded the Mughal Empire",
+    "Won the First Battle of Panipat"
+   ],
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "ruler-akbar",
+   "name": "Akbar",
+   "startYear": 1556,
+   "endYear": 1605,
+   "region": "north",
+   "dynasty": "Mughal Empire",
+   "reign": "1556–1605",
+   "context": "Mughal emperor who consolidated the empire through Rajput alliances, religious tolerance and administrative reform.",
+   "sources": [
+    "chandra",
+    "sarkar",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns against the Sur, Rajputs, Gujarat, Bengal and the Deccan; the Second Battle of Panipat (1556).",
+   "administration": "Mansabdari system, zabt and dahsala revenue systems, and the policy of sulh-i-kul (peace with all).",
+   "diplomacy": "Marriage alliances with Rajput houses; diplomatic contact with the Portuguese and others.",
+   "culture": "Patron of the Naqshbandi and Ibadat Khana debates; Din-i Ilahi; translation bureau (Maktab Khana).",
+   "achievements": [
+    "Consolidated the Mughal Empire",
+    "Instituted the mansabdari system",
+    "Promoted religious tolerance and cultural synthesis"
+   ],
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "ruler-shah-jahan",
+   "name": "Shah Jahan",
+   "startYear": 1628,
+   "endYear": 1658,
+   "region": "north",
+   "dynasty": "Mughal Empire",
+   "reign": "1628–1658",
+   "context": "Mughal emperor who built the Taj Mahal and the Red Fort at Delhi; his reign marked the apex of Mughal architecture.",
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns in the Deccan and against the Safavids and Central Asian khanates.",
+   "culture": "Built the Taj Mahal, the Red Fort, the Jama Masjid and the Peacock Throne.",
+   "achievements": [
+    "Built the Taj Mahal",
+    "Presided over the zenith of Mughal architecture"
+   ],
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "ruler-aurangzeb",
+   "name": "Aurangzeb",
+   "startYear": 1658,
+   "endYear": 1707,
+   "region": "north",
+   "dynasty": "Mughal Empire",
+   "reign": "1658–1707",
+   "context": "Mughal emperor who expanded the empire to its greatest extent, at enormous political and fiscal cost.",
+   "sources": [
+    "sarkar",
+    "chandra",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Deccan campaigns, the Mughal-Maratha wars and campaigns against the Rajputs and the Sikhs.",
+   "administration": "Strict revenue administration and a more orthodox religious policy; reimposed the jizya.",
+   "culture": "Patron of some architecture (Bibi ka Maqbara, Moti Masjid); his reign is debated for its cultural policies.",
+   "achievements": [
+    "Expanded the Mughal Empire to its largest extent"
+   ],
+   "debates": [
+    "Interpretations of his religious policy differ sharply among historians."
+   ],
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "ruler-shivaji",
+   "name": "Shivaji Maharaj",
+   "startYear": 1674,
+   "endYear": 1680,
+   "region": "west",
+   "dynasty": "Maratha Kingdom",
+   "reign": "1674–1680",
+   "context": "Founder of the Maratha kingdom, crowned Chhatrapati in 1674; pioneered mobile warfare and a fort-based administration.",
+   "sources": [
+    "maratha",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Ganimi kava (guerrilla tactics), the capture of Sinhagad, and campaigns against the Mughals and Adil Shahi.",
+   "administration": "Ashta Pradhan council; revenue systems and forts-based administration; the Rajavyavaharakosha lexicon.",
+   "diplomacy": "Diplomatic relations with the English, Portuguese and the Mughals; the 1665 Treaty of Purandar.",
+   "culture": "Patron of Marathi and Sanskrit; promoted the use of Marathi in administration.",
+   "achievements": [
+    "Founded the Maratha kingdom",
+    "Developed mobile warfare and fort administration"
+   ],
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "ruler-bajirao-1",
+   "name": "Bajirao I (Peshwa)",
+   "startYear": 1720,
+   "endYear": 1740,
+   "region": "west",
+   "dynasty": "Maratha Confederacy",
+   "reign": "1720–1740",
+   "context": "The greatest of the Peshwas, who transformed the Maratha state into a pan-Indian power through rapid campaigns.",
+   "sources": [
+    "maratha",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns to Malwa, Gujarat, Bundelkhand and the Deccan; Palkhed (1728) and Bhopal (1738).",
+   "administration": "Strengthened Peshwa authority and revenue administration.",
+   "achievements": [
+    "Expanded Maratha power across central and northern India"
+   ],
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "ruler-tipu-sultan",
+   "name": "Tipu Sultan",
+   "startYear": 1782,
+   "endYear": 1799,
+   "region": "south",
+   "dynasty": "Kingdom of Mysore",
+   "reign": "1782–1799",
+   "context": "Ruler of Mysore, known for military modernisation, rocket artillery and resistance to the British.",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Second and Third Anglo-Mysore Wars; victory at Pollilur (1780); died at Srirangapatna (1799).",
+   "administration": "Revenue reforms, irrigation projects and state trading; promoted sericulture and shipbuilding.",
+   "diplomacy": "Sought French and Ottoman alliances against the British.",
+   "culture": "Promoted science and technology; said to have been a patron of the arts.",
+   "achievements": [
+    "Modernised Mysore's military",
+    "Resisted British expansion until 1799"
+   ],
+   "debates": [
+    "Historical assessments of his religious policies are contested in modern scholarship."
+   ],
+   "tags": [
+    "early-modern",
+    "mysore"
+   ]
+  },
+  {
+   "id": "ruler-ranjit-singh",
+   "name": "Maharaja Ranjit Singh",
+   "startYear": 1799,
+   "endYear": 1839,
+   "region": "north",
+   "dynasty": "Sikh Empire",
+   "reign": "1799–1839",
+   "context": "Founder of the Sikh Empire, who unified the Sikh misls and built a modern army and administration in the Punjab.",
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Campaigns against the Afghans, the Sikh misls and neighbouring states; modernised the Khalsa army with French officers.",
+   "administration": "Centralised revenue administration, religious tolerance and a court at Lahore.",
+   "culture": "Patron of the Golden Temple's gilding; patron of the arts.",
+   "achievements": [
+    "Unified the Punjab",
+    "Built a modern army",
+    "Established religious tolerance in the Sikh Empire"
+   ],
+   "tags": [
+    "early-modern",
+    "sikh"
+   ]
+  },
+  {
+   "id": "ruler-sher-shah",
+   "name": "Sher Shah Suri",
+   "startYear": 1540,
+   "endYear": 1545,
+   "region": "north",
+   "dynasty": "Sur Dynasty",
+   "reign": "1540–1545",
+   "context": "Afghan ruler who defeated Humayun and introduced administrative reforms that the Mughals later adopted.",
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Victories at Chausa (1539) and Kannauj (1540); campaigns in Bengal and Rajasthan.",
+   "administration": "Land revenue system (zabt), the rupiya coin, sarais and the Grand Trunk Road improvements.",
+   "achievements": [
+    "Introduced durable revenue and currency reforms",
+    "Built infrastructure such as the Grand Trunk Road"
+   ],
+   "tags": [
+    "early-modern",
+    "sur"
+   ]
+  },
+  {
+   "id": "ruler-iltutmish",
+   "name": "Iltutmish",
+   "startYear": 1211,
+   "endYear": 1236,
+   "region": "north",
+   "dynasty": "Mamluk (Slave) Dynasty",
+   "reign": "1211–1236",
+   "context": "Delhi Sultan who consolidated the Sultanate, introduced the silver tanka and bronze jital, and completed the Qutb Minar.",
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Repelled Mongol incursions and expanded the Sultanate in northern India.",
+   "administration": "Iqta system and a professional bureaucracy; introduced a standardised coinage.",
+   "culture": "Patron of the Qutb Minar and Indo-Islamic architecture.",
+   "achievements": [
+    "Consolidated the Delhi Sultanate",
+    "Introduced the tanka coinage"
+   ],
+   "tags": [
+    "medieval",
+    "sultanate"
+   ]
+  },
+  {
+   "id": "ruler-alauddin-khalji",
+   "name": "Alauddin Khalji",
+   "startYear": 1296,
+   "endYear": 1316,
+   "region": "north",
+   "dynasty": "Khalji Dynasty",
+   "reign": "1296–1316",
+   "context": "Delhi Sultan who repelled the Mongols, introduced market reforms and extended Sultanate power into the Deccan.",
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "military": "Victories at Kili (1299), Ravi (1299), Amroha (1305); Deccan campaigns under Malik Kafur.",
+   "administration": "Market control and price regulation, land revenue reforms and a large standing army.",
+   "achievements": [
+    "Repelled Mongol invasions",
+    "Extended the Sultanate into the Deccan",
+    "Introduced market reforms"
+   ],
+   "tags": [
+    "medieval",
+    "sultanate"
+   ]
+  }
+ ]
+}

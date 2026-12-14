@@ -1,0 +1,2174 @@
+{
+ "meta": {
+  "id": "operations",
+  "title": "Indian military, naval, air and security operations",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Publicly documented operations of the Indian armed forces and security organisations, with services, theatre, objectives, outcomes and sources. Entries are limited to safely published historical and official information."
+ },
+ "records": [
+  {
+   "id": "op-polo",
+   "name": "Operation Polo",
+   "officialName": "Operation Polo",
+   "startYear": 1948,
+   "endYear": 1948,
+   "region": "south",
+   "context": "The Indian Army's action that integrated the princely state of Hyderabad into the Indian Union (13–18 September 1948).",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Hyderabad, Deccan",
+   "sources": [
+    "modHistory",
+    "indianArmy",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Hyderabad",
+    "lat": 17.385,
+    "lng": 78.4867,
+    "modern": "Telangana, India"
+   },
+   "duration": "13–18 September 1948",
+   "objectives": [
+    "Integrate Hyderabad into the Indian Union",
+    "Restore order amid Razakar violence"
+   ],
+   "overview": "A short military operation following the breakdown of negotiations with the Nizam and reports of cross-border raids by Razakar militias.",
+   "outcome": "Hyderabad acceded to India; the Nizam's rule ended.",
+   "strategicConsequences": "Completed the integration of the largest princely state and removed a major internal security challenge.",
+   "controversies": [
+    "Civilian casualties and the conduct of the operation have been debated in later scholarship."
+   ],
+   "tags": [
+    "integration",
+    "army"
+   ]
+  },
+  {
+   "id": "op-vijay-1961",
+   "name": "Operation Vijay (Goa)",
+   "officialName": "Operation Vijay (Goa)",
+   "startYear": 1961,
+   "endYear": 1961,
+   "region": "west",
+   "context": "The Indian armed forces' liberation of Goa, Daman and Diu from Portuguese rule in December 1961.",
+   "services": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Goa, Daman and Diu",
+   "sources": [
+    "modHistory",
+    "indianNavy",
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Goa",
+    "lat": 15.49,
+    "lng": 73.83,
+    "modern": "Goa, India"
+   },
+   "duration": "17–19 December 1961",
+   "objectives": [
+    "Liberate Portuguese-held territories",
+    "End Portuguese colonial rule in India"
+   ],
+   "overview": "A combined tri-service operation following the collapse of diplomacy after Portugal refused to negotiate decolonisation.",
+   "outcome": "Goa, Daman and Diu integrated into India as a Union Territory (statehood for Goa in 1987).",
+   "strategicConsequences": "Ended the last European colonial presence on the Indian mainland.",
+   "tags": [
+    "integration",
+    "tri-service"
+   ]
+  },
+  {
+   "id": "op-vijay-1999",
+   "name": "Operation Vijay (Kargil)",
+   "officialName": "Operation Vijay (Kargil)",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "north",
+   "context": "The Indian military operation to evict Pakistani intruders from positions on the Indian side of the Line of Control in Kargil (May–July 1999).",
+   "services": [
+    "Indian Army",
+    "Indian Air Force"
+   ],
+   "theatre": "Kargil, Ladakh",
+   "sources": [
+    "modHistory",
+    "indianArmy",
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kargil",
+    "lat": 34.56,
+    "lng": 76.13,
+    "modern": "Ladakh, India"
+   },
+   "duration": "May–July 1999",
+   "objectives": [
+    "Clear infiltrated positions on the Indian side of the LoC",
+    "Restore the status quo ante"
+   ],
+   "overview": "A limited conflict fought in high-altitude terrain; the Indian Army recaptured key heights such as Tololing and Tiger Hill with air support.",
+   "outcome": "Indian forces regained the occupied heights; the conflict ended in July 1999.",
+   "strategicConsequences": "Reaffirmed the Line of Control as the effective border; significant diplomatic and defence lessons.",
+   "tags": [
+    "kargil",
+    "army",
+    "air-force"
+   ]
+  },
+  {
+   "id": "op-safed-sagar",
+   "name": "Operation Safed Sagar",
+   "officialName": "Operation Safed Sagar",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "north",
+   "context": "The Indian Air Force's air campaign during the Kargil conflict (1999).",
+   "services": [
+    "Indian Air Force"
+   ],
+   "theatre": "Kargil and Drass sectors",
+   "sources": [
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kargil sector",
+    "lat": 34.56,
+    "lng": 76.13,
+    "modern": "Ladakh, India"
+   },
+   "duration": "May–July 1999",
+   "objectives": [
+    "Provide close air support to ground forces",
+    "Strike intruder positions at high altitude"
+   ],
+   "overview": "The IAF's first major combat air operation in a high-altitude theatre, conducted with restrictions on crossing the LoC.",
+   "outcome": "Air power supported the successful ground operation.",
+   "tags": [
+    "kargil",
+    "air-force"
+   ]
+  },
+  {
+   "id": "op-meghdoot",
+   "name": "Operation Meghdoot",
+   "officialName": "Operation Meghdoot",
+   "startYear": 1984,
+   "endYear": 1984,
+   "region": "north",
+   "context": "India's pre-emptive deployment to the Siachen Glacier in April 1984, establishing control of the Saltoro Ridge.",
+   "services": [
+    "Indian Army",
+    "Indian Air Force"
+   ],
+   "theatre": "Siachen Glacier, Ladakh",
+   "sources": [
+    "indianArmy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Siachen Glacier",
+    "lat": 35.42,
+    "lng": 77.1,
+    "modern": "Ladakh, India"
+   },
+   "duration": "From April 1984",
+   "objectives": [
+    "Pre-empt Pakistani occupation of the Saltoro heights",
+    "Secure the glaciated frontier"
+   ],
+   "overview": "Air-land operation that airlifted troops to the highest battlefield in the world.",
+   "outcome": "India maintains control of the Siachen Glacier and Saltoro Ridge; the dispute remains unresolved.",
+   "strategicConsequences": "A long-term deployment that has defined the northern frontier.",
+   "tags": [
+    "siachen",
+    "high-altitude"
+   ]
+  },
+  {
+   "id": "op-rajiv",
+   "name": "Operation Rajiv",
+   "officialName": "Operation Rajiv",
+   "startYear": 1987,
+   "endYear": 1987,
+   "region": "north",
+   "context": "The Indian Army's capture of the Bana Post on the Saltoro Ridge during the Siachen conflict.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Siachen / Saltoro Ridge",
+   "sources": [
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Bana Post, Saltoro",
+    "lat": 35.55,
+    "lng": 77.0,
+    "modern": "Ladakh, India"
+   },
+   "duration": "June 1987",
+   "objectives": [
+    "Capture the strategic high point of the Nasha–Bana ridge"
+   ],
+   "overview": "A high-altitude assault in extreme weather conditions, named after Major Rajiv Singh.",
+   "outcome": "Bana Post captured and held.",
+   "tags": [
+    "siachen",
+    "high-altitude"
+   ]
+  },
+  {
+   "id": "op-pawan",
+   "name": "Operation Pawan",
+   "officialName": "Operation Pawan",
+   "startYear": 1987,
+   "endYear": 1990,
+   "region": "overseas",
+   "context": "The Indian Peace Keeping Force (IPKF) deployment in Sri Lanka under the India–Sri Lanka Accord (1987–1990).",
+   "services": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Northern and Eastern Sri Lanka",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Jaffna, Sri Lanka",
+    "lat": 9.66,
+    "lng": 80.02,
+    "modern": "Sri Lanka"
+   },
+   "duration": "July 1987 – March 1990",
+   "objectives": [
+    "Implement the India–Sri Lanka Accord",
+    "Disarm the LTTE and other militant groups"
+   ],
+   "overview": "A large deployment that became drawn into counter-insurgency operations against the LTTE.",
+   "outcome": "The IPKF withdrew in 1990 without achieving durable disarmament.",
+   "strategicConsequences": "Costly intervention that influenced India's later policy on foreign deployments.",
+   "controversies": [
+    "Conduct, casualties and the political decision to intervene remain widely debated."
+   ],
+   "tags": [
+    "peacekeeping",
+    "sri-lanka"
+   ]
+  },
+  {
+   "id": "op-cactus",
+   "name": "Operation Cactus",
+   "officialName": "Operation Cactus",
+   "startYear": 1988,
+   "endYear": 1988,
+   "region": "overseas",
+   "context": "The Indian military intervention in the Maldives at the request of the Maldivian government to defeat a coup attempt (November 1988).",
+   "services": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Maldives",
+   "sources": [
+    "indianArmy",
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Malé, Maldives",
+    "lat": 4.17,
+    "lng": 73.5,
+    "modern": "Maldives"
+   },
+   "duration": "3–4 November 1988",
+   "objectives": [
+    "Defeat the coup attempt",
+    "Restore the elected government"
+   ],
+   "overview": "A rapid airborne deployment (44th Parachute Brigade) that secured Malé and ended the coup.",
+   "outcome": "Coup defeated; the government restored.",
+   "strategicConsequences": "Demonstrated India's rapid-response capability in the Indian Ocean neighbourhood.",
+   "tags": [
+    "neighbourhood",
+    "rapid-response"
+   ]
+  },
+  {
+   "id": "op-poomalai",
+   "name": "Operation Poomalai",
+   "officialName": "Operation Poomalai",
+   "startYear": 1987,
+   "endYear": 1987,
+   "region": "overseas",
+   "context": "The Indian Air Force's aerial supply mission to Jaffna in June 1987, providing relief to Tamil civilians during the Sri Lankan civil war.",
+   "services": [
+    "Indian Air Force"
+   ],
+   "theatre": "Jaffna, Sri Lanka",
+   "sources": [
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Jaffna",
+    "lat": 9.66,
+    "lng": 80.02,
+    "modern": "Sri Lanka"
+   },
+   "duration": "4 June 1987",
+   "objectives": [
+    "Provide humanitarian supplies to Jaffna"
+   ],
+   "overview": "Five An-32 aircraft dropped supplies over Jaffna, demonstrating India's concern for the Tamil population.",
+   "outcome": "Supplies delivered; the mission signalled Indian intent before the 1987 Accord.",
+   "tags": [
+    "humanitarian",
+    "sri-lanka"
+   ]
+  },
+  {
+   "id": "op-blue-star",
+   "name": "Operation Blue Star",
+   "officialName": "Operation Blue Star",
+   "startYear": 1984,
+   "endYear": 1984,
+   "region": "north",
+   "context": "The Indian Army's operation to remove armed militants from the Golden Temple complex at Amritsar in June 1984.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Amritsar, Punjab",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Golden Temple, Amritsar",
+    "lat": 31.62,
+    "lng": 74.88,
+    "modern": "Punjab, India"
+   },
+   "duration": "1–8 June 1984",
+   "objectives": [
+    "Remove armed militants from the Harmandir Sahib complex"
+   ],
+   "overview": "A contested operation that caused significant casualties and damage to the complex, with deep and lasting political consequences.",
+   "outcome": "Militants were removed; the operation remains highly controversial.",
+   "controversies": [
+    "Civilian casualties, the timing and the political context are strongly disputed and widely criticised."
+   ],
+   "tags": [
+    "counter-terrorism",
+    "punjab"
+   ]
+  },
+  {
+   "id": "op-black-thunder",
+   "name": "Operation Black Thunder",
+   "officialName": "Operation Black Thunder",
+   "startYear": 1988,
+   "endYear": 1988,
+   "region": "north",
+   "context": "The 1988 Indian security operation to clear armed militants from the Golden Temple complex without large-scale military assault.",
+   "services": [
+    "Indian Army",
+    "Punjab Police",
+    "Paramilitary forces"
+   ],
+   "theatre": "Amritsar, Punjab",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Golden Temple, Amritsar",
+    "lat": 31.62,
+    "lng": 74.88,
+    "modern": "Punjab, India"
+   },
+   "duration": "May 1988",
+   "objectives": [
+    "Clear militants from the temple complex",
+    "Minimise damage through a siege-and-negotiation approach"
+   ],
+   "overview": "A more calibrated operation using cordon-and-siege methods, contrasted with 1984.",
+   "outcome": "Militants surrendered or were removed with far less damage to the complex.",
+   "tags": [
+    "counter-terrorism",
+    "punjab"
+   ]
+  },
+  {
+   "id": "op-clean-up",
+   "name": "Operation Clean-up",
+   "officialName": "Operation Clean-up",
+   "startYear": 1992,
+   "endYear": 1992,
+   "region": "central",
+   "context": "The large-scale security operation in the aftermath of the Babri Masjid demolition (December 1992) to restore order and investigate the events.",
+   "services": [
+    "Paramilitary forces",
+    "State police"
+   ],
+   "theatre": "Ayodhya, Uttar Pradesh",
+   "sources": [
+    "nai",
+    "modHistory"
+   ],
+   "status": "scholarly-debate",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Ayodhya",
+    "lat": 26.8,
+    "lng": 82.2,
+    "modern": "Uttar Pradesh, India"
+   },
+   "duration": "December 1992",
+   "objectives": [
+    "Restore public order",
+    "Secure the site and investigate incidents"
+   ],
+   "overview": "Security response following the demolition, with state and central forces deployed.",
+   "outcome": "Order restored; the legal and political aftermath continued for decades.",
+   "certainty": "interpretation",
+   "tags": [
+    "internal-security"
+   ]
+  },
+  {
+   "id": "op-rhino",
+   "name": "Operation Rhino",
+   "officialName": "Operation Rhino",
+   "startYear": 1990,
+   "endYear": 2000,
+   "region": "northeast",
+   "context": "The Indian Army's long-running counter-insurgency deployment in Assam against ULFA and other groups.",
+   "services": [
+    "Indian Army",
+    "Assam Rifles",
+    "Paramilitary forces"
+   ],
+   "theatre": "Assam and the Northeast",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Assam",
+    "lat": 26.2,
+    "lng": 92.9,
+    "modern": "Assam, India"
+   },
+   "duration": "1990s",
+   "objectives": [
+    "Counter militancy in Assam",
+    "Support civil administration"
+   ],
+   "overview": "Part of the broader security framework in the Northeast, alongside the Armed Forces (Special Powers) Act.",
+   "outcome": "Militancy declined over the decade through a combination of security and political measures.",
+   "controversies": [
+    "Human-rights implications of AFSPA and allegations of excesses are widely debated."
+   ],
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-bajrang",
+   "name": "Operation Bajrang",
+   "officialName": "Operation Bajrang",
+   "startYear": 1990,
+   "endYear": 1991,
+   "region": "northeast",
+   "context": "The Indian Army's counter-insurgency operation against ULFA in Assam (1990–91), a precursor to Operation Rhino.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Assam",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Assam",
+    "lat": 26.2,
+    "lng": 92.9,
+    "modern": "Assam, India"
+   },
+   "duration": "1990–1991",
+   "objectives": [
+    "Suppress ULFA militancy",
+    "Restore civil administration"
+   ],
+   "overview": "A major early counter-insurgency deployment in Assam.",
+   "outcome": "Reduced militant activity temporarily; the insurgency persisted into the 1990s.",
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-steeplechase",
+   "name": "Operation Steeplechase",
+   "officialName": "Operation Steeplechase",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "east",
+   "context": "The Indian Army's counter-insurgency operation against the Naxalite movement in West Bengal in 1971.",
+   "services": [
+    "Indian Army",
+    "State police"
+   ],
+   "theatre": "West Bengal",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "West Bengal",
+    "lat": 22.57,
+    "lng": 88.36,
+    "modern": "West Bengal, India"
+   },
+   "duration": "July 1971",
+   "objectives": [
+    "Contain the Naxalite uprising"
+   ],
+   "overview": "A joint military-police operation in the Naxalbari–Kolkata region during the political upheaval of 1971.",
+   "outcome": "The movement was suppressed with significant casualties and human-rights controversies.",
+   "controversies": [
+    "Widely criticised for custodial deaths and excesses."
+   ],
+   "tags": [
+    "counter-insurgency",
+    "bengal"
+   ]
+  },
+  {
+   "id": "op-viraat",
+   "name": "Operation Viraat",
+   "officialName": "Operation Viraat",
+   "startYear": 1988,
+   "endYear": 1988,
+   "region": "northeast",
+   "context": "The Indian Army's operation against insurgent groups in the Barak Valley and surrounding areas of Assam in 1988.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Assam (Barak Valley)",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Barak Valley, Assam",
+    "lat": 24.8,
+    "lng": 92.8,
+    "modern": "Assam, India"
+   },
+   "duration": "1988",
+   "objectives": [
+    "Counter-insurgency in the Barak Valley"
+   ],
+   "overview": "A short, large-scale cordon-and-search operation.",
+   "outcome": "Limited long-term effect on militancy.",
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-liberation",
+   "name": "Operation Liberation (Sri Lanka)",
+   "officialName": "Operation Liberation (Sri Lanka)",
+   "startYear": 1987,
+   "endYear": 1987,
+   "region": "overseas",
+   "context": "The Indian Peace Keeping Force's initial operation to secure Jaffna from the LTTE in October 1987.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Jaffna, Sri Lanka",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Jaffna",
+    "lat": 9.66,
+    "lng": 80.02,
+    "modern": "Sri Lanka"
+   },
+   "duration": "October 1987",
+   "objectives": [
+    "Secure Jaffna and disarm the LTTE"
+   ],
+   "overview": "The first phase of the IPKF's combat involvement in Sri Lanka.",
+   "outcome": "Jaffna was secured but the LTTE withdrew and continued guerrilla resistance.",
+   "tags": [
+    "peacekeeping",
+    "sri-lanka"
+   ]
+  },
+  {
+   "id": "op-falcon",
+   "name": "Operation Falcon",
+   "officialName": "Operation Falcon",
+   "startYear": 1986,
+   "endYear": 1986,
+   "region": "northeast",
+   "context": "The Indian Army's operation against Mizo insurgents in the Lushai Hills area in 1986.",
+   "services": [
+    "Indian Army",
+    "Assam Rifles"
+   ],
+   "theatre": "Mizoram",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Mizoram",
+    "lat": 23.7,
+    "lng": 92.7,
+    "modern": "Mizoram, India"
+   },
+   "duration": "1986",
+   "objectives": [
+    "Counter-insurgency in Mizoram"
+   ],
+   "overview": "Part of the security effort that preceded the 1986 Mizo Accord.",
+   "outcome": "Contributed to conditions for the Mizo Accord (1986).",
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-sunrise",
+   "name": "Operation Sunrise",
+   "officialName": "Operation Sunrise",
+   "startYear": 1994,
+   "endYear": 1994,
+   "region": "northeast",
+   "context": "The Indian Army's counter-insurgency operation in Arunachal Pradesh and adjacent areas against NSCN(K) and other groups.",
+   "services": [
+    "Indian Army",
+    "Assam Rifles"
+   ],
+   "theatre": "Arunachal Pradesh",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Arunachal Pradesh",
+    "lat": 27.5,
+    "lng": 94.0,
+    "modern": "Arunachal Pradesh, India"
+   },
+   "duration": "1994",
+   "objectives": [
+    "Counter-insurgency in the eastern Himalayas"
+   ],
+   "overview": "A limited operation targeting militant camps near the Myanmar border.",
+   "outcome": "Temporary disruption of militant activity.",
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-hifazat",
+   "name": "Operation Hifazat",
+   "officialName": "Operation Hifazat",
+   "startYear": 1992,
+   "endYear": 1992,
+   "region": "east",
+   "context": "The security operation following communal violence in the wake of the Babri Masjid demolition, including in eastern India.",
+   "services": [
+    "Paramilitary forces",
+    "State police"
+   ],
+   "theatre": "Eastern India",
+   "sources": [
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Bihar / West Bengal",
+    "lat": 24.0,
+    "lng": 87.0,
+    "modern": "India"
+   },
+   "duration": "December 1992",
+   "objectives": [
+    "Restore communal peace"
+   ],
+   "overview": "Central paramilitary deployment to contain communal riots.",
+   "outcome": "Violence contained after several days.",
+   "tags": [
+    "internal-security"
+   ]
+  },
+  {
+   "id": "op-anantyay",
+   "name": "Operation Anantyay",
+   "officialName": "Operation Anantyay",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "west",
+   "context": "The Indian Navy's operation to provide security and surveillance off the Gujarat coast during the Kargil period.",
+   "services": [
+    "Indian Navy",
+    "Indian Coast Guard"
+   ],
+   "theatre": "Arabian Sea, Gujarat coast",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Gujarat coast",
+    "lat": 21.0,
+    "lng": 70.0,
+    "modern": "Gujarat, India"
+   },
+   "duration": "1999",
+   "objectives": [
+    "Maritime surveillance and coastal security"
+   ],
+   "overview": "A naval security posture during heightened Indo-Pak tensions.",
+   "outcome": "Coastal security maintained.",
+   "tags": [
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-tasha",
+   "name": "Operation Tasha",
+   "officialName": "Operation Tasha",
+   "startYear": 1991,
+   "endYear": 1991,
+   "region": "south",
+   "context": "The Indian Navy's maritime security and anti-smuggling operation in the Palk Bay and Gulf of Mannar.",
+   "services": [
+    "Indian Navy",
+    "Indian Coast Guard"
+   ],
+   "theatre": "Palk Bay / Gulf of Mannar",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Palk Bay",
+    "lat": 9.3,
+    "lng": 79.1,
+    "modern": "Tamil Nadu, India"
+   },
+   "duration": "1991",
+   "objectives": [
+    "Prevent smuggling and arms trafficking",
+    "Support stability in Sri Lanka"
+   ],
+   "overview": "A naval patrol operation coordinated with the Coast Guard.",
+   "outcome": "Reduced illicit maritime traffic in the region.",
+   "tags": [
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-tropic",
+   "name": "Operation Tropic",
+   "officialName": "Operation Tropic",
+   "startYear": 1991,
+   "endYear": 1991,
+   "region": "west",
+   "context": "The Indian Navy's maritime surveillance operation in the Arabian Sea during the Gulf War period.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Arabian Sea",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Arabian Sea",
+    "lat": 18.0,
+    "lng": 66.0,
+    "modern": "Arabian Sea"
+   },
+   "duration": "1990–1991",
+   "objectives": [
+    "Maritime surveillance and protection of sea lanes"
+   ],
+   "overview": "Naval patrols in support of regional security during the Gulf crisis.",
+   "outcome": "Sea-lane security maintained.",
+   "tags": [
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-cactus-1998",
+   "name": "Operation Cactus (1998)",
+   "officialName": "Operation Cactus (1998)",
+   "startYear": 1998,
+   "endYear": 1998,
+   "region": "west",
+   "context": "The Indian Coast Guard's anti-smuggling and security operation off the Gujarat coast.",
+   "services": [
+    "Indian Coast Guard"
+   ],
+   "theatre": "Gujarat coast",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Gujarat coast",
+    "lat": 20.9,
+    "lng": 70.4,
+    "modern": "Gujarat, India"
+   },
+   "duration": "1998",
+   "objectives": [
+    "Counter-smuggling and coastal surveillance"
+   ],
+   "overview": "A Coast Guard operation targeting illicit maritime activity.",
+   "outcome": "Seizures and deterrence of smuggling.",
+   "tags": [
+    "coast-guard",
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-sankat-mochan",
+   "name": "Operation Sankat Mochan",
+   "officialName": "Operation Sankat Mochan",
+   "startYear": 2016,
+   "endYear": 2016,
+   "region": "overseas",
+   "context": "India's evacuation of civilians from South Sudan in July 2016 amid the civil war.",
+   "services": [
+    "Indian Air Force",
+    "Ministry of External Affairs"
+   ],
+   "theatre": "Juba, South Sudan",
+   "sources": [
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Juba, South Sudan",
+    "lat": 4.85,
+    "lng": 31.58,
+    "modern": "South Sudan"
+   },
+   "duration": "July 2016",
+   "objectives": [
+    "Evacuate Indian nationals and others from a conflict zone"
+   ],
+   "overview": "Two C-17 aircraft and MEA teams evacuated several hundred people.",
+   "outcome": "Successful evacuation.",
+   "tags": [
+    "humanitarian",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "op-rahhat",
+   "name": "Operation Raahat",
+   "officialName": "Operation Raahat",
+   "startYear": 2015,
+   "endYear": 2015,
+   "region": "overseas",
+   "context": "India's evacuation of Indian and foreign nationals from Yemen during the civil war in 2015.",
+   "services": [
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Yemen (Aden, Sana'a, Hodeidah)",
+   "sources": [
+    "indianNavy",
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Aden, Yemen",
+    "lat": 12.8,
+    "lng": 45.0,
+    "modern": "Yemen"
+   },
+   "duration": "March–April 2015",
+   "objectives": [
+    "Evacuate Indian nationals and foreign citizens from Yemen"
+   ],
+   "overview": "INS Sumitra, Mumbai and Tarkash and IAF aircraft evacuated thousands of people, including nationals of other countries.",
+   "outcome": "Around 4,600+ Indians and 1,000+ foreign nationals evacuated.",
+   "strategicConsequences": "Widely noted as an example of India's growing evacuation capability.",
+   "tags": [
+    "humanitarian",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "op-ganga",
+   "name": "Operation Ganga",
+   "officialName": "Operation Ganga",
+   "startYear": 2022,
+   "endYear": 2022,
+   "region": "overseas",
+   "context": "India's evacuation of students and nationals from Ukraine after the Russian invasion in 2022.",
+   "services": [
+    "Indian Air Force",
+    "Ministry of External Affairs"
+   ],
+   "theatre": "Ukraine and neighbouring countries",
+   "sources": [
+    "modHistory",
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Ukraine / Romania / Poland / Slovakia / Hungary",
+    "lat": 49.0,
+    "lng": 31.0,
+    "modern": "Ukraine"
+   },
+   "duration": "February–March 2022",
+   "objectives": [
+    "Evacuate Indian nationals, especially students, from Ukraine"
+   ],
+   "overview": "Civilian charter flights and IAF aircraft brought back over 20,000 people through neighbouring countries.",
+   "outcome": "Large-scale evacuation completed.",
+   "tags": [
+    "humanitarian",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "op-devi-shakti",
+   "name": "Operation Devi Shakti",
+   "officialName": "Operation Devi Shakti",
+   "startYear": 2021,
+   "endYear": 2021,
+   "region": "overseas",
+   "context": "India's evacuation of nationals and Afghan Sikhs/Hindus from Afghanistan after the Taliban takeover in August 2021.",
+   "services": [
+    "Indian Air Force",
+    "Ministry of External Affairs"
+   ],
+   "theatre": "Kabul, Afghanistan",
+   "sources": [
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kabul",
+    "lat": 34.53,
+    "lng": 69.17,
+    "modern": "Afghanistan"
+   },
+   "duration": "August 2021",
+   "objectives": [
+    "Evacuate Indian nationals and Afghan minorities"
+   ],
+   "overview": "IAF aircraft evacuated several hundred people from Kabul.",
+   "outcome": "Evacuation completed safely.",
+   "tags": [
+    "humanitarian",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "op-kabru",
+   "name": "Operation Kabru",
+   "officialName": "Operation Kabru",
+   "startYear": 2003,
+   "endYear": 2003,
+   "region": "northeast",
+   "context": "The Indian Army's counter-insurgency operation in the Karbi Anglong and North Cachar Hills districts of Assam.",
+   "services": [
+    "Indian Army",
+    "Assam Rifles"
+   ],
+   "theatre": "Assam (Karbi Anglong)",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Karbi Anglong, Assam",
+    "lat": 25.9,
+    "lng": 93.4,
+    "modern": "Assam, India"
+   },
+   "duration": "2003",
+   "objectives": [
+    "Counter-insurgency in Karbi Anglong"
+   ],
+   "overview": "A targeted operation against militant groups in central Assam.",
+   "outcome": "Disruption of militant networks.",
+   "tags": [
+    "counter-insurgency",
+    "northeast"
+   ]
+  },
+  {
+   "id": "op-hifazat-2007",
+   "name": "Operation Hifazat",
+   "officialName": "Operation Hifazat",
+   "startYear": 2007,
+   "endYear": 2007,
+   "region": "east",
+   "context": "The Indian Army's flood relief operation in Assam and eastern India.",
+   "services": [
+    "Indian Army",
+    "NDRF"
+   ],
+   "theatre": "Assam and eastern India",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Assam",
+    "lat": 26.2,
+    "lng": 92.9,
+    "modern": "Assam, India"
+   },
+   "duration": "2007",
+   "objectives": [
+    "Provide flood relief and rescue"
+   ],
+   "overview": "Military assistance to civil authorities during severe flooding.",
+   "outcome": "Rescue and relief provided to affected populations.",
+   "tags": [
+    "disaster-response"
+   ]
+  },
+  {
+   "id": "op-madad",
+   "name": "Operation Madad",
+   "officialName": "Operation Madad",
+   "startYear": 2018,
+   "endYear": 2018,
+   "region": "south",
+   "context": "The Indian Navy's flood relief operation in Kerala during the 2018 floods.",
+   "services": [
+    "Indian Navy",
+    "Indian Coast Guard",
+    "NDRF"
+   ],
+   "theatre": "Kerala",
+   "sources": [
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kerala",
+    "lat": 10.0,
+    "lng": 76.3,
+    "modern": "Kerala, India"
+   },
+   "duration": "August 2018",
+   "objectives": [
+    "Rescue and relief during the Kerala floods"
+   ],
+   "overview": "Naval and Coast Guard teams, helicopters and landing craft were deployed for rescue and supply.",
+   "outcome": "Thousands rescued and relief materials distributed.",
+   "tags": [
+    "disaster-response"
+   ]
+  },
+  {
+   "id": "op-sahyog",
+   "name": "Operation Sahyog",
+   "officialName": "Operation Sahyog",
+   "startYear": 2018,
+   "endYear": 2018,
+   "region": "south",
+   "context": "The Indian Army's flood relief operation in Kerala (2018).",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Kerala",
+   "sources": [
+    "indianArmy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kerala",
+    "lat": 10.0,
+    "lng": 76.3,
+    "modern": "Kerala, India"
+   },
+   "duration": "August 2018",
+   "objectives": [
+    "Flood rescue and relief"
+   ],
+   "overview": "Army columns and engineering teams supported civilian relief efforts.",
+   "outcome": "Rescue and rehabilitation support rendered.",
+   "tags": [
+    "disaster-response"
+   ]
+  },
+  {
+   "id": "op-prahaar",
+   "name": "Operation Prahaar",
+   "officialName": "Operation Prahaar",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "west",
+   "context": "The Indian Army's artillery and ground operation in the Kargil sector, a component of the broader Kargil response.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Kargil, Ladakh",
+   "sources": [
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kargil sector",
+    "lat": 34.56,
+    "lng": 76.13,
+    "modern": "Ladakh, India"
+   },
+   "duration": "1999",
+   "objectives": [
+    "Support the Kargil operations with artillery and ground actions"
+   ],
+   "overview": "Part of the integrated Kargil response alongside Vijay and Safed Sagar.",
+   "outcome": "Supported the recapture of heights.",
+   "tags": [
+    "kargil",
+    "army"
+   ]
+  },
+  {
+   "id": "op-sudarshan",
+   "name": "Operation Sudarshan",
+   "officialName": "Operation Sudarshan",
+   "startYear": 2000,
+   "endYear": 2001,
+   "region": "north",
+   "context": "India's military mobilisation along the border with Pakistan following the attack on the Parliament in December 2001.",
+   "services": [
+    "Indian Army",
+    "Indian Air Force",
+    "Indian Navy"
+   ],
+   "theatre": "India–Pakistan border and coastline",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "mobilisation",
+   "location": {
+    "name": "India–Pakistan border",
+    "lat": 32.0,
+    "lng": 75.0,
+    "modern": "India/Pakistan border"
+   },
+   "duration": "December 2001 – October 2002",
+   "objectives": [
+    "Deterrence and border mobilisation after the Parliament attack"
+   ],
+   "overview": "A large-scale mobilisation (Operation Parakram) along the international border and Line of Control.",
+   "outcome": "Tensions de-escalated without full-scale war; the mobilisation's costs and lessons were widely reviewed.",
+   "tags": [
+    "mobilisation",
+    "border"
+   ]
+  },
+  {
+   "id": "op-parakram",
+   "name": "Operation Parakram",
+   "officialName": "Operation Parakram",
+   "startYear": 2001,
+   "endYear": 2002,
+   "region": "north",
+   "context": "The Indian military's full mobilisation along the Pakistan border after the 2001 Parliament attack.",
+   "services": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "theatre": "Western border / LoC / Arabian Sea",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "mobilisation",
+   "location": {
+    "name": "Western border",
+    "lat": 32.0,
+    "lng": 74.5,
+    "modern": "India/Pakistan border"
+   },
+   "duration": "December 2001 – October 2002",
+   "objectives": [
+    "Coercive diplomacy and deterrence"
+   ],
+   "overview": "The largest Indian military mobilisation since 1971, involving hundreds of thousands of troops.",
+   "outcome": "Standoff ended with a mutual de-escalation; strategic outcomes debated.",
+   "tags": [
+    "mobilisation"
+   ]
+  },
+  {
+   "id": "op-shatrujeet",
+   "name": "Operation Shatrujeet",
+   "officialName": "Operation Shatrujeet",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "north",
+   "context": "The Indian Army's operation to secure the high-altitude features around the Kargil–Drass sector.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Kargil, Drass, Batalik",
+   "sources": [
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Batalik sector",
+    "lat": 34.6,
+    "lng": 76.4,
+    "modern": "Ladakh, India"
+   },
+   "duration": "1999",
+   "objectives": [
+    "Recapture occupied heights"
+   ],
+   "overview": "Part of the ground operations during the Kargil conflict.",
+   "outcome": "Heights recaptured.",
+   "tags": [
+    "kargil"
+   ]
+  },
+  {
+   "id": "op-kargil-navy",
+   "name": "Operation Talwar",
+   "officialName": "Operation Talwar",
+   "startYear": 1999,
+   "endYear": 1999,
+   "region": "west",
+   "context": "The Indian Navy's deployment to the Arabian Sea during the Kargil conflict to deter Pakistani naval activity.",
+   "services": [
+    "Indian Navy",
+    "Indian Coast Guard"
+   ],
+   "theatre": "Arabian Sea",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Arabian Sea",
+    "lat": 21.0,
+    "lng": 66.0,
+    "modern": "Arabian Sea"
+   },
+   "duration": "1999",
+   "objectives": [
+    "Maritime deterrence and sea-control"
+   ],
+   "overview": "The Navy's Western Fleet deployed to exert pressure and protect sea routes.",
+   "outcome": "Maritime deterrence maintained.",
+   "tags": [
+    "kargil",
+    "maritime"
+   ]
+  },
+  {
+   "id": "op-vijay-1971",
+   "name": "Operation Vijay (1971)",
+   "officialName": "Operation Vijay (1971)",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "west",
+   "context": "The Indian Army's ground offensives during the 1971 Indo-Pakistani War on the western front.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Western front (Punjab, Rajasthan)",
+   "sources": [
+    "indianArmy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "campaign",
+   "location": {
+    "name": "Western front",
+    "lat": 31.0,
+    "lng": 74.0,
+    "modern": "India/Pakistan border"
+   },
+   "duration": "December 1971",
+   "objectives": [
+    "Offensive operations on the western front"
+   ],
+   "overview": "Part of the 1971 war, which was decided primarily on the eastern front.",
+   "outcome": "Limited territorial gains on the western front; the war ended with a ceasefire.",
+   "tags": [
+    "1971"
+   ]
+  },
+  {
+   "id": "op-trident",
+   "name": "Operation Trident",
+   "officialName": "Operation Trident",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "west",
+   "context": "The Indian Navy's missile-boat attack on Karachi harbour on 4 December 1971, India's first major naval offensive.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Arabian Sea, Karachi",
+   "sources": [
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Karachi",
+    "lat": 24.86,
+    "lng": 67.01,
+    "modern": "Pakistan"
+   },
+   "duration": "4 December 1971",
+   "objectives": [
+    "Strike Pakistani naval facilities at Karachi"
+   ],
+   "overview": "A successful night attack by missile boats; no Indian losses.",
+   "outcome": "Significant damage to Pakistani naval facilities; commemorated as Navy Day.",
+   "strategicConsequences": "Demonstrated Indian naval missile capability.",
+   "tags": [
+    "1971",
+    "navy"
+   ]
+  },
+  {
+   "id": "op-python",
+   "name": "Operation Python",
+   "officialName": "Operation Python",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "west",
+   "context": "The Indian Navy's follow-up missile attack on Karachi on 8 December 1971.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Arabian Sea, Karachi",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Karachi",
+    "lat": 24.86,
+    "lng": 67.01,
+    "modern": "Pakistan"
+   },
+   "duration": "8 December 1971",
+   "objectives": [
+    "Continue strikes on Karachi harbour"
+   ],
+   "overview": "A second successful missile-boat raid on Karachi.",
+   "outcome": "Further damage to Pakistani shipping and fuel storage.",
+   "tags": [
+    "1971",
+    "navy"
+   ]
+  },
+  {
+   "id": "op-wind",
+   "name": "Operation Wind",
+   "officialName": "Operation Wind",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "east",
+   "context": "The Indian Air Force's air operations in East Pakistan during the 1971 war.",
+   "services": [
+    "Indian Air Force"
+   ],
+   "theatre": "East Pakistan (Bangladesh)",
+   "sources": [
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "campaign",
+   "location": {
+    "name": "East Pakistan / Bangladesh",
+    "lat": 23.8,
+    "lng": 90.4,
+    "modern": "Bangladesh"
+   },
+   "duration": "December 1971",
+   "objectives": [
+    "Gain air superiority and support the advance into East Pakistan"
+   ],
+   "overview": "The IAF's campaign over East Pakistan, including strikes on airfields and close support.",
+   "outcome": "Air superiority achieved; supported the decisive ground campaign.",
+   "tags": [
+    "1971",
+    "air-force"
+   ]
+  },
+  {
+   "id": "op-sankalp",
+   "name": "Operation Sankalp",
+   "officialName": "Operation Sankalp",
+   "startYear": 2019,
+   "endYear": 2019,
+   "region": "overseas",
+   "context": "The Indian Navy's maritime security deployment in the Gulf of Oman and Strait of Hormuz after attacks on tankers in 2019.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Gulf of Oman / Strait of Hormuz",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Strait of Hormuz",
+    "lat": 26.6,
+    "lng": 56.5,
+    "modern": "Gulf of Oman"
+   },
+   "duration": "From June 2019",
+   "objectives": [
+    "Ensure the safety of Indian-flagged shipping and sea lanes"
+   ],
+   "overview": "Escort and patrol operations by Indian Navy warships in the Gulf region.",
+   "outcome": "Safety of merchant shipping enhanced.",
+   "tags": [
+    "maritime",
+    "indian-ocean"
+   ]
+  },
+  {
+   "id": "op-sagar",
+   "name": "Operation Sagar",
+   "officialName": "Operation Sagar",
+   "startYear": 2015,
+   "endYear": 2015,
+   "region": "overseas",
+   "context": "The Indian Navy's deployment for the safe evacuation of Indian nationals from Yemen (part of Operation Raahat).",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Gulf of Aden / Red Sea",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Gulf of Aden",
+    "lat": 12.5,
+    "lng": 45.0,
+    "modern": "Gulf of Aden"
+   },
+   "duration": "2015",
+   "objectives": [
+    "Support evacuation from Yemen"
+   ],
+   "overview": "Naval escort and evacuation support for Operation Raahat.",
+   "outcome": "Evacuations supported.",
+   "tags": [
+    "evacuation",
+    "navy"
+   ]
+  },
+  {
+   "id": "op-trishul",
+   "name": "Operation Trishul",
+   "officialName": "Operation Trishul",
+   "startYear": 2019,
+   "endYear": 2019,
+   "region": "overseas",
+   "context": "The Indian Navy's anti-piracy escort operation in the Gulf of Aden.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Gulf of Aden",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Gulf of Aden",
+    "lat": 12.5,
+    "lng": 46.0,
+    "modern": "Gulf of Aden"
+   },
+   "duration": "2019",
+   "objectives": [
+    "Escort merchant vessels and deter piracy"
+   ],
+   "overview": "A routine anti-piracy patrol and escort deployment.",
+   "outcome": "Merchant traffic protected.",
+   "tags": [
+    "maritime",
+    "anti-piracy"
+   ]
+  },
+  {
+   "id": "op-sankat-mochan-2",
+   "name": "Operation Sankat Mochan II",
+   "officialName": "Operation Sankat Mochan II",
+   "startYear": 2020,
+   "endYear": 2020,
+   "region": "south",
+   "context": "Indian Navy and MEA operations to assist Indian nationals during the COVID-19 pandemic (2020).",
+   "services": [
+    "Indian Navy",
+    "Ministry of External Affairs"
+   ],
+   "theatre": "Indian Ocean region",
+   "sources": [
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Indian Ocean",
+    "lat": 10.0,
+    "lng": 76.0,
+    "modern": "Indian Ocean"
+   },
+   "duration": "2020",
+   "objectives": [
+    "Repatriation and medical support during the pandemic"
+   ],
+   "overview": "Naval ships transported medical supplies and supported repatriation under the Vande Bharat framework.",
+   "outcome": "Medical logistics and repatriation supported.",
+   "tags": [
+    "covid",
+    "humanitarian"
+   ]
+  },
+  {
+   "id": "op-samudra-setu",
+   "name": "Operation Samudra Setu",
+   "officialName": "Operation Samudra Setu",
+   "startYear": 2020,
+   "endYear": 2020,
+   "region": "overseas",
+   "context": "The Indian Navy's repatriation of Indian nationals stranded abroad during the COVID-19 pandemic (2020).",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Indian Ocean, Gulf, Southeast Asia",
+   "sources": [
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Indian Ocean region",
+    "lat": 10.0,
+    "lng": 76.0,
+    "modern": "Indian Ocean"
+   },
+   "duration": "May–August 2020",
+   "objectives": [
+    "Repatriate Indian nationals by sea"
+   ],
+   "overview": "Naval ships brought back thousands of stranded Indians from the Gulf and Southeast Asia.",
+   "outcome": "Large-scale repatriation completed.",
+   "tags": [
+    "covid",
+    "humanitarian",
+    "repatriation"
+   ]
+  },
+  {
+   "id": "op-devi-shakti-2",
+   "name": "Operation Samudra Setu II",
+   "officialName": "Operation Samudra Setu II",
+   "startYear": 2021,
+   "endYear": 2021,
+   "region": "overseas",
+   "context": "The Indian Navy's mission to bring liquid medical oxygen and supplies from abroad during the second COVID-19 wave (2021).",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Indian Ocean, Persian Gulf, Southeast Asia",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Indian Ocean region",
+    "lat": 15.0,
+    "lng": 70.0,
+    "modern": "Indian Ocean"
+   },
+   "duration": "April–May 2021",
+   "objectives": [
+    "Transport liquid medical oxygen and medical supplies"
+   ],
+   "overview": "Naval ships transported oxygen tankers and supplies from Gulf and Southeast Asian ports.",
+   "outcome": "Critical medical supplies delivered.",
+   "tags": [
+    "covid",
+    "humanitarian"
+   ]
+  },
+  {
+   "id": "op-ganga-2",
+   "name": "Operation Ganga (follow-up)",
+   "officialName": "Operation Ganga (follow-up)",
+   "startYear": 2022,
+   "endYear": 2022,
+   "region": "overseas",
+   "context": "Continuing evacuation flights and assistance for Indian nationals from Ukraine and neighbouring countries in 2022.",
+   "services": [
+    "Indian Air Force",
+    "Ministry of External Affairs"
+   ],
+   "theatre": "Eastern Europe",
+   "sources": [
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Ukraine / Romania / Poland",
+    "lat": 49.0,
+    "lng": 31.0,
+    "modern": "Ukraine"
+   },
+   "duration": "March 2022",
+   "objectives": [
+    "Complete evacuation of Indian nationals"
+   ],
+   "overview": "Follow-up flights and coordination with neighbouring countries.",
+   "outcome": "Evacuation concluded.",
+   "tags": [
+    "humanitarian",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "op-sadbhava",
+   "name": "Operation Sadbhavana",
+   "officialName": "Operation Sadbhavana",
+   "startYear": 1998,
+   "endYear": 2000,
+   "region": "north",
+   "context": "The Indian Army's civic action programme in Jammu and Kashmir, providing development and humanitarian support.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Jammu and Kashmir / Ladakh",
+   "sources": [
+    "indianArmy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "humanitarian",
+   "location": {
+    "name": "Jammu and Kashmir",
+    "lat": 34.08,
+    "lng": 74.8,
+    "modern": "Jammu and Kashmir, India"
+   },
+   "duration": "Ongoing since 1998",
+   "objectives": [
+    "Win hearts and minds through civic development"
+   ],
+   "overview": "Army-run schools, medical camps and infrastructure projects in conflict-affected areas.",
+   "outcome": "Development and humanitarian support rendered alongside security operations.",
+   "tags": [
+    "civic-action",
+    "jammu-kashmir"
+   ]
+  },
+  {
+   "id": "op-goodwill",
+   "name": "Operation Goodwill",
+   "officialName": "Operation Goodwill",
+   "startYear": 1997,
+   "endYear": 1997,
+   "region": "north",
+   "context": "The Indian Army's counter-insurgency and civic action operations in Jammu and Kashmir during the 1990s.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Jammu and Kashmir",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Jammu and Kashmir",
+    "lat": 34.08,
+    "lng": 74.8,
+    "modern": "Jammu and Kashmir, India"
+   },
+   "duration": "1997",
+   "objectives": [
+    "Counter-insurgency and civic outreach"
+   ],
+   "overview": "Part of the broader security framework in Kashmir in the late 1990s.",
+   "outcome": "Mixed results; insurgency continued.",
+   "tags": [
+    "jammu-kashmir"
+   ]
+  },
+  {
+   "id": "op-all-out",
+   "name": "Operation All Out",
+   "officialName": "Operation All Out",
+   "startYear": 2017,
+   "endYear": 2017,
+   "region": "north",
+   "context": "The Indian security forces' intensified counter-terrorism operation in Jammu and Kashmir in 2017.",
+   "services": [
+    "Indian Army",
+    "CRPF",
+    "Jammu and Kashmir Police"
+   ],
+   "theatre": "Jammu and Kashmir",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Kashmir Valley",
+    "lat": 34.08,
+    "lng": 74.8,
+    "modern": "Jammu and Kashmir, India"
+   },
+   "duration": "2017",
+   "objectives": [
+    "Neutralise militant leadership",
+    "Reduce infiltration and violence"
+   ],
+   "overview": "A coordinated security campaign involving multiple forces in the Kashmir Valley.",
+   "outcome": "Militant leadership significantly degraded; violence and civilian casualties remained contentious.",
+   "controversies": [
+    "Targeting, civilian harm and human-rights concerns are widely debated."
+   ],
+   "tags": [
+    "jammu-kashmir",
+    "counter-terrorism"
+   ]
+  },
+  {
+   "id": "op-chairman",
+   "name": "Operation Chairman",
+   "officialName": "Operation Chairman",
+   "startYear": 1995,
+   "endYear": 1995,
+   "region": "north",
+   "context": "A security operation in Jammu and Kashmir in the mid-1990s targeting militant networks.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Jammu and Kashmir",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Jammu and Kashmir",
+    "lat": 34.08,
+    "lng": 74.8,
+    "modern": "Jammu and Kashmir, India"
+   },
+   "duration": "1995",
+   "objectives": [
+    "Counter-insurgency operations"
+   ],
+   "overview": "Part of the 1990s counter-insurgency in Kashmir.",
+   "outcome": "Limited recorded public detail; included for the documented operational record.",
+   "tags": [
+    "jammu-kashmir"
+   ]
+  },
+  {
+   "id": "op-falcon-2",
+   "name": "Operation Falcon (Jammu and Kashmir)",
+   "officialName": "Operation Falcon (Jammu and Kashmir)",
+   "startYear": 1990,
+   "endYear": 1990,
+   "region": "north",
+   "context": "The Indian Army's operation in the Kashmir Valley early in the insurgency (1990).",
+   "services": [
+    "Indian Army",
+    "Paramilitary forces"
+   ],
+   "theatre": "Kashmir Valley",
+   "sources": [
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Kashmir Valley",
+    "lat": 34.08,
+    "lng": 74.8,
+    "modern": "Jammu and Kashmir, India"
+   },
+   "duration": "1990",
+   "objectives": [
+    "Restore order during the onset of militancy"
+   ],
+   "overview": "An early major deployment in the early phase of the Kashmir insurgency.",
+   "outcome": "Short-term control; long-term insurgency persisted.",
+   "tags": [
+    "jammu-kashmir"
+   ]
+  },
+  {
+   "id": "op-megadoot",
+   "name": "Operation Meghdoot – supporting airlift",
+   "officialName": "Operation Meghdoot – supporting airlift",
+   "startYear": 1984,
+   "endYear": 1984,
+   "region": "north",
+   "context": "The Indian Air Force's airlift and support component of Operation Meghdoot on the Siachen Glacier.",
+   "services": [
+    "Indian Air Force"
+   ],
+   "theatre": "Siachen Glacier",
+   "sources": [
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "deployment",
+   "location": {
+    "name": "Siachen Glacier",
+    "lat": 35.42,
+    "lng": 77.1,
+    "modern": "Ladakh, India"
+   },
+   "duration": "April 1984",
+   "objectives": [
+    "Airlift troops and supplies to the glacier"
+   ],
+   "overview": "Sustained high-altitude airlift operations supporting the Siachen deployment.",
+   "outcome": "Troops and supplies delivered to the glacier.",
+   "tags": [
+    "siachen",
+    "air-force"
+   ]
+  },
+  {
+   "id": "op-kibithu",
+   "name": "Operation Kibithu",
+   "officialName": "Operation Kibithu",
+   "startYear": 1962,
+   "endYear": 1962,
+   "region": "northeast",
+   "context": "The Indian Army's operations in the Kameng and Lohit sectors during the 1962 Sino-Indian War.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Arunachal Pradesh (NEFA)",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "campaign",
+   "location": {
+    "name": "Kibithu, Arunachal Pradesh",
+    "lat": 28.3,
+    "lng": 97.0,
+    "modern": "Arunachal Pradesh, India"
+   },
+   "duration": "October–November 1962",
+   "objectives": [
+    "Defend the frontier during the 1962 war"
+   ],
+   "overview": "Operations in the eastern sector during the Sino-Indian War of 1962.",
+   "outcome": "Indian forces withdrew; the war ended with a unilateral Chinese ceasefire.",
+   "tags": [
+    "1962",
+    "china"
+   ]
+  },
+  {
+   "id": "op-leghorn",
+   "name": "Operation Leghorn",
+   "officialName": "Operation Leghorn",
+   "startYear": 1962,
+   "endYear": 1962,
+   "region": "northeast",
+   "context": "The Indian Army's defensive operations in the Walong sector of NEFA during the 1962 war.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Walong, Arunachal Pradesh",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "campaign",
+   "location": {
+    "name": "Walong, Arunachal Pradesh",
+    "lat": 28.14,
+    "lng": 97.0,
+    "modern": "Arunachal Pradesh, India"
+   },
+   "duration": "October–November 1962",
+   "objectives": [
+    "Defend the Walong sector"
+   ],
+   "overview": "A defensive action in the eastern Himalayas during the 1962 conflict.",
+   "outcome": "Indian forces conducted a fighting withdrawal.",
+   "tags": [
+    "1962",
+    "china"
+   ]
+  },
+  {
+   "id": "op-1965-sl",
+   "name": "Operation Riddle",
+   "officialName": "Operation Riddle",
+   "startYear": 1965,
+   "endYear": 1965,
+   "region": "north",
+   "context": "The Indian Army's armoured counter-offensive at the Battle of Asal Uttar during the 1965 Indo-Pakistani War.",
+   "services": [
+    "Indian Army"
+   ],
+   "theatre": "Punjab (Khemkaran sector)",
+   "sources": [
+    "indianArmy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "battle",
+   "location": {
+    "name": "Asal Uttar, Punjab",
+    "lat": 31.4,
+    "lng": 74.9,
+    "modern": "Punjab, India"
+   },
+   "duration": "September 1965",
+   "objectives": [
+    "Repel the Pakistani armoured thrust in the Khemkaran sector"
+   ],
+   "overview": "A decisive armoured engagement in which Pakistani armour was defeated at Asal Uttar.",
+   "outcome": "Indian victory at Asal Uttar; the Pakistani advance was halted.",
+   "tags": [
+    "1965",
+    "army"
+   ]
+  },
+  {
+   "id": "op-1965-navy",
+   "name": "Operation Dwarka",
+   "officialName": "Operation Dwarka",
+   "startYear": 1965,
+   "endYear": 1965,
+   "region": "west",
+   "context": "The Pakistani Navy's bombardment of Dwarka during the 1965 war; the Indian Navy's response was limited.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Gujarat coast (Dwarka)",
+   "sources": [
+    "indianNavy",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "battle",
+   "location": {
+    "name": "Dwarka, Gujarat",
+    "lat": 22.24,
+    "lng": 68.97,
+    "modern": "Gujarat, India"
+   },
+   "duration": "September 1965",
+   "objectives": [
+    "Evaluate the naval dimension of the 1965 war"
+   ],
+   "overview": "A Pakistani naval raid on the coastal town of Dwarka; the Indian Navy did not engage.",
+   "outcome": "Minor damage; the incident influenced Indian naval modernisation.",
+   "tags": [
+    "1965",
+    "navy"
+   ]
+  },
+  {
+   "id": "op-trident-2",
+   "name": "Operation Trident (1971)",
+   "officialName": "Operation Trident (1971)",
+   "startYear": 1971,
+   "endYear": 1971,
+   "region": "west",
+   "context": "The Indian Navy's missile attack on Karachi on 4 December 1971, commemorated as Navy Day.",
+   "services": [
+    "Indian Navy"
+   ],
+   "theatre": "Arabian Sea, Karachi",
+   "sources": [
+    "indianNavy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "recordType": "operation",
+   "location": {
+    "name": "Karachi",
+    "lat": 24.86,
+    "lng": 67.01,
+    "modern": "Pakistan"
+   },
+   "duration": "4 December 1971",
+   "objectives": [
+    "Strike Karachi harbour"
+   ],
+   "overview": "A successful missile-boat raid with no Indian casualties.",
+   "outcome": "Pakistani naval losses and fuel storage damaged.",
+   "tags": [
+    "1971",
+    "navy"
+   ]
+  }
+ ]
+}

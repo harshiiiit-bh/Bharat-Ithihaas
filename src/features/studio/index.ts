@@ -1,0 +1,104 @@
+// The Bharat Systems studio: a single tabbed surface that hosts the new
+// knowledge systems (dynasties, rulers, conflicts, operations, monuments,
+// documents, comparative civilisations, relations, timeline studio, search,
+// alternate history lab, learning lab and data-quality dashboard).
+import { esc } from './shared';
+import {
+  renderDynasties, renderRulers, renderConflicts, renderOperations, renderMonuments,
+  renderDocuments, renderCivilizations, renderRelations,
+} from './views';
+import { renderTimelineStudio } from './timelineStudio';
+import { renderSearch } from './search';
+import { renderAltHistory } from './altHistory';
+import { renderLearning } from './learning';
+import { renderQuality } from './quality';
+
+interface Tab { id: string; label: string; render: (el: HTMLElement) => void; }
+
+const TABS: Tab[] = [
+  { id: 'dynasties', label: 'Dynasties', render: renderDynasties },
+  { id: 'rulers', label: 'Rulers', render: renderRulers },
+  { id: 'conflicts', label: 'Conflicts', render: renderConflicts },
+  { id: 'operations', label: 'Operations', render: renderOperations },
+  { id: 'monuments', label: 'Monuments', render: renderMonuments },
+  { id: 'documents', label: 'Documents', render: renderDocuments },
+  { id: 'civilizations', label: 'Civilisations', render: renderCivilizations },
+  { id: 'relations', label: 'Relations', render: renderRelations },
+  { id: 'timeline', label: 'Timeline studio', render: renderTimelineStudio },
+  { id: 'search', label: 'Search', render: renderSearch },
+  { id: 'alt', label: 'What-if lab', render: renderAltHistory },
+  { id: 'learn', label: 'Learning lab', render: renderLearning },
+  { id: 'quality', label: 'Data quality', render: renderQuality },
+];
+
+let mounted = false;
+
+export function initStudio(): void {
+  if (mounted) return;
+  const anchor = document.getElementById('exploreMore-sec') || document.getElementById('empire-chart-sec');
+  if (!anchor) return;
+
+  const section = document.createElement('section');
+  section.className = 'section reveal';
+  section.id = 'studio-sec';
+  section.innerHTML = `
+    <div class="section-head">
+      <div class="ey">Archives</div>
+      <h2>The Bharat Studio</h2>
+      <p class="studio-lede">A structured, sourced research workspace: dynasties, rulers, conflicts, military operations, monuments, documents, comparative civilisations, relations, timeline, search, what-if lab, learning lab and live data-quality checks.</p>
+    </div>
+    <div class="studio-tabs" role="tablist" aria-label="Studio sections">
+      ${TABS.map(
+        (t, i) => `<button class="studio-tab ${i === 0 ? 'is-active' : ''}" role="tab" aria-selected="${i === 0}" data-tab="${t.id}">${esc(t.label)}</button>`
+      ).join('')}
+    </div>
+    <div id="studioBody" class="studio-body" role="tabpanel"></div>`;
+  anchor.parentNode?.insertBefore(section, anchor);
+
+  const body = section.querySelector('#studioBody') as HTMLElement;
+  const tabBtns = section.querySelectorAll('.studio-tab');
+
+  function activate(id: string) {
+    const tab = TABS.find((t) => t.id === id);
+    if (!tab) return;
+    tabBtns.forEach((b) => {
+      const on = (b as HTMLElement).dataset.tab === id;
+      (b as HTMLElement).classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    body.innerHTML = '<div class="studio-loading">Loading…</div>';
+    // render in next microtask so the loading state is visible on slow devices
+    requestAnimationFrame(() => {
+      body.innerHTML = '';
+      try {
+        tab.render(body);
+      } catch (err) {
+        console.error('[studio] render failed', err);
+        body.innerHTML = '<p class="studio-note">This section could not be loaded. Please try again.</p>';
+      }
+      // reflect tab in URL hash for deep-linking
+      try {
+        const hash = `#studio-${id}`;
+        if (location.hash !== hash) history.replaceState(null, '', hash);
+      } catch {}
+    });
+  }
+
+  tabBtns.forEach((b) =>
+    b.addEventListener('click', () => activate(String((b as HTMLElement).dataset.tab)))
+  );
+
+  // deep-link support: #studio-<tab>
+  const initial = (location.hash.match(/^#studio-(.+)$/) || [])[1];
+  activate(initial && TABS.some((t) => t.id === initial) ? initial : TABS[0].id);
+
+  // nav link
+  const nav = document.querySelector('.nav-links');
+  if (nav && !nav.querySelector('a[href="#studio-sec"]')) {
+    const a = document.createElement('a');
+    a.href = '#studio-sec';
+    a.textContent = 'Studio';
+    nav.appendChild(a);
+  }
+  mounted = true;
+}

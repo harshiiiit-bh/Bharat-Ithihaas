@@ -1,0 +1,691 @@
+{
+ "meta": {
+  "id": "modern",
+  "title": "Independent India — milestones",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Key developments in independent India across constitutional, political, economic, scientific and foreign-policy domains."
+ },
+ "records": [
+  {
+   "id": "mod-integration-princely",
+   "name": "Integration of the Princely States",
+   "startYear": 1947,
+   "endYear": 1950,
+   "region": "north",
+   "context": "The accession and integration of over 500 princely states into the Indian Union, largely through the efforts of Sardar Vallabhbhai Patel and V.P. Menon.",
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "consequences": [
+    "Territorial unification of India",
+    "Hyderabad (1948) and Junagadh integrated by diplomacy and force"
+   ],
+   "personalities": [
+    "Sardar Vallabhbhai Patel",
+    "V.P. Menon",
+    "Jawaharlal Nehru"
+   ],
+   "tags": [
+    "modern",
+    "integration"
+   ]
+  },
+  {
+   "id": "mod-kashmir-accession",
+   "name": "Accession of Jammu and Kashmir",
+   "startYear": 1947,
+   "endYear": 1947,
+   "region": "north",
+   "context": "The Instrument of Accession signed by Maharaja Hari Singh on 26 October 1947 amid the invasion by tribal militias.",
+   "sources": [
+    "metcalf",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "kashmir"
+   ]
+  },
+  {
+   "id": "mod-constituent-assembly",
+   "name": "Constituent Assembly of India",
+   "startYear": 1946,
+   "endYear": 1950,
+   "region": "north",
+   "context": "The body that drafted the Constitution of India, chaired by Dr Rajendra Prasad with Dr B.R. Ambedkar heading the Drafting Committee.",
+   "sources": [
+    "constitution",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "Rajendra Prasad",
+    "B.R. Ambedkar",
+    "Jawaharlal Nehru",
+    "Sardar Patel"
+   ],
+   "tags": [
+    "modern",
+    "constitution"
+   ]
+  },
+  {
+   "id": "mod-republic-1950",
+   "name": "Republic of India proclaimed",
+   "startYear": 1950,
+   "endYear": 1950,
+   "region": "north",
+   "context": "The Constitution came into force on 26 January 1950, making India a sovereign democratic republic.",
+   "sources": [
+    "constitution"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "dateLabel": "26 January 1950",
+   "tags": [
+    "modern",
+    "constitution"
+   ]
+  },
+  {
+   "id": "mod-first-general-election",
+   "name": "First General Election",
+   "startYear": 1951,
+   "endYear": 1952,
+   "region": "north",
+   "context": "India's first general election under universal adult suffrage, won by the Indian National Congress under Jawaharlal Nehru.",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "elections"
+   ]
+  },
+  {
+   "id": "mod-states-reorganisation-1956",
+   "name": "States Reorganisation Act 1956",
+   "startYear": 1956,
+   "endYear": 1956,
+   "region": "north",
+   "context": "Reorganised Indian states on linguistic lines, creating states such as Kerala, Karnataka and Andhra Pradesh.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "polity"
+   ]
+  },
+  {
+   "id": "mod-linguistic-states",
+   "name": "Linguistic reorganisation of states",
+   "startYear": 1953,
+   "endYear": 1966,
+   "region": "south",
+   "context": "Movements leading to the creation of linguistic states, beginning with Andhra (1953) and continuing through Punjab and Haryana (1966).",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "polity"
+   ]
+  },
+  {
+   "id": "mod-green-revolution",
+   "name": "Green Revolution",
+   "startYear": 1965,
+   "endYear": 1980,
+   "region": "north",
+   "context": "The introduction of high-yielding crop varieties and modern inputs, associated with M.S. Swaminathan and Norman Borlaug.",
+   "sources": [
+    "upsc",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "M.S. Swaminathan",
+    "Lal Bahadur Shastri",
+    "Indira Gandhi"
+   ],
+   "consequences": [
+    "Major rise in wheat and rice production",
+    "Reduced dependence on food imports",
+    "Environmental and equity debates"
+   ],
+   "tags": [
+    "modern",
+    "economy",
+    "agriculture"
+   ]
+  },
+  {
+   "id": "mod-white-revolution",
+   "name": "White Revolution (Operation Flood)",
+   "startYear": 1970,
+   "endYear": 1996,
+   "region": "west",
+   "context": "The dairy development programme associated with Verghese Kurien and Amul, transforming India's milk production.",
+   "sources": [
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "Verghese Kurien"
+   ],
+   "tags": [
+    "modern",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-bank-nationalisation",
+   "name": "Nationalisation of major banks",
+   "startYear": 1969,
+   "endYear": 1980,
+   "region": "north",
+   "context": "The nationalisation of 14 major commercial banks in 1969 and six more in 1980.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-1991-reforms",
+   "name": "Economic liberalisation of 1991",
+   "startYear": 1991,
+   "endYear": 1991,
+   "region": "north",
+   "context": "The balance-of-payments crisis and the New Economic Policy of the Narasimha Rao government with Finance Minister Manmohan Singh.",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "P.V. Narasimha Rao",
+    "Manmohan Singh"
+   ],
+   "consequences": [
+    "Dismantling of the licence raj",
+    "Opening to foreign investment",
+    "Rapid growth of services and IT"
+   ],
+   "tags": [
+    "modern",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-it-revolution",
+   "name": "Information technology revolution",
+   "startYear": 1970,
+   "endYear": 2026,
+   "region": "south",
+   "context": "The growth of India's software and IT services sector, centred on Bengaluru and Hyderabad, from the 1970s onward.",
+   "sources": [
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "economy",
+    "science"
+   ]
+  },
+  {
+   "id": "mod-space-programme",
+   "name": "Indian Space Programme",
+   "startYear": 1962,
+   "endYear": 2026,
+   "region": "south",
+   "context": "ISRO's space programme, from the formation of INCOSPAR (1962) to Mars Orbiter Mission (2013) and Chandrayaan-3 (2023).",
+   "sources": [
+    "culture",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "Vikram Sarabhai",
+    "Homi Bhabha",
+    "Satish Dhawan"
+   ],
+   "consequences": [
+    "World-class launch capability",
+    "Chandrayaan-3 lunar south pole landing (2023)",
+    "Aditya-L1 solar mission (2023)"
+   ],
+   "tags": [
+    "modern",
+    "science",
+    "space"
+   ]
+  },
+  {
+   "id": "mod-nuclear-programme",
+   "name": "Indian Nuclear Programme",
+   "startYear": 1948,
+   "endYear": 1998,
+   "region": "west",
+   "context": "The nuclear research programme, from Homi Bhabha's Atomic Energy Commission (1948) to the 1974 and 1998 tests.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "Homi Bhabha",
+    "A.P.J. Abdul Kalam",
+    "R. Chidambaram"
+   ],
+   "tags": [
+    "modern",
+    "science",
+    "nuclear"
+   ]
+  },
+  {
+   "id": "mod-chandrayaan-3",
+   "name": "Chandrayaan-3",
+   "startYear": 2023,
+   "endYear": 2023,
+   "region": "south",
+   "context": "India's successful lunar south pole landing on 23 August 2023; ISRO became the first agency to land near the lunar south pole.",
+   "sources": [
+    "parliament",
+    "indianAirForce"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "dateLabel": "23 August 2023",
+   "tags": [
+    "modern",
+    "space"
+   ]
+  },
+  {
+   "id": "mod-mars-orbiter",
+   "name": "Mars Orbiter Mission (Mangalyaan)",
+   "startYear": 2013,
+   "endYear": 2014,
+   "region": "south",
+   "context": "ISRO's Mars Orbiter Mission, which entered Mars orbit in September 2014 on its first attempt.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "space"
+   ]
+  },
+  {
+   "id": "mod-ayushman",
+   "name": "Ayushman Bharat",
+   "startYear": 2018,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The national health insurance scheme launched in 2018 to provide health cover to vulnerable families.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "social"
+   ]
+  },
+  {
+   "id": "mod-gst",
+   "name": "Goods and Services Tax",
+   "startYear": 2017,
+   "endYear": 2017,
+   "region": "north",
+   "context": "The 101st Constitutional Amendment introduced the Goods and Services Tax, implemented on 1 July 2017.",
+   "sources": [
+    "constitution",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-demonetisation",
+   "name": "Demonetisation of 2016",
+   "startYear": 2016,
+   "endYear": 2016,
+   "region": "north",
+   "context": "The withdrawal of Rs 500 and Rs 1000 notes announced on 8 November 2016.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-aadhaar",
+   "name": "Aadhaar (Unique Identification Authority)",
+   "startYear": 2009,
+   "endYear": 2026,
+   "region": "north",
+   "context": "India's biometric identity system, established in 2009 with Nandan Nilekani as first chairman.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "technology"
+   ]
+  },
+  {
+   "id": "mod-upi",
+   "name": "Unified Payments Interface (UPI)",
+   "startYear": 2016,
+   "endYear": 2026,
+   "region": "west",
+   "context": "The National Payments Corporation of India's instant payment system, launched in 2016.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "technology",
+    "economy"
+   ]
+  },
+  {
+   "id": "mod-rti",
+   "name": "Right to Information Act 2005",
+   "startYear": 2005,
+   "endYear": 2005,
+   "region": "north",
+   "context": "The Act giving citizens the right to access information held by public authorities.",
+   "sources": [
+    "parliament",
+    "constitution"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "rights",
+    "polity"
+   ]
+  },
+  {
+   "id": "mod-nrega",
+   "name": "Mahatma Gandhi National Rural Employment Guarantee Act",
+   "startYear": 2005,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The rural employment guarantee scheme enacted in 2005, providing at least 100 days of wage employment per household.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "social"
+   ]
+  },
+  {
+   "id": "mod-food-security",
+   "name": "National Food Security Act 2013",
+   "startYear": 2013,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The Act providing subsidised food grains to a large share of the population through the public distribution system.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "social"
+   ]
+  },
+  {
+   "id": "mod-rte",
+   "name": "Right of Children to Free and Compulsory Education Act 2009",
+   "startYear": 2009,
+   "endYear": 2026,
+   "region": "north",
+   "context": "The Act making elementary education a fundamental right for children aged 6–14.",
+   "sources": [
+    "constitution",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "social",
+    "education"
+   ]
+  },
+  {
+   "id": "mod-panchayati-raj",
+   "name": "73rd and 74th Constitutional Amendments (1992)",
+   "startYear": 1992,
+   "endYear": 1993,
+   "region": "north",
+   "context": "Constitutional recognition of panchayats and urban local bodies as democratic institutions.",
+   "sources": [
+    "constitution",
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "polity"
+   ]
+  },
+  {
+   "id": "mod-aadhaar-act",
+   "name": "Aadhaar Act 2016",
+   "startYear": 2016,
+   "endYear": 2016,
+   "region": "north",
+   "context": "The statutory framework for the Aadhaar identity system.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "technology"
+   ]
+  },
+  {
+   "id": "mod-environment",
+   "name": "Environmental protection and climate policy",
+   "startYear": 1972,
+   "endYear": 2026,
+   "region": "north",
+   "context": "From the Wildlife Protection Act (1972) to the National Green Tribunal (2010) and India's net-zero pledge (2021).",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "environment"
+   ]
+  },
+  {
+   "id": "mod-look-east",
+   "name": "Look East / Act East Policy",
+   "startYear": 1992,
+   "endYear": 2026,
+   "region": "northeast",
+   "context": "India's diplomatic and economic engagement with Southeast and East Asia.",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "foreign-policy"
+   ]
+  },
+  {
+   "id": "mod-non-alignment",
+   "name": "Non-Aligned Movement",
+   "startYear": 1961,
+   "endYear": 1961,
+   "region": "north",
+   "context": "India's role in the founding of the Non-Aligned Movement at the Belgrade summit (1961) with Nehru, Tito and Nasser.",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "personalities": [
+    "Jawaharlal Nehru",
+    "Josip Broz Tito",
+    "Gamal Abdel Nasser"
+   ],
+   "tags": [
+    "modern",
+    "foreign-policy"
+   ]
+  },
+  {
+   "id": "mod-brics",
+   "name": "BRICS and G20 engagements",
+   "startYear": 2006,
+   "endYear": 2026,
+   "region": "north",
+   "context": "India's participation in BRICS (from 2006) and the G20, including its 2023 presidency.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "foreign-policy"
+   ]
+  },
+  {
+   "id": "mod-surgical-strike",
+   "name": "Surgical strikes across the LoC (2016)",
+   "startYear": 2016,
+   "endYear": 2016,
+   "region": "north",
+   "context": "India's cross-LoC strikes on militant launch pads in September 2016, following the Uri attack.",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "security"
+   ]
+  },
+  {
+   "id": "mod-balakot",
+   "name": "Balakot air strike (2019)",
+   "startYear": 2019,
+   "endYear": 2019,
+   "region": "north",
+   "context": "The Indian Air Force's strike on a Jaish-e-Mohammed camp in Balakot, Pakistan, after the Pulwama attack.",
+   "sources": [
+    "indianAirForce",
+    "modHistory"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "security"
+   ]
+  },
+  {
+   "id": "mod-galwan",
+   "name": "Galwan Valley clash (2020)",
+   "startYear": 2020,
+   "endYear": 2020,
+   "region": "north",
+   "context": "The June 2020 border clash between Indian and Chinese troops in the Galwan Valley, Ladakh.",
+   "sources": [
+    "modHistory",
+    "indianArmy"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "china",
+    "security"
+   ]
+  },
+  {
+   "id": "mod-covid",
+   "name": "COVID-19 pandemic response",
+   "startYear": 2020,
+   "endYear": 2023,
+   "region": "north",
+   "context": "India's public-health response to the COVID-19 pandemic, including the world's largest vaccination drive.",
+   "sources": [
+    "parliament"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "tags": [
+    "modern",
+    "health"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2718 @@
+{
+ "meta": {
+  "id": "battles",
+  "title": "Battles, wars and military conflicts",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Historical conflicts of the Indian subcontinent classified as battles, wars, campaigns, sieges and rebellions with geographic coordinates and sourced notes."
+ },
+ "records": [
+  {
+   "id": "battle-ten-kings",
+   "name": "Battle of the Ten Kings (Dasarajna)",
+   "startYear": -1400,
+   "region": "north",
+   "context": "A Rigvedic battle in which the Bharata king Sudas defeated a confederacy of ten kings on the Ravi.",
+   "location": {
+    "name": "Parushni (Ravi) river, Punjab",
+    "lat": 31.6,
+    "lng": 75.1,
+    "modern": "Punjab, India/Pakistan"
+   },
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "status": "traditional",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "approximate": true,
+   "certainty": "tradition",
+   "commanders": [
+    "Sudas (Bharata)"
+   ],
+   "belligerents": [
+    {
+     "side": "Bharata (Sudas)"
+    },
+    {
+     "side": "Ten-king confederacy"
+    }
+   ],
+   "outcome": {
+    "summary": "Bharata victory; celebrated in the Rigveda as the Dasarajna.",
+    "result": "victory",
+    "winner": "Bharata"
+   },
+   "significance": "Earliest named battle in Indian literary tradition; significant for the history of the Bharata clan.",
+   "interpretations": [
+    "Historicity and exact location are debated; the account is a literary tradition rather than a dated record."
+   ],
+   "tags": [
+    "ancient",
+    "rigveda"
+   ]
+  },
+  {
+   "id": "battle-hydaspes",
+   "name": "Battle of the Hydaspes",
+   "startYear": -326,
+   "region": "north",
+   "context": "Alexander the Great's hard-fought victory over King Porus on the Jhelum, his last major pitched battle in India.",
+   "location": {
+    "name": "Hydaspes (Jhelum) river, near Bhera",
+    "lat": 32.9,
+    "lng": 73.7,
+    "modern": "Punjab, Pakistan"
+   },
+   "sources": [
+    "thapar",
+    "sharma",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "commanders": [
+    "Alexander the Great",
+    "Porus (Paurava)"
+   ],
+   "belligerents": [
+    {
+     "side": "Macedon and allies"
+    },
+    {
+     "side": "Paurava kingdom"
+    }
+   ],
+   "outcome": {
+    "summary": "Macedonian victory; Porus retained his kingdom as a vassal.",
+    "result": "victory",
+    "winner": "Macedon"
+   },
+   "significance": "Opened the Greek-Mauryan contact in the north-west; Alexander's army refused to advance past the Beas.",
+   "interpretations": [
+    "Ancient sources (Arrian, Curtius) differ on numbers and on Porus's fate."
+   ],
+   "tags": [
+    "ancient",
+    "invasion"
+   ]
+  },
+  {
+   "id": "battle-kalinga",
+   "name": "Kalinga War",
+   "startYear": -261,
+   "region": "east",
+   "context": "Ashoka's conquest of Kalinga, remembered for its enormous casualties and his subsequent turn to dhamma.",
+   "location": {
+    "name": "Kalinga (coastal Odisha)",
+    "lat": 20.3,
+    "lng": 85.8,
+    "modern": "Odisha, India"
+   },
+   "sources": [
+    "thaparMaurya",
+    "sharma",
+    "asi"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Maurya Empire"
+    },
+    {
+     "side": "Kalinga"
+    }
+   ],
+   "commanders": [
+    "Ashoka"
+   ],
+   "outcome": {
+    "summary": "Mauryan conquest; Ashoka expressed remorse in Major Rock Edict XIII.",
+    "result": "victory",
+    "winner": "Maurya"
+   },
+   "significance": "A turning point in Mauryan policy toward dhamma; cited in Ashokan edicts.",
+   "interpretations": [
+    "Casualty figures come from Ashoka's own edict and are not independently verifiable."
+   ],
+   "tags": [
+    "ancient",
+    "maurya"
+   ]
+  },
+  {
+   "id": "battle-seleucid-maurya",
+   "name": "Seleucid-Mauryan War",
+   "startYear": -305,
+   "region": "north",
+   "context": "Chandragupta Maurya's conflict with Seleucus I Nicator, ending in a treaty and matrimonial alliance.",
+   "location": {
+    "name": "Northwest frontier (Indus region)",
+    "lat": 33.0,
+    "lng": 72.0,
+    "modern": "Punjab, Pakistan"
+   },
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "belligerents": [
+    {
+     "side": "Maurya Empire"
+    },
+    {
+     "side": "Seleucid Empire"
+    }
+   ],
+   "commanders": [
+    "Chandragupta Maurya",
+    "Seleucus I Nicator"
+   ],
+   "outcome": {
+    "summary": "Treaty: Seleucus ceded eastern satrapies; Chandragupta received them and gave 500 war elephants.",
+    "result": "treaty"
+   },
+   "significance": "Established the Mauryan northwest boundary and diplomatic contact with the Hellenistic world.",
+   "tags": [
+    "ancient",
+    "maurya"
+   ]
+  },
+  {
+   "id": "battle-kosala",
+   "name": "Ajatashatru's war with the Vajjis",
+   "startYear": -484,
+   "region": "east",
+   "context": "Magadhan ruler Ajatashatru's long conflict with the Vajji (Lichchhavi) confederacy, described in Buddhist texts.",
+   "location": {
+    "name": "Vaishali / Vajji confederacy",
+    "lat": 26.0,
+    "lng": 85.1,
+    "modern": "Bihar, India"
+   },
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "status": "traditional",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Magadha"
+    },
+    {
+     "side": "Vajji confederacy"
+    }
+   ],
+   "commanders": [
+    "Ajatashatru"
+   ],
+   "outcome": {
+    "summary": "Magadha eventually prevailed; the Vajjis were absorbed.",
+    "result": "victory",
+    "winner": "Magadha"
+   },
+   "tags": [
+    "ancient",
+    "magadha"
+   ]
+  },
+  {
+   "id": "battle-harsha-pulakeshin",
+   "name": "Chalukya-Pallava-Harsha conflicts",
+   "startYear": 618,
+   "region": "south",
+   "context": "Pulakeshin II's Chalukya campaigns against the Pallavas and his clash with Harshavardhana on the Narmada.",
+   "location": {
+    "name": "Deccan and Kannauj regions",
+    "lat": 15.5,
+    "lng": 75.5,
+    "modern": "Karnataka/Maharashtra, India"
+   },
+   "sources": [
+    "thapar",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Chalukyas of Badami"
+    },
+    {
+     "side": "Pallavas / Harsha's empire"
+    }
+   ],
+   "commanders": [
+    "Pulakeshin II",
+    "Mahendravarman I",
+    "Harshavardhana"
+   ],
+   "outcome": {
+    "summary": "Pulakeshin checked Harsha on the Narmada and fought the Pallavas to a standstill.",
+    "result": "inconclusive"
+   },
+   "significance": "Shows the multipolar Deccan after the Guptas.",
+   "tags": [
+    "early-medieval",
+    "deccan"
+   ]
+  },
+  {
+   "id": "battle-vatapi",
+   "name": "Pallava sack of Vatapi (Badami)",
+   "startYear": 642,
+   "region": "south",
+   "context": "Narasimhavarman I's Pallava capture of the Chalukya capital Vatapi, avenging the Chalukya raid on Kanchi.",
+   "location": {
+    "name": "Vatapi (Badami), Karnataka",
+    "lat": 15.9,
+    "lng": 75.7,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "thapar",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Pallava dynasty"
+    },
+    {
+     "side": "Chalukyas of Badami"
+    }
+   ],
+   "commanders": [
+    "Narasimhavarman I (Mamalla)"
+   ],
+   "outcome": {
+    "summary": "Pallava victory; Vatapi was sacked.",
+    "result": "victory",
+    "winner": "Pallava"
+   },
+   "significance": "Peak of Pallava power; memorialised in the Aihole and Mahabalipuram inscriptions.",
+   "tags": [
+    "early-medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-rajaraja-srilanka",
+   "name": "Chola conquest of Sri Lanka",
+   "startYear": 993,
+   "region": "south",
+   "context": "Rajaraja Chola I's campaign that captured Anuradhapura and made Sri Lanka a Chola province for decades.",
+   "location": {
+    "name": "Anuradhapura, Sri Lanka",
+    "lat": 8.3,
+    "lng": 80.4,
+    "modern": "Sri Lanka"
+   },
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "belligerents": [
+    {
+     "side": "Chola dynasty"
+    },
+    {
+     "side": "Sinhalese kingdom"
+    }
+   ],
+   "commanders": [
+    "Rajaraja Chola I"
+   ],
+   "outcome": {
+    "summary": "Chola occupation of northern Sri Lanka until the 1070s.",
+    "result": "victory",
+    "winner": "Chola"
+   },
+   "significance": "Demonstrates Chola naval and expeditionary reach.",
+   "tags": [
+    "early-medieval",
+    "south",
+    "maritime"
+   ]
+  },
+  {
+   "id": "battle-srivijaya",
+   "name": "Chola raid on Srivijaya",
+   "startYear": 1025,
+   "region": "overseas",
+   "context": "Rajendra Chola I's naval expedition across the Bay of Bengal against the Srivijaya kingdom.",
+   "location": {
+    "name": "Srivijaya (Palembang and the Malacca Strait)",
+    "lat": -2.9,
+    "lng": 104.7,
+    "modern": "Indonesia/Malaysia"
+   },
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Chola dynasty"
+    },
+    {
+     "side": "Srivijaya"
+    }
+   ],
+   "commanders": [
+    "Rajendra Chola I"
+   ],
+   "outcome": {
+    "summary": "Chola raids on Srivijayan ports; the long-term political impact is debated.",
+    "result": "victory",
+    "winner": "Chola"
+   },
+   "significance": "One of the few sustained Indian maritime expeditions in the medieval period.",
+   "interpretations": [
+    "Extent, duration and consequences of the raid are debated among historians."
+   ],
+   "tags": [
+    "early-medieval",
+    "maritime"
+   ]
+  },
+  {
+   "id": "battle-tarain-1",
+   "name": "First Battle of Tarain",
+   "startYear": 1191,
+   "region": "north",
+   "context": "Prithviraj Chauhan's victory over Muhammad Ghori's forces at Tarain, temporarily halting Ghurid expansion.",
+   "location": {
+    "name": "Tarain (Taraori), Haryana",
+    "lat": 29.9,
+    "lng": 76.9,
+    "modern": "Haryana, India"
+   },
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "1191",
+   "belligerents": [
+    {
+     "side": "Chahamana (Chauhan) Rajputs"
+    },
+    {
+     "side": "Ghurid Sultanate"
+    }
+   ],
+   "commanders": [
+    "Prithviraj Chauhan",
+    "Muhammad Ghori"
+   ],
+   "outcome": {
+    "summary": "Chauhan victory; Ghori withdrew.",
+    "result": "victory",
+    "winner": "Chahamana"
+   },
+   "tags": [
+    "medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "battle-tarain-2",
+   "name": "Second Battle of Tarain",
+   "startYear": 1192,
+   "region": "north",
+   "context": "Muhammad Ghori's decisive victory over Prithviraj Chauhan, opening north India to Ghurid rule.",
+   "location": {
+    "name": "Tarain (Taraori), Haryana",
+    "lat": 29.9,
+    "lng": 76.9,
+    "modern": "Haryana, India"
+   },
+   "sources": [
+    "chandra",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "1192",
+   "belligerents": [
+    {
+     "side": "Chahamana Rajputs and allies"
+    },
+    {
+     "side": "Ghurid Sultanate"
+    }
+   ],
+   "commanders": [
+    "Prithviraj Chauhan",
+    "Muhammad Ghori"
+   ],
+   "outcome": {
+    "summary": "Ghurid victory; Prithviraj was captured and executed, and Delhi passed to the Ghurids.",
+    "result": "victory",
+    "winner": "Ghurid"
+   },
+   "significance": "Conventional marker for the beginning of Turkic rule in north India.",
+   "tags": [
+    "medieval",
+    "north"
+   ]
+  },
+  {
+   "id": "battle-chandawar",
+   "name": "Battle of Chandawar",
+   "startYear": 1194,
+   "region": "north",
+   "context": "Ghurid victory over the Gahadavala king Jaichandra, extending Ghurid control toward the Ganga-Yamuna doab.",
+   "location": {
+    "name": "Chandawar, near Etawah",
+    "lat": 26.8,
+    "lng": 79.0,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Gahadavala kingdom"
+    },
+    {
+     "side": "Ghurid Sultanate"
+    }
+   ],
+   "commanders": [
+    "Jaichandra",
+    "Muhammad Ghori"
+   ],
+   "outcome": {
+    "summary": "Ghurid victory; Jaichandra killed.",
+    "result": "victory",
+    "winner": "Ghurid"
+   },
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "battle-kannauj-1194",
+   "name": "Ghurid consolidation of the Gangetic plain",
+   "startYear": 1193,
+   "region": "north",
+   "context": "Campaigns of Qutb-ud-din Aibak and Ghurid commanders that brought the doab and Bihar under Delhi's control.",
+   "location": {
+    "name": "Ganga-Yamuna doab",
+    "lat": 26.5,
+    "lng": 80.3,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Ghurid Sultanate"
+    },
+    {
+     "side": "Local Rajput and Gahadavala chiefs"
+    }
+   ],
+   "outcome": {
+    "summary": "Ghurid control of the doab established.",
+    "result": "victory",
+    "winner": "Ghurid"
+   },
+   "tags": [
+    "medieval"
+   ]
+  },
+  {
+   "id": "battle-ravi-1299",
+   "name": "Mongol invasion of 1299",
+   "startYear": 1299,
+   "region": "north",
+   "context": "Alauddin Khalji's army defeated a large Mongol force near the Ravi, one of several invasions repelled during his reign.",
+   "location": {
+    "name": "Ravi river, Punjab",
+    "lat": 31.5,
+    "lng": 74.0,
+    "modern": "Punjab, Pakistan"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Chagatai Mongols"
+    }
+   ],
+   "commanders": [
+    "Alauddin Khalji",
+    "Zafar Khan"
+   ],
+   "outcome": {
+    "summary": "Sultanate victory.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "tags": [
+    "medieval",
+    "mongol"
+   ]
+  },
+  {
+   "id": "battle-kili-1299",
+   "name": "Battle of Kili",
+   "startYear": 1299,
+   "region": "north",
+   "context": "A major Mongol invasion defeated by Alauddin Khalji's commanders near Delhi.",
+   "location": {
+    "name": "Kili, near Delhi",
+    "lat": 28.7,
+    "lng": 77.2,
+    "modern": "Delhi, India"
+   },
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Chagatai Mongols"
+    }
+   ],
+   "commanders": [
+    "Alauddin Khalji",
+    "Zafar Khan"
+   ],
+   "outcome": {
+    "summary": "Mongol army routed; Sultanate victory.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "significance": "Beginning of Alauddin's string of victories against the Mongols.",
+   "tags": [
+    "medieval",
+    "mongol"
+   ]
+  },
+  {
+   "id": "battle-amroha",
+   "name": "Battle of Amroha",
+   "startYear": 1305,
+   "region": "north",
+   "context": "Sultanate victory over the last major Mongol (Qarauna) invasion of Alauddin's reign.",
+   "location": {
+    "name": "Amroha, Uttar Pradesh",
+    "lat": 28.9,
+    "lng": 78.5,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Mongol army"
+    }
+   ],
+   "outcome": {
+    "summary": "Sultanate victory.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "tags": [
+    "medieval",
+    "mongol"
+   ]
+  },
+  {
+   "id": "battle-jalore",
+   "name": "Siege of Jalore",
+   "startYear": 1305,
+   "region": "west",
+   "context": "Alauddin Khalji's prolonged siege of the fortress of Jalore, defended by Kanhadadeva.",
+   "location": {
+    "name": "Jalore, Rajasthan",
+    "lat": 25.35,
+    "lng": 72.62,
+    "modern": "Rajasthan, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Jalore (Chahamana)"
+    }
+   ],
+   "outcome": {
+    "summary": "Fortress captured after a long siege.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "tags": [
+    "medieval",
+    "siege"
+   ]
+  },
+  {
+   "id": "battle-tughlaq-deccan",
+   "name": "Muhammad bin Tughlaq's Deccan campaigns",
+   "startYear": 1328,
+   "region": "south",
+   "context": "Campaigns that briefly extended Tughlaq authority into the Deccan; followed by the transfer of the capital to Daulatabad.",
+   "location": {
+    "name": "Deccan and Daulatabad",
+    "lat": 19.9,
+    "lng": 75.3,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Kakatiya, Hoysala and Pandya states"
+    }
+   ],
+   "outcome": {
+    "summary": "Temporary Sultanate control of the Deccan; overextension soon followed.",
+    "result": "other"
+   },
+   "tags": [
+    "medieval",
+    "deccan"
+   ]
+  },
+  {
+   "id": "battle-warangal",
+   "name": "Siege of Warangal",
+   "startYear": 1323,
+   "region": "south",
+   "context": "Ulugh Khan's (later Muhammad bin Tughlaq's) capture of the Kakatiya capital, ending the dynasty.",
+   "location": {
+    "name": "Warangal (Orugallu)",
+    "lat": 17.97,
+    "lng": 79.59,
+    "modern": "Telangana, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Kakatiya dynasty"
+    }
+   ],
+   "outcome": {
+    "summary": "Kakatiya capital captured; the dynasty ended.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-madhurai-sultanate",
+   "name": "Madurai Sultanate campaigns",
+   "startYear": 1335,
+   "region": "south",
+   "context": "The brief Madurai Sultanate established after the Delhi raid on Madurai, and its wars with the rising Vijayanagara state.",
+   "location": {
+    "name": "Tamil country",
+    "lat": 9.9,
+    "lng": 78.1,
+    "modern": "Tamil Nadu, India"
+   },
+   "sources": [
+    "chandra",
+    "vijayanagara"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Madurai Sultanate"
+    },
+    {
+     "side": "Vijayanagara"
+    }
+   ],
+   "outcome": {
+    "summary": "Vijayanagara absorbed the Madurai Sultanate by c. 1378.",
+    "result": "other"
+   },
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-vijaynagar-bahmani",
+   "name": "Vijayanagara-Bahmani wars",
+   "startYear": 1365,
+   "region": "south",
+   "context": "A long series of wars between the Vijayanagara Empire and the Bahmani Sultanate over the Raichur Doab and Tungabhadra frontier.",
+   "location": {
+    "name": "Deccan (Raichur Doab)",
+    "lat": 16.0,
+    "lng": 77.3,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "vijayanagara",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "belligerents": [
+    {
+     "side": "Vijayanagara Empire"
+    },
+    {
+     "side": "Bahmani Sultanate"
+    }
+   ],
+   "outcome": {
+    "summary": "Protracted conflict; the frontier shifted repeatedly.",
+    "result": "inconclusive"
+   },
+   "tags": [
+    "medieval",
+    "south",
+    "deccan"
+   ]
+  },
+  {
+   "id": "battle-talikota",
+   "name": "Battle of Talikota (Rakshasa-Tangadi)",
+   "startYear": 1565,
+   "region": "south",
+   "context": "The coalition of the five Deccan sultanates defeated Vijayanagara; Hampi was subsequently sacked and abandoned.",
+   "location": {
+    "name": "Talikota / Rakshasa-Tangadi, Karnataka",
+    "lat": 16.5,
+    "lng": 76.3,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "vijayanagara",
+    "chandra",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "23 January 1565",
+   "belligerents": [
+    {
+     "side": "Deccan Sultanates (Bijapur, Ahmadnagar, Golconda, Bidar)"
+    },
+    {
+     "side": "Vijayanagara Empire"
+    }
+   ],
+   "commanders": [
+    "Ali Adil Shah I",
+    "Ibrahim Quli Qutb Shah",
+    "Rama Raya (Vijayanagara)"
+   ],
+   "outcome": {
+    "summary": "Deccan alliance victory; Hampi sacked; Vijayanagara declined.",
+    "result": "victory",
+    "winner": "Deccan Sultanates"
+   },
+   "significance": "Ended Vijayanagara's imperial phase and reshaped Deccan politics.",
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-chittorgarh-1303",
+   "name": "Siege of Chittorgarh (1303)",
+   "startYear": 1303,
+   "region": "north",
+   "context": "Alauddin Khalji's celebrated siege of the Sisodia (Guhila) fortress of Chittorgarh.",
+   "location": {
+    "name": "Chittorgarh, Rajasthan",
+    "lat": 24.88,
+    "lng": 74.63,
+    "modern": "Rajasthan, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "Delhi Sultanate"
+    },
+    {
+     "side": "Mewar (Sisodia)"
+    }
+   ],
+   "outcome": {
+    "summary": "Fortress captured after a long siege.",
+    "result": "victory",
+    "winner": "Delhi Sultanate"
+   },
+   "tags": [
+    "medieval",
+    "rajput",
+    "siege"
+   ]
+  },
+  {
+   "id": "battle-raichur-1520",
+   "name": "Battle of Raichur (1520)",
+   "startYear": 1520,
+   "region": "south",
+   "context": "Krishnadevaraya's victory over the Adil Shahi sultanate, often described as the high point of Vijayanagara arms.",
+   "location": {
+    "name": "Raichur, Karnataka",
+    "lat": 16.2,
+    "lng": 77.35,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "vijayanagara"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Vijayanagara Empire"
+    },
+    {
+     "side": "Bijapur (Adil Shahi)"
+    }
+   ],
+   "commanders": [
+    "Krishnadevaraya"
+   ],
+   "outcome": {
+    "summary": "Vijayanagara victory and capture of Raichur.",
+    "result": "victory",
+    "winner": "Vijayanagara"
+   },
+   "tags": [
+    "medieval",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-panipat-1",
+   "name": "First Battle of Panipat",
+   "startYear": 1526,
+   "region": "north",
+   "context": "Babur's victory over Ibrahim Lodi, using artillery and flanking tactics (tulughma) to establish the Mughal Empire.",
+   "location": {
+    "name": "Panipat, Haryana",
+    "lat": 29.39,
+    "lng": 76.97,
+    "modern": "Haryana, India"
+   },
+   "sources": [
+    "chandra",
+    "upsc",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "21 April 1526",
+   "belligerents": [
+    {
+     "side": "Mughals (Babur)"
+    },
+    {
+     "side": "Lodi Sultanate"
+    }
+   ],
+   "commanders": [
+    "Babur",
+    "Ibrahim Lodi"
+   ],
+   "outcome": {
+    "summary": "Mughal victory; Ibrahim Lodi killed.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "significance": "Founded Mughal rule in India.",
+   "tags": [
+    "early-modern",
+    "mughal",
+    "north"
+   ]
+  },
+  {
+   "id": "battle-khanwa",
+   "name": "Battle of Khanwa",
+   "startYear": 1527,
+   "region": "north",
+   "context": "Babur's victory over Rana Sanga of Mewar, consolidating Mughal control of north India.",
+   "location": {
+    "name": "Khanwa, near Bharatpur",
+    "lat": 27.2,
+    "lng": 77.4,
+    "modern": "Rajasthan, India"
+   },
+   "sources": [
+    "chandra",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "17 March 1527",
+   "belligerents": [
+    {
+     "side": "Mughals"
+    },
+    {
+     "side": "Mewar-led Rajput confederacy"
+    }
+   ],
+   "commanders": [
+    "Babur",
+    "Rana Sanga"
+   ],
+   "outcome": {
+    "summary": "Mughal victory.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-ghaghra-1529",
+   "name": "Battle of Ghaghra",
+   "startYear": 1529,
+   "region": "east",
+   "context": "Babur's victory over the Afghan forces of Mahmud Lodi and the Sultan of Bengal, completing the Mughal conquest of the east.",
+   "location": {
+    "name": "Ghaghra river, Bihar",
+    "lat": 25.8,
+    "lng": 85.0,
+    "modern": "Bihar, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Mughals"
+    },
+    {
+     "side": "Afghan-Bengal allies"
+    }
+   ],
+   "commanders": [
+    "Babur"
+   ],
+   "outcome": {
+    "summary": "Mughal victory.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-chausa",
+   "name": "Battle of Chausa",
+   "startYear": 1539,
+   "region": "east",
+   "context": "Sher Shah Suri's victory over Humayun, forcing the emperor's retreat from northern India.",
+   "location": {
+    "name": "Chausa, Bihar",
+    "lat": 25.6,
+    "lng": 84.0,
+    "modern": "Bihar, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Sur dynasty"
+    },
+    {
+     "side": "Mughals"
+    }
+   ],
+   "commanders": [
+    "Sher Shah Suri",
+    "Humayun"
+   ],
+   "outcome": {
+    "summary": "Sur victory.",
+    "result": "victory",
+    "winner": "Sur"
+   },
+   "tags": [
+    "early-modern",
+    "mughal",
+    "sur"
+   ]
+  },
+  {
+   "id": "battle-kannauj-1540",
+   "name": "Battle of Kannauj",
+   "startYear": 1540,
+   "region": "north",
+   "context": "Sher Shah Suri's victory over Humayun that made the Sur dynasty the effective ruler of north India for a decade.",
+   "location": {
+    "name": "Kannauj, Uttar Pradesh",
+    "lat": 27.05,
+    "lng": 79.9,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Sur dynasty"
+    },
+    {
+     "side": "Mughals"
+    }
+   ],
+   "commanders": [
+    "Sher Shah Suri",
+    "Humayun"
+   ],
+   "outcome": {
+    "summary": "Sur victory; Humayun fled to Persia.",
+    "result": "victory",
+    "winner": "Sur"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-panipat-2",
+   "name": "Second Battle of Panipat",
+   "startYear": 1556,
+   "region": "north",
+   "context": "Akbar's forces under Bairam Khan defeated Hemu Vikramaditya, securing Mughal restoration after Humayun's death.",
+   "location": {
+    "name": "Panipat, Haryana",
+    "lat": 29.39,
+    "lng": 76.97,
+    "modern": "Haryana, India"
+   },
+   "sources": [
+    "chandra",
+    "majumdar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "5 November 1556",
+   "belligerents": [
+    {
+     "side": "Mughals (Akbar, Bairam Khan)"
+    },
+    {
+     "side": "Hemu Vikramaditya's forces"
+    }
+   ],
+   "commanders": [
+    "Bairam Khan",
+    "Hemu Vikramaditya"
+   ],
+   "outcome": {
+    "summary": "Mughal victory; Hemu was captured and killed.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-tughlaqabad-1562",
+   "name": "Akbar's Rajput campaigns (1562–1569)",
+   "startYear": 1562,
+   "region": "north",
+   "context": "The campaigns of Akbar's reign that subdued Rajput houses, including the sieges of Chittorgarh (1567–68) and Ranthambore (1568).",
+   "location": {
+    "name": "Western India",
+    "lat": 26.0,
+    "lng": 74.5,
+    "modern": "Rajasthan/Gujarat, India"
+   },
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Rajput houses (Mewar, etc.)"
+    }
+   ],
+   "commanders": [
+    "Akbar",
+    "Udai Singh II"
+   ],
+   "outcome": {
+    "summary": "Mughal victories and a network of Rajput alliances and matrimonial ties.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-chittorgarh-1568",
+   "name": "Siege of Chittorgarh (1567–68)",
+   "startYear": 1567,
+   "region": "north",
+   "context": "Akbar's siege and capture of Chittorgarh; the Rajput defenders, including Rani Padmini traditions and Jaimal and Patta, became legendary figures.",
+   "location": {
+    "name": "Chittorgarh, Rajasthan",
+    "lat": 24.88,
+    "lng": 74.63,
+    "modern": "Rajasthan, India"
+   },
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Mewar (Sisodia)"
+    }
+   ],
+   "commanders": [
+    "Akbar",
+    "Jaimal",
+    "Patta",
+    "Rao Jaimal"
+   ],
+   "outcome": {
+    "summary": "Fortress captured after a long siege.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal",
+    "siege"
+   ]
+  },
+  {
+   "id": "battle-haldighati",
+   "name": "Battle of Haldighati",
+   "startYear": 1576,
+   "region": "north",
+   "context": "Akbar's forces under Man Singh I defeated Maharana Pratap's Mewar army in a narrow mountain pass; Pratap continued guerrilla resistance.",
+   "location": {
+    "name": "Haldighati, near Nathdwara, Rajasthan",
+    "lat": 24.9,
+    "lng": 73.7,
+    "modern": "Rajasthan, India"
+   },
+   "sources": [
+    "chandra",
+    "majumdar",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "18 June 1576",
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Mewar"
+    }
+   ],
+   "commanders": [
+    "Man Singh I",
+    "Maharana Pratap",
+    "Hakim Khan Sur"
+   ],
+   "outcome": {
+    "summary": "Mughal tactical victory; Maharana Pratap escaped and continued the struggle.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "significance": "A celebrated episode of Rajput resistance; strategic outcome contested.",
+   "interpretations": [
+    "Mewar sources and Mughal chronicles describe the battle differently; memorial traditions are strong."
+   ],
+   "tags": [
+    "early-modern",
+    "mughal",
+    "rajput"
+   ]
+  },
+  {
+   "id": "battle-deccan-mughal",
+   "name": "Mughal conquest of the Deccan sultanates",
+   "startYear": 1630,
+   "region": "south",
+   "context": "Aurangzeb's long Deccan campaigns (1650s–1680s) against the Adil Shahi, Qutb Shahi and Maratha powers.",
+   "location": {
+    "name": "Deccan",
+    "lat": 18.5,
+    "lng": 76.5,
+    "modern": "Maharashtra/Karnataka/Telangana, India"
+   },
+   "sources": [
+    "sarkar",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Deccan sultanates and Marathas"
+    }
+   ],
+   "commanders": [
+    "Aurangzeb"
+   ],
+   "outcome": {
+    "summary": "Mughal annexation of Bijapur (1686) and Golconda (1687), at heavy cost.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal",
+    "deccan"
+   ]
+  },
+  {
+   "id": "battle-samugarh",
+   "name": "Battle of Samugarh",
+   "startYear": 1658,
+   "region": "north",
+   "context": "Aurangzeb's victory over Dara Shikoh in the Mughal war of succession.",
+   "location": {
+    "name": "Samugarh, near Agra",
+    "lat": 27.1,
+    "lng": 77.9,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "sarkar",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "29 May 1658",
+   "belligerents": [
+    {
+     "side": "Aurangzeb"
+    },
+    {
+     "side": "Dara Shikoh"
+    }
+   ],
+   "commanders": [
+    "Aurangzeb",
+    "Dara Shikoh"
+   ],
+   "outcome": {
+    "summary": "Aurangzeb victory; Dara Shikoh later executed.",
+    "result": "victory",
+    "winner": "Aurangzeb"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-dharmat",
+   "name": "Battle of Dharmat",
+   "startYear": 1658,
+   "region": "central",
+   "context": "Aurangzeb's allied forces defeated the Rajput commander Jaswant Singh during the succession war.",
+   "location": {
+    "name": "Dharmat, near Ujjain",
+    "lat": 23.2,
+    "lng": 75.8,
+    "modern": "Madhya Pradesh, India"
+   },
+   "sources": [
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Aurangzeb and allies"
+    },
+    {
+     "side": "Jaswant Singh (Shah Jahan's forces)"
+    }
+   ],
+   "outcome": {
+    "summary": "Aurangzeb victory.",
+    "result": "victory",
+    "winner": "Aurangzeb"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-mughal-maratha",
+   "name": "Mughal-Maratha Wars",
+   "startYear": 1681,
+   "region": "west",
+   "context": "The long 27-year war between Aurangzeb's empire and the Marathas under Shivaji, Sambhaji and later Peshwas.",
+   "location": {
+    "name": "Deccan, Maharashtra and central India",
+    "lat": 18.0,
+    "lng": 74.5,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "sarkar",
+    "maratha",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "war",
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Maratha kingdom"
+    }
+   ],
+   "commanders": [
+    "Aurangzeb",
+    "Shivaji Maharaj",
+    "Sambhaji",
+    "Shahu"
+   ],
+   "outcome": {
+    "summary": "Stalemate; Mughal resources exhausted and Maratha power expanded after 1707.",
+    "result": "inconclusive"
+   },
+   "significance": "Drained the Mughal treasury and contributed to the empire's fragmentation.",
+   "tags": [
+    "early-modern",
+    "mughal",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-sinhagad",
+   "name": "Capture of Sinhagad (Kondhana)",
+   "startYear": 1670,
+   "region": "west",
+   "context": "Shivaji's forces captured the fort of Kondhana (renamed Sinhagad) in a night assault led by Tanaji Malusare.",
+   "location": {
+    "name": "Sinhagad, near Pune",
+    "lat": 18.36,
+    "lng": 73.76,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "maratha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "dateLabel": "4 February 1670",
+   "belligerents": [
+    {
+     "side": "Marathas"
+    },
+    {
+     "side": "Mughals"
+    }
+   ],
+   "commanders": [
+    "Tanaji Malusare",
+    "Udaybhan Rathod"
+   ],
+   "outcome": {
+    "summary": "Maratha capture of the fort; Tanaji killed in action.",
+    "result": "victory",
+    "winner": "Maratha"
+   },
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-bhupalgarh",
+   "name": "Maratha expansion after Aurangzeb (1707–1760)",
+   "startYear": 1700,
+   "region": "west",
+   "context": "The expansion of Maratha power after Aurangzeb's death: the Peshwa era and campaigns toward the north.",
+   "location": {
+    "name": "Central India and Deccan",
+    "lat": 20.0,
+    "lng": 76.0,
+    "modern": "Maharashtra/Madhya Pradesh, India"
+   },
+   "sources": [
+    "maratha",
+    "chandra"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "campaign",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Maratha confederacy"
+    },
+    {
+     "side": "Mughal successor states"
+    }
+   ],
+   "outcome": {
+    "summary": "Marathas became the dominant power in much of India by the 1750s.",
+    "result": "victory",
+    "winner": "Maratha"
+   },
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-palkhed",
+   "name": "Battle of Palkhed",
+   "startYear": 1728,
+   "region": "west",
+   "context": "Peshwa Bajirao I's rapid campaign against Nizam-ul-Mulk, a classic demonstration of Maratha mobile warfare.",
+   "location": {
+    "name": "Palkhed, near Nashik",
+    "lat": 20.0,
+    "lng": 74.0,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "maratha",
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "25 February 1728",
+   "belligerents": [
+    {
+     "side": "Maratha confederacy (Peshwa)"
+    },
+    {
+     "side": "Nizam of Hyderabad"
+    }
+   ],
+   "commanders": [
+    "Bajirao I",
+    "Nizam-ul-Mulk"
+   ],
+   "outcome": {
+    "summary": "Maratha victory; treaty of Mungi-Shevgaon.",
+    "result": "victory",
+    "winner": "Maratha"
+   },
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-bhopal-1738",
+   "name": "Battle of Bhopal",
+   "startYear": 1738,
+   "region": "central",
+   "context": "Peshwa Bajirao I's victory over the Nizam's forces near Bhopal.",
+   "location": {
+    "name": "Bhopal, Madhya Pradesh",
+    "lat": 23.26,
+    "lng": 77.41,
+    "modern": "Madhya Pradesh, India"
+   },
+   "sources": [
+    "maratha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "Maratha confederacy"
+    },
+    {
+     "side": "Nizam of Hyderabad"
+    }
+   ],
+   "commanders": [
+    "Bajirao I"
+   ],
+   "outcome": {
+    "summary": "Maratha victory.",
+    "result": "victory",
+    "winner": "Maratha"
+   },
+   "tags": [
+    "early-modern",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-panipat-3",
+   "name": "Third Battle of Panipat",
+   "startYear": 1761,
+   "region": "north",
+   "context": "Ahmad Shah Abdali's Afghan coalition defeated the Maratha army of Sadashivrao Bhau; a strategic catastrophe for Maratha expansion.",
+   "location": {
+    "name": "Panipat, Haryana",
+    "lat": 29.39,
+    "lng": 76.97,
+    "modern": "Haryana, India"
+   },
+   "sources": [
+    "maratha",
+    "chandra",
+    "sarkar",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "14 January 1761",
+   "belligerents": [
+    {
+     "side": "Durrani Empire and allies"
+    },
+    {
+     "side": "Maratha confederacy"
+    }
+   ],
+   "commanders": [
+    "Ahmad Shah Abdali",
+    "Sadashivrao Bhau",
+    "Vishwasrao",
+    "Ibrahim Khan Gardi"
+   ],
+   "outcome": {
+    "summary": "Durrani victory; the Maratha army destroyed.",
+    "result": "defeat",
+    "winner": "Durrani"
+   },
+   "significance": "Checked Maratha power for a decade and created a north Indian power vacuum.",
+   "interpretations": [
+    "Casualty estimates vary widely (tens of thousands); its long-term strategic cost is debated."
+   ],
+   "tags": [
+    "early-modern",
+    "maratha",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-buxar",
+   "name": "Battle of Buxar",
+   "startYear": 1764,
+   "region": "east",
+   "context": "The East India Company under Hector Munro defeated the combined armies of Mir Qasim, Shuja-ud-Daula and Shah Alam II.",
+   "location": {
+    "name": "Buxar, Bihar",
+    "lat": 25.56,
+    "lng": 83.98,
+    "modern": "Bihar, India"
+   },
+   "sources": [
+    "bayly",
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "22 October 1764",
+   "belligerents": [
+    {
+     "side": "East India Company"
+    },
+    {
+     "side": "Mughal-Bengal-Awadh alliance"
+    }
+   ],
+   "commanders": [
+    "Hector Munro",
+    "Mir Qasim",
+    "Shuja-ud-Daula",
+    "Shah Alam II"
+   ],
+   "outcome": {
+    "summary": "Company victory; led to the Treaty of Allahabad (1765).",
+    "result": "victory",
+    "winner": "East India Company"
+   },
+   "significance": "Established Company political power in Bengal and Bihar, and made the Mughal emperor a Company pensioner in effect.",
+   "tags": [
+    "colonial",
+    "east"
+   ]
+  },
+  {
+   "id": "battle-plassey",
+   "name": "Battle of Plassey",
+   "startYear": 1757,
+   "region": "east",
+   "context": "Robert Clive's victory over Siraj-ud-Daulah, secured by the defection of Mir Jafar; conventionally the start of British political power in Bengal.",
+   "location": {
+    "name": "Palashi (Plassey), West Bengal",
+    "lat": 23.8,
+    "lng": 88.25,
+    "modern": "West Bengal, India"
+   },
+   "sources": [
+    "bayly",
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "23 June 1757",
+   "belligerents": [
+    {
+     "side": "East India Company"
+    },
+    {
+     "side": "Nawab of Bengal"
+    }
+   ],
+   "commanders": [
+    "Robert Clive",
+    "Siraj-ud-Daulah",
+    "Mir Jafar"
+   ],
+   "outcome": {
+    "summary": "Company victory; Mir Jafar installed as Nawab.",
+    "result": "victory",
+    "winner": "East India Company"
+   },
+   "significance": "Control of Bengal's revenues funded later Company expansion.",
+   "tags": [
+    "colonial",
+    "east"
+   ]
+  },
+  {
+   "id": "battle-wandiwash",
+   "name": "Battle of Wandiwash",
+   "startYear": 1760,
+   "region": "south",
+   "context": "The British defeat of the French under Lally-Tollendal, ending French hopes of supremacy in India.",
+   "location": {
+    "name": "Wandiwash (Vandavasi), Tamil Nadu",
+    "lat": 12.5,
+    "lng": 79.6,
+    "modern": "Tamil Nadu, India"
+   },
+   "sources": [
+    "metcalf",
+    "bayly"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "22 January 1760",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "French East India Company"
+    }
+   ],
+   "commanders": [
+    "Sir Eyre Coote",
+    "Comte de Lally"
+   ],
+   "outcome": {
+    "summary": "British victory; Pondicherry surrendered in 1761.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-bidar",
+   "name": "Battle of Bidar",
+   "startYear": 1656,
+   "region": "south",
+   "context": "Aurangzeb's campaigns against the Bijapur sultanate in the 1650s, including the siege of Bidar.",
+   "location": {
+    "name": "Bidar, Karnataka",
+    "lat": 17.9,
+    "lng": 77.5,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "sarkar"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "Mughal Empire"
+    },
+    {
+     "side": "Bijapur (Adil Shahi)"
+    }
+   ],
+   "commanders": [
+    "Aurangzeb"
+   ],
+   "outcome": {
+    "summary": "Mughal capture of Bidar.",
+    "result": "victory",
+    "winner": "Mughal"
+   },
+   "tags": [
+    "early-modern",
+    "mughal"
+   ]
+  },
+  {
+   "id": "battle-pollilur",
+   "name": "Battle of Pollilur",
+   "startYear": 1780,
+   "region": "south",
+   "context": "Tipu Sultan and Haidar Ali's victory over a British force under Colonel Baillie during the Second Anglo-Mysore War.",
+   "location": {
+    "name": "Pollilur, Tamil Nadu",
+    "lat": 12.97,
+    "lng": 79.7,
+    "modern": "Tamil Nadu, India"
+   },
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "10 September 1780",
+   "belligerents": [
+    {
+     "side": "Mysore"
+    },
+    {
+     "side": "British East India Company"
+    }
+   ],
+   "commanders": [
+    "Haidar Ali",
+    "Tipu Sultan",
+    "William Baillie"
+   ],
+   "outcome": {
+    "summary": "Mysore victory; Baillie's force largely destroyed.",
+    "result": "victory",
+    "winner": "Mysore"
+   },
+   "tags": [
+    "colonial",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-srirangapatna-1799",
+   "name": "Siege of Srirangapatna (1799)",
+   "startYear": 1799,
+   "region": "south",
+   "context": "The British storming of Tipu Sultan's capital in the Fourth Anglo-Mysore War; Tipu was killed.",
+   "location": {
+    "name": "Srirangapatna, Karnataka",
+    "lat": 12.42,
+    "lng": 76.69,
+    "modern": "Karnataka, India"
+   },
+   "sources": [
+    "metcalf",
+    "upsc"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "dateLabel": "4 May 1799",
+   "belligerents": [
+    {
+     "side": "British East India Company and allies"
+    },
+    {
+     "side": "Mysore"
+    }
+   ],
+   "commanders": [
+    "Arthur Wellesley",
+    "Tipu Sultan"
+   ],
+   "outcome": {
+    "summary": "British victory; Tipu Sultan killed; Mysore reduced to a princely state.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "significance": "Ended the most serious southern challenge to British power.",
+   "tags": [
+    "colonial",
+    "south"
+   ]
+  },
+  {
+   "id": "battle-assaye",
+   "name": "Battle of Assaye",
+   "startYear": 1803,
+   "region": "south",
+   "context": "Arthur Wellesley's victory over the Scindia-Holkar confederate army in the Second Anglo-Maratha War.",
+   "location": {
+    "name": "Assaye, Maharashtra",
+    "lat": 20.1,
+    "lng": 75.8,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "23 September 1803",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Maratha confederacy (Scindia)"
+    }
+   ],
+   "commanders": [
+    "Arthur Wellesley",
+    "Daulat Rao Scindia"
+   ],
+   "outcome": {
+    "summary": "British victory.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-delhi-1803",
+   "name": "Battle of Delhi (1803)",
+   "startYear": 1803,
+   "region": "north",
+   "context": "The British defeat of Scindia's forces at Delhi in the Second Anglo-Maratha War; the Mughal emperor came under British protection.",
+   "location": {
+    "name": "Delhi",
+    "lat": 28.61,
+    "lng": 77.21,
+    "modern": "Delhi, India"
+   },
+   "sources": [
+    "metcalf",
+    "maratha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "11 September 1803",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Maratha confederacy"
+    }
+   ],
+   "commanders": [
+    "Gerard Lake",
+    "Louis Bourquin"
+   ],
+   "outcome": {
+    "summary": "British victory; Delhi occupied.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-ferozeshah",
+   "name": "Battle of Ferozeshah",
+   "startYear": 1845,
+   "region": "north",
+   "context": "A hard-fought British victory over the Sikh army in the First Anglo-Sikh War.",
+   "location": {
+    "name": "Ferozeshah, Punjab",
+    "lat": 31.0,
+    "lng": 74.8,
+    "modern": "Punjab, India"
+   },
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "21–22 December 1845",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "commanders": [
+    "Sir Hugh Gough",
+    "Lal Singh",
+    "Tej Singh"
+   ],
+   "outcome": {
+    "summary": "British victory, at heavy cost.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-mudki",
+   "name": "Battle of Mudki",
+   "startYear": 1845,
+   "region": "north",
+   "context": "The opening battle of the First Anglo-Sikh War.",
+   "location": {
+    "name": "Mudki, Punjab",
+    "lat": 30.8,
+    "lng": 74.9,
+    "modern": "Punjab, India"
+   },
+   "sources": [
+    "sikh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "18 December 1845",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-aliwal",
+   "name": "Battle of Aliwal",
+   "startYear": 1846,
+   "region": "north",
+   "context": "Sir Harry Smith's victory over the Sikh army during the First Anglo-Sikh War.",
+   "location": {
+    "name": "Aliwal (Aliwal), Punjab",
+    "lat": 30.95,
+    "lng": 75.6,
+    "modern": "Punjab, India"
+   },
+   "sources": [
+    "sikh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "28 January 1846",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-sobraon",
+   "name": "Battle of Sobraon",
+   "startYear": 1846,
+   "region": "north",
+   "context": "The decisive British victory of the First Anglo-Sikh War, leading to the Treaty of Lahore.",
+   "location": {
+    "name": "Sobraon, Punjab",
+    "lat": 31.1,
+    "lng": 75.2,
+    "modern": "Punjab, India"
+   },
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "10 February 1846",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory; the Sikh army was routed.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-chillianwala",
+   "name": "Battle of Chillianwala",
+   "startYear": 1849,
+   "region": "north",
+   "context": "A bloody and inconclusive battle of the Second Anglo-Sikh War, often considered a Sikh tactical success.",
+   "location": {
+    "name": "Chillianwala, Punjab",
+    "lat": 32.6,
+    "lng": 73.6,
+    "modern": "Punjab, Pakistan"
+   },
+   "sources": [
+    "sikh"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "13 January 1849",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "outcome": {
+    "summary": "Indecisive; both sides suffered heavy losses.",
+    "result": "inconclusive"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-gujrat",
+   "name": "Battle of Gujrat",
+   "startYear": 1849,
+   "region": "north",
+   "context": "The decisive British victory ending the Second Anglo-Sikh War and annexing the Punjab.",
+   "location": {
+    "name": "Gujrat, Punjab",
+    "lat": 32.57,
+    "lng": 74.08,
+    "modern": "Punjab, Pakistan"
+   },
+   "sources": [
+    "sikh",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "21 February 1849",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Sikh Empire"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory; Punjab annexed.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "sikh"
+   ]
+  },
+  {
+   "id": "battle-1857-delhi",
+   "name": "Siege of Delhi (1857)",
+   "startYear": 1857,
+   "region": "north",
+   "context": "The British recapture of Delhi from the rebels, a turning point in the Revolt of 1857.",
+   "location": {
+    "name": "Delhi",
+    "lat": 28.61,
+    "lng": 77.21,
+    "modern": "Delhi, India"
+   },
+   "sources": [
+    "metcalf",
+    "bayly",
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "dateLabel": "8 June – 21 September 1857",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Rebels (Mughal banner)"
+    }
+   ],
+   "commanders": [
+    "John Nicholson",
+    "Bahadur Shah Zafar",
+    "Bakht Khan"
+   ],
+   "outcome": {
+    "summary": "British victory; Delhi retaken and the Mughal dynasty ended.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "significance": "Decisive military event of 1857; led to the end of the Mughal Empire and Crown rule.",
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-1857-kanpur",
+   "name": "Siege of Kanpur (1857)",
+   "startYear": 1857,
+   "region": "north",
+   "context": "The siege and relief of the British garrison at Kanpur during the 1857 Revolt, with Nana Saheb's forces involved.",
+   "location": {
+    "name": "Kanpur, Uttar Pradesh",
+    "lat": 26.45,
+    "lng": 80.35,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "metcalf",
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Rebels (Nana Saheb)"
+    }
+   ],
+   "commanders": [
+    "Sir Colin Campbell",
+    "Nana Saheb",
+    "Tantia Tope"
+   ],
+   "outcome": {
+    "summary": "British recapture of Kanpur.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-1857-lucknow",
+   "name": "Siege of Lucknow (1857)",
+   "startYear": 1857,
+   "region": "north",
+   "context": "The prolonged siege and relief of the British Residency at Lucknow during the 1857 Revolt.",
+   "location": {
+    "name": "Lucknow, Uttar Pradesh",
+    "lat": 26.85,
+    "lng": 80.95,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "metcalf",
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Rebels (Awadh)"
+    }
+   ],
+   "commanders": [
+    "Henry Lawrence",
+    "Sir Colin Campbell",
+    "Begum Hazrat Mahal"
+   ],
+   "outcome": {
+    "summary": "British relief and eventual recapture of Lucknow.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-1857-jhansi",
+   "name": "Capture of Jhansi (1858)",
+   "startYear": 1858,
+   "region": "central",
+   "context": "The British siege and capture of Jhansi, defended by Rani Lakshmibai and her forces during the 1857 Revolt.",
+   "location": {
+    "name": "Jhansi, Uttar Pradesh",
+    "lat": 25.45,
+    "lng": 78.57,
+    "modern": "Uttar Pradesh, India"
+   },
+   "sources": [
+    "nai",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "siege",
+   "dateLabel": "March–April 1858",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Jhansi"
+    }
+   ],
+   "commanders": [
+    "Sir Hugh Rose",
+    "Rani Lakshmibai"
+   ],
+   "outcome": {
+    "summary": "British capture of Jhansi; the Rani escaped and continued resistance.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-1857-gwalior",
+   "name": "Battle of Gwalior (1858)",
+   "startYear": 1858,
+   "region": "central",
+   "context": "The British defeat of the rebel forces at Gwalior, where Rani Lakshmibai died in action.",
+   "location": {
+    "name": "Gwalior, Madhya Pradesh",
+    "lat": 26.22,
+    "lng": 78.18,
+    "modern": "Madhya Pradesh, India"
+   },
+   "sources": [
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "June 1858",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Rebels (Tantia Tope, Rani Lakshmibai)"
+    }
+   ],
+   "commanders": [
+    "Sir Hugh Rose",
+    "Rani Lakshmibai",
+    "Tantia Tope"
+   ],
+   "outcome": {
+    "summary": "British victory; Gwalior recaptured.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-bloods-1857",
+   "name": "Battle of the Ridge, Delhi (1857)",
+   "startYear": 1857,
+   "region": "north",
+   "context": "The British defence of the Delhi Ridge against rebel attacks during the summer of 1857, before the city's recapture.",
+   "location": {
+    "name": "Delhi Ridge",
+    "lat": 28.66,
+    "lng": 77.22,
+    "modern": "Delhi, India"
+   },
+   "sources": [
+    "nai",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "belligerents": [
+    {
+     "side": "British forces"
+    },
+    {
+     "side": "Rebels"
+    }
+   ],
+   "outcome": {
+    "summary": "British held the Ridge until reinforcements arrived.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "1857"
+   ]
+  },
+  {
+   "id": "battle-kookas",
+   "name": "Kuka (Namdhari) movement actions",
+   "startYear": 1872,
+   "region": "north",
+   "context": "The Kuka (Namdhari) rising and its suppression by colonial authorities; a lesser-known anti-colonial resistance.",
+   "location": {
+    "name": "Malerkotla, Punjab",
+    "lat": 30.5,
+    "lng": 75.9,
+    "modern": "Punjab, India"
+   },
+   "sources": [
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "rebellion",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Kuka (Namdhari) rebels"
+    },
+    {
+     "side": "British administration"
+    }
+   ],
+   "outcome": {
+    "summary": "Rebellion suppressed.",
+    "result": "defeat",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "rebellion"
+   ]
+  },
+  {
+   "id": "battle-1900-munda",
+   "name": "Birsa Munda's Ulgulan (1899–1900)",
+   "startYear": 1899,
+   "region": "east",
+   "context": "The Munda rebellion led by Birsa Munda against colonial land and forest policies.",
+   "location": {
+    "name": "Chotanagpur, Jharkhand",
+    "lat": 23.3,
+    "lng": 85.3,
+    "modern": "Jharkhand, India"
+   },
+   "sources": [
+    "metcalf",
+    "nai"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "rebellion",
+   "approximate": true,
+   "belligerents": [
+    {
+     "side": "Munda tribals (Ulgulan)"
+    },
+    {
+     "side": "British administration"
+    }
+   ],
+   "commanders": [
+    "Birsa Munda"
+   ],
+   "outcome": {
+    "summary": "Suppressed; Birsa died in custody, but the rebellion influenced the Chotanagpur Tenancy Act (1908).",
+    "result": "defeat",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "tribal"
+   ]
+  },
+  {
+   "id": "battle-peshwa-bajirao",
+   "name": "Battle of Koregaon",
+   "startYear": 1818,
+   "region": "west",
+   "context": "A small but significant battle of the Third Anglo-Maratha War between the Peshwa's forces and a British detachment including Mahar soldiers.",
+   "location": {
+    "name": "Koregaon, Maharashtra",
+    "lat": 18.65,
+    "lng": 74.05,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "1 January 1818",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Peshwa Baji Rao II"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory; commemorated by the Koregaon pillar.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  },
+  {
+   "id": "battle-koregaon",
+   "name": "Battle of Khadki (Kirkee)",
+   "startYear": 1817,
+   "region": "west",
+   "context": "The British victory over the Peshwa's army at Khadki, part of the Third Anglo-Maratha War.",
+   "location": {
+    "name": "Khadki, Pune",
+    "lat": 18.56,
+    "lng": 73.84,
+    "modern": "Maharashtra, India"
+   },
+   "sources": [
+    "maratha"
+   ],
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "battle",
+   "dateLabel": "5 November 1817",
+   "belligerents": [
+    {
+     "side": "British East India Company"
+    },
+    {
+     "side": "Peshwa"
+    }
+   ],
+   "outcome": {
+    "summary": "British victory.",
+    "result": "victory",
+    "winner": "British"
+   },
+   "tags": [
+    "colonial",
+    "maratha"
+   ]
+  }
+ ]
+}

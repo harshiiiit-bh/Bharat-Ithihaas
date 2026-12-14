@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "id": "civilizations",
+  "title": "Comparative civilisation explorer",
+  "version": "1.0",
+  "lastReviewed": "2026-12-14",
+  "description": "Chronologically matched comparisons between Indian civilisations and contemporary world civilisations."
+ },
+ "records": [
+  {
+   "id": "comp-indus-mesopotamia",
+   "india": "Indus Valley Civilisation",
+   "other": "Mesopotamia (Sumer/Akkad)",
+   "comparison": "Both were literate Bronze Age urban civilisations with planned cities, irrigation and long-distance trade. Unlike Mesopotamia's cuneiform, the Indus script remains undeciphered; Indus cities show less evidence of monumental kingship or large temples.",
+   "sources": [
+    "sharma",
+    "thapar",
+    "upsc"
+   ],
+   "startYear": -3300,
+   "endYear": -1900,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-maurya-seleucid",
+   "india": "Maurya Empire",
+   "other": "Seleucid Empire",
+   "comparison": "Contemporary empires that clashed diplomatically and militarily (Seleucid-Mauryan War c. 305 BCE). Both were large, multi-ethnic states with centralised administration; the Mauryan edicts are the first royal inscriptions in India.",
+   "sources": [
+    "thaparMaurya",
+    "thapar"
+   ],
+   "startYear": -321,
+   "endYear": -185,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-gupta-rome",
+   "india": "Gupta Empire",
+   "other": "Late Roman / Byzantine Empire",
+   "comparison": "Contemporaries in the classical era. Both saw literary and scientific flourishing and coinage in gold; the Gupta period is often called India's classical age, while the Western Roman Empire was fragmenting.",
+   "sources": [
+    "thapar",
+    "sharma"
+   ],
+   "startYear": 320,
+   "endYear": 550,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-chola-angkor",
+   "india": "Chola Dynasty",
+   "other": "Khmer Empire (Angkor)",
+   "comparison": "Both were temple-building regional powers linked by maritime trade. The Cholas projected naval power across the Bay of Bengal, while the Khmer built Angkor Wat; Indian religious and artistic motifs travelled to Southeast Asia through such networks.",
+   "sources": [
+    "chola",
+    "thapar"
+   ],
+   "startYear": 850,
+   "endYear": 1279,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-sultanate-abbasid",
+   "india": "Delhi Sultanate",
+   "other": "Abbasid Caliphate / Mamluks",
+   "comparison": "Both were Islamic polities whose courts absorbed Persianate culture and scholarship. The Sultanate's architecture (Qutb Minar) and administration drew on Central Asian and Persian models.",
+   "sources": [
+    "chandra"
+   ],
+   "startYear": 1206,
+   "endYear": 1526,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-vijayanagara-ming",
+   "india": "Vijayanagara Empire",
+   "other": "Ming China",
+   "comparison": "Both were wealthy agrarian empires with sophisticated urban centres. Vijayanagara's Hampi was compared by travellers to great European cities, while Ming China was the world's largest economy.",
+   "sources": [
+    "vijayanagara",
+    "chandra"
+   ],
+   "startYear": 1368,
+   "endYear": 1644,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-mughal-ottoman",
+   "india": "Mughal Empire",
+   "other": "Ottoman Empire",
+   "comparison": "Two of the great gunpowder empires of the early modern world, alongside Safavid Persia. Both had Persianate courts and land-revenue systems; the Mughals presided over extraordinary architectural patronage (Taj Mahal).",
+   "sources": [
+    "chandra",
+    "sarkar"
+   ],
+   "startYear": 1526,
+   "endYear": 1857,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-maratha-britain",
+   "india": "Maratha Confederacy",
+   "other": "Britain / European powers",
+   "comparison": "The Maratha confederacy was the largest Indian power in the 18th century, contemporaneous with Britain's rise as a global maritime power. The Anglo-Maratha Wars decided the subcontinent's political future.",
+   "sources": [
+    "maratha",
+    "metcalf"
+   ],
+   "startYear": 1674,
+   "endYear": 1818,
+   "region": "north",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-colonial-victorian",
+   "india": "British Raj",
+   "other": "Victorian Britain / other colonies",
+   "comparison": "India under Crown rule was integrated into the British imperial economy while nationalist movements demanded self-rule; similar dynamics played out in other colonised regions.",
+   "sources": [
+    "metcalf",
+    "bayly"
+   ],
+   "startYear": 1858,
+   "endYear": 1947,
+   "region": "overseas",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  },
+  {
+   "id": "comp-republic-un-decolonisation",
+   "india": "Republic of India",
+   "other": "Post-colonial world (1947–present)",
+   "comparison": "India became a democratic republic amid global decolonisation and the Cold War, choosing non-alignment and later market reforms while building space and nuclear capabilities.",
+   "sources": [
+    "parliament",
+    "upsc"
+   ],
+   "startYear": 1950,
+   "endYear": 2026,
+   "region": "overseas",
+   "status": "documented",
+   "lastReviewed": "2026-12-14",
+   "kind": "comparative"
+  }
+ ]
+}
