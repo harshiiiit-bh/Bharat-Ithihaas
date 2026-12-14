@@ -156,7 +156,7 @@ export const SOURCE_REGISTRY = {
   },
   impDocs: {
     citation: 'Imperial Gazetteer of India (1908–31); British Library India Office records',
-    kind: 'gazeteer' as never,
+    kind: 'gazette',
   },
 } as const;
 

@@ -6,10 +6,88 @@
 // We simplify aggressively for web delivery (coordinate rounding + Douglas-
 // Peucker) while preserving all state polygons and the full geographic outline.
 import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import * as topojson from 'topojson-client';
 
 const outDir = 'public/geo';
 fs.mkdirSync(outDir, { recursive: true });
+
+// Source geometries are fetched on demand into a gitignored cache directory so
+// the build is reproducible without committing megabyte-scale raw datasets.
+const SRC_DIR = path.resolve('scripts/geo-src');
+const INDIA_TOPO = path.join(SRC_DIR, 'india-topojson', 'india.json');
+const OUTLINE_RAW = path.join(SRC_DIR, 'india-composite.geojson');
+
+const SOURCES = [
+  {
+    file: INDIA_TOPO,
+    urls: [
+      'https://raw.githubusercontent.com/udit-001/india-maps-data/main/topojson/india.json',
+    ],
+    zip: {
+      url: 'https://codeload.github.com/udit-001/india-maps-data/zip/refs/heads/main',
+      inner: '/topojson/india.json',
+    },
+  },
+  {
+    file: OUTLINE_RAW,
+    urls: [
+      'https://raw.githubusercontent.com/datameet/maps/master/Country/india-composite.geojson',
+    ],
+    zip: {
+      url: 'https://codeload.github.com/datameet/maps/zip/refs/heads/master',
+      inner: '/Country/india-composite.geojson',
+    },
+  },
+];
+
+function curlTo(url, dest) {
+  // Use system curl so HTTPS works in environments where Node's fetch cannot
+  // verify the network's TLS chain.
+  try {
+    execFileSync('curl', ['--fail', '--silent', '--show-error', '--location', '--retry', '3', url, '--output', dest], { stdio: 'pipe' });
+    return fs.existsSync(dest) && fs.statSync(dest).size > 0;
+  } catch {
+    return false;
+  }
+}
+
+async function ensureSource(src) {
+  if (fs.existsSync(src.file) && fs.statSync(src.file).size > 5000) return;
+  fs.mkdirSync(path.dirname(src.file), { recursive: true });
+  for (const url of src.urls) {
+    const tmp = `${src.file}.tmp`;
+    if (curlTo(url, tmp)) {
+      const stat = fs.statSync(tmp);
+      if (stat.size > 5000) {
+        fs.renameSync(tmp, src.file);
+        console.log('fetched', src.file);
+        return;
+      }
+    }
+    fs.rmSync(tmp, { force: true });
+  }
+  // Fallback: download repo archive (works where raw.githubusercontent is blocked)
+  const tmpZip = path.join(SRC_DIR, `_dl-${Date.now()}.zip`);
+  if (!curlTo(src.zip.url, tmpZip)) throw new Error(`Could not fetch geo source for ${src.file}`);
+  const tmpDir = path.join(SRC_DIR, `_x-${Date.now()}`);
+  fs.mkdirSync(tmpDir, { recursive: true });
+  try {
+    execFileSync('unzip', ['-q', '-o', tmpZip, '-d', tmpDir]);
+  } catch {
+    throw new Error('unzip not available; cannot extract geo source archive');
+  }
+  const entries = fs.readdirSync(tmpDir);
+  const root = path.join(tmpDir, entries[0]);
+  const found = path.join(root, src.zip.inner.replace(/^\//, ''));
+  fs.copyFileSync(found, src.file);
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+  fs.rmSync(tmpZip, { force: true });
+  console.log('fetched (archive)', src.file);
+}
+
+for (const s of SOURCES) await ensureSource(s);
 
 function round(coords, digits = 3) {
   if (typeof coords[0] === 'number') return coords.map((c) => +c.toFixed(digits));
@@ -95,7 +173,7 @@ function simplifyLine(line, tol) {
 }
 
 // --- States (India) from the topojson -------------------------------
-const topo = JSON.parse(fs.readFileSync('/tmp/indiamaps/india-maps-data-main/topojson/india.json', 'utf8'));
+const topo = JSON.parse(fs.readFileSync(INDIA_TOPO, 'utf8'));
 const states = topojson.feature(topo, topo.objects.states);
 const statesOut = {
   type: 'FeatureCollection',
@@ -109,7 +187,7 @@ const statesOut = {
 fs.writeFileSync(`${outDir}/india-states.json`, JSON.stringify(statesOut));
 
 // --- Subcontinent outline (datameet composite, CC-0) -----------------
-const composite = JSON.parse(fs.readFileSync('/tmp/dm/maps-master/Country/india-composite.geojson', 'utf8'));
+const composite = JSON.parse(fs.readFileSync(OUTLINE_RAW, 'utf8'));
 const outlineFeatures = (composite.features || []).map((f) => ({
   type: 'Feature',
   properties: { name: f.properties?.NAME || 'India outline', source: 'datameet/maps (CC-0)' },
