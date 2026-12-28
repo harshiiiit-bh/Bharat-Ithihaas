@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "leaflet": "^1.9.4",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@types/leaflet": "^1.9.12",
